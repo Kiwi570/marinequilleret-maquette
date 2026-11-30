@@ -33,7 +33,8 @@
     "nom": "projets/arctique-5",
     "alt": "Panneau illustré : ours polaire et réseau trophique"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "carrousel",
@@ -60,7 +61,8 @@
     "nom": "projets/carrousel-3",
     "alt": "La version coloriage du carrousel"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "guide-biblio-explorateurs",
@@ -95,7 +97,8 @@
     "nom": "projets/guide-biblio-explorateurs-5",
     "alt": "Double page du guide sur les plantes"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "mathilde-garcia",
@@ -131,7 +134,8 @@
     "nom": "projets/mathilde-garcia-5",
     "alt": "Modèles de publications, version orange"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "samtinalit",
@@ -162,7 +166,8 @@
     "nom": "projets/samtinalit-4",
     "alt": "Enseigne ronde sur la façade"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "saint-papoul",
@@ -194,7 +199,8 @@
     "nom": "projets/saint-papoul-4",
     "alt": "Illustration de l’abbaye de Saint-Papoul"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "hilkka-domzig",
@@ -213,7 +219,8 @@
     "nom": "projets/hilkka-domzig-1",
     "alt": "Carte postale illustrée d’Hilkka Domzig, recto et verso"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "france-nature-environnement",
@@ -253,7 +260,8 @@
     "nom": "projets/france-nature-environnement-6",
     "alt": "Illustration d’un oiseau en vol"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "quartier-du-fort",
@@ -290,7 +298,8 @@
     "nom": "projets/quartier-du-fort-5",
     "alt": "Illustration d’une place animée"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "caroline-terral",
@@ -326,7 +335,8 @@
     "nom": "projets/caroline-terral-5",
     "alt": "Logotype Maman CRAQUE !"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "geco-immobilier",
@@ -358,7 +368,8 @@
     "nom": "projets/geco-immobilier-4",
     "alt": "Illustration de personnages"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "osez-votre-sante",
@@ -389,7 +400,8 @@
     "nom": "projets/osez-votre-sante-4",
     "alt": "Flacon Zen et son étiquette illustrée"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "ampholia-fragrances",
@@ -412,7 +424,8 @@
     "nom": "projets/ampholia-fragrances-2",
     "alt": "Logotype et signature « un souffle de terre parfumée »"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "herault-logement",
@@ -451,7 +464,8 @@
     "nom": "projets/herault-logement-6",
     "alt": "Plan illustré d’un logement type"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "voeux-herault-logement",
@@ -474,7 +488,8 @@
     "nom": "projets/voeux-herault-logement-2",
     "alt": "Détail de la carte de vœux"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "mg-france",
@@ -505,7 +520,8 @@
     "nom": "projets/mg-france-4",
     "alt": "Double page Changement climatique"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "litternature",
@@ -541,7 +557,8 @@
     "nom": "projets/litternature-5",
     "alt": "L’exposition installée dans une médiathèque"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "cultures-paysannes",
@@ -564,7 +581,8 @@
     "nom": "projets/cultures-paysannes-2",
     "alt": "Étiquettes suspendues aux couleurs de la charte"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "montpellier-management",
@@ -583,7 +601,8 @@
     "nom": "projets/montpellier-management-1",
     "alt": "Rapport annuel illustré de Montpellier Management"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "rapport-fac-sciences",
@@ -603,7 +622,8 @@
     "nom": "projets/rapport-fac-sciences-1",
     "alt": "Couverture illustrée du rapport d’activité 2024"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "tour-des-valeurs",
@@ -623,7 +643,8 @@
     "nom": "projets/tour-des-valeurs-1",
     "alt": "Cartes illustrées du jeu Le Tour des valeurs"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "2pao",
@@ -655,7 +676,8 @@
     "nom": "projets/2pao-4",
     "alt": "Croquis des personnages en noir et blanc"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "royaume-bleu",
@@ -695,7 +717,8 @@
     "nom": "projets/royaume-bleu-6",
     "alt": "Croquis du livre au crayon"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "le-botanique",
@@ -726,7 +749,8 @@
     "nom": "projets/le-botanique-4",
     "alt": "Planche de recherches de l’identité"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "petits-commerces",
@@ -757,7 +781,8 @@
     "nom": "projets/petits-commerces-4",
     "alt": "Rue du Château-d’Eau dessinée"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "tosta",
@@ -792,7 +817,8 @@
     "nom": "projets/tosta-5",
     "alt": "Flyers Tosta"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "le-groupement",
@@ -815,7 +841,8 @@
     "nom": "projets/le-groupement-2",
     "alt": "Déclinaisons du logotype"
    }
-  ]
+  ],
+  "secteur": "science"
  },
  {
   "slug": "newrest",
@@ -838,7 +865,8 @@
     "nom": "projets/newrest-2",
     "alt": "Présentation affichée sur un ordinateur portable"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "pilio",
@@ -861,7 +889,8 @@
     "nom": "projets/pilio-2",
     "alt": "Logotype Pilio sur une boîte blanche"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "assos",
@@ -880,7 +909,8 @@
     "nom": "projets/assos-1",
     "alt": "Flyer A.S.S.O.S, recto et verso"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "anna-picazo",
@@ -899,7 +929,8 @@
     "nom": "projets/anna-picazo-1",
     "alt": "Cartes de visite d’Anna Picazo sur fond orange"
    }
-  ]
+  ],
+  "secteur": "commerces"
  },
  {
   "slug": "france-digitale",
@@ -918,7 +949,8 @@
     "nom": "projets/france-digitale-1",
     "alt": "Pages du dossier de presse sur fond bleu"
    }
-  ]
+  ],
+  "secteur": "institutions"
  },
  {
   "slug": "riviere-des-galets",
@@ -937,6 +969,7 @@
     "nom": "projets/riviere-des-galets-1",
     "alt": "Tote bag illustré porté à l’épaule"
    }
-  ]
+  ],
+  "secteur": "institutions"
  }
 ]

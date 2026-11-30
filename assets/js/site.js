@@ -2,7 +2,7 @@
    d'effets). Effets du plan : coloriage (intro), table (travaux posés sur la table de l'accueil), teinte (le fond prend la
    couleur du projet), crayonne (mot entouré au crayon), croquis (le trait devient couleur), ruban-clients, ruban-travaux,
    polaroids. Plus : filtres et visionneuse des projets, formulaire qui prépare un e-mail, carte des lieux. */
-import { demarrer, boucle, quand, versObjet, suivre, lacher, rafraichir } from './socle/index.js?v=1';
+import { demarrer, boucle, quand, versObjet, suivre, lacher, rafraichir } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -44,15 +44,63 @@ function teinte() {
   ST.create({ trigger: section, start: 'top bottom', end: 'bottom top', onUpdate: poser, onRefresh: poser });
 }
 
-/* Du croquis à l'image : le trait s'efface de gauche à droite, la couleur apparaît dessous. */
+/* Du croquis à l'image : on tire le crayon pour révéler la couleur sous le trait (au doigt, à la souris, au clavier).
+   Au premier passage, le défilement amorce le geste jusqu'à la moitié ; dès qu'on touche le crayon, il nous appartient. */
 function croquis() {
-  $$('[data-effet="croquis"]').forEach((cadre, i) => {
-    const images = $('.croquis-images', cadre);
-    gsap.fromTo(cadre, { '--p': 0 }, { '--p': 1, ease: 'none', scrollTrigger: { trigger: images, start: `top ${82 - i * 4}%`, end: `top ${30 - i * 4}%`, scrub: 0.6 } });
+  const cadre = $('[data-effet="croquis"]');
+  const donnees = $('#donnees-croquis');
+  if (!cadre || !donnees) return;
+  const paires = JSON.parse(donnees.textContent);
+  const zone = $('.croquis-images', cadre), poignee = $('.croquis-poignee', cadre);
+  const imgTrait = $('.croquis-trait img', cadre), imgCouleur = $('.croquis-couleur img', cadre);
+  const etat = { p: 0, touche: false };
+  const poser = (p) => {
+    etat.p = Math.max(0, Math.min(1, p));
+    cadre.style.setProperty('--p', etat.p.toFixed(4));
+    const v = Math.round(etat.p * 100);
+    poignee.setAttribute('aria-valuenow', String(v)); poignee.setAttribute('aria-valuetext', `${v} %`);
+  };
+  const amorce = gsap.to(etat, { p: 0.55, ease: 'none', paused: true, onUpdate: () => { if (!etat.touche) poser(etat.p); } });
+  ST.create({ trigger: zone, start: 'top 85%', end: 'top 30%', scrub: 0.6, animation: amorce });
+  const prendre = () => { if (!etat.touche) { etat.touche = true; amorce.scrollTrigger && amorce.scrollTrigger.disable(false); } };
+  let rect = null, actif = false;
+  const depuis = (e) => poser((e.clientX - rect.left) / rect.width);
+  zone.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    rect = zone.getBoundingClientRect(); actif = true; prendre();
+    zone.setPointerCapture(e.pointerId); depuis(e); zone.classList.add('en-main');
   });
+  zone.addEventListener('pointermove', (e) => { if (actif) depuis(e); });
+  const lacherZone = () => { actif = false; zone.classList.remove('en-main'); };
+  zone.addEventListener('pointerup', lacherZone);
+  zone.addEventListener('pointercancel', lacherZone);
+  poignee.addEventListener('keydown', (e) => {
+    const pas = { ArrowRight: 0.05, ArrowUp: 0.05, ArrowLeft: -0.05, ArrowDown: -0.05 }[e.key];
+    if (pas !== undefined) { e.preventDefault(); prendre(); poser(etat.p + pas); }
+    else if (e.key === 'Home' || e.key === 'End') { e.preventDefault(); prendre(); poser(e.key === 'End' ? 1 : 0); }
+  });
+  const src = (n, w) => `/assets/images/${n}-${w}.webp`;
+  const changer = (img, nom, l, alt) => {
+    img.removeAttribute('srcset');
+    img.src = src(nom, l.find((w) => w >= 480) || l.at(-1));
+    img.srcset = l.map((w) => `${src(nom, w)} ${w}w`).join(', ');
+    img.alt = alt;
+  };
+  $$('[data-paire]').forEach((b) => b.addEventListener('click', () => {
+    const k = +b.dataset.paire, pa = paires.at(k);
+    $$('[data-paire]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    changer(imgTrait, pa.trait, pa.lt, pa.altTrait);
+    changer(imgCouleur, pa.couleur, pa.lc, pa.altCouleur);
+    $('[data-croquis-nom]', cadre).textContent = pa.nom;
+    prendre();
+    poser(0);
+    gsap.to(etat, { p: 0.55, duration: 1.1, ease: 'power2.inOut', delay: 0.15, onUpdate: () => poser(etat.p) });
+  }));
+  poser(0);
 }
 
-/* Les travaux posés sur la table de l'accueil : ils flottent doucement et s'écartent quand on descend. */
+/* Les travaux posés sur la table de l'accueil : ils flottent, s'écartent quand on descend, et on les attrape pour
+   les poser ailleurs (souris, doigt en glissant sur le côté). Un clic sans geste ouvre toujours le projet. */
 let progresTable = 0;
 function table() {
   const zone = $('[data-effet="table"]');
@@ -60,15 +108,69 @@ function table() {
   const cartes = $$('.hero-carte', zone);
   const vitesses = [-90, -40, -130, -70, -20];
   const rot = [-5, 4, -1.5, 6, -4];
+  const etats = cartes.map(() => ({ dx: 0, dy: 0, vx: 0, vy: 0, penche: 0, prise: false }));
+  let z = 10;
   ST.create({ trigger: zone, start: 'top top', end: 'bottom top', onUpdate: (s) => { progresTable = s.progress; }, onRefresh: (s) => { progresTable = s.progress; } });
+  cartes.forEach((carte, i) => {
+    const e = etats.at(i);
+    let x0 = 0, y0 = 0, dx0 = 0, dy0 = 0, dernier = null, bouge = false, bornes = null;
+    carte.addEventListener('pointerdown', (ev) => {
+      if (ev.button !== 0) return;
+      const z0 = zone.getBoundingClientRect(), r = carte.getBoundingClientRect();
+      bornes = { gx: z0.left - r.left - r.width * 0.3, dx: z0.right - r.right + r.width * 0.3, hy: z0.top - r.top - r.height * 0.3, by: z0.bottom - r.bottom + r.height * 0.3 };
+      x0 = ev.clientX; y0 = ev.clientY; dx0 = e.dx; dy0 = e.dy; bouge = false; dernier = { x: ev.clientX, y: ev.clientY, t: performance.now() };
+      carte.setPointerCapture(ev.pointerId);
+      e.prise = true; e.vx = 0; e.vy = 0;
+    });
+    carte.addEventListener('pointermove', (ev) => {
+      if (!e.prise) return;
+      const mx = ev.clientX - x0, my = ev.clientY - y0;
+      if (!bouge && Math.hypot(mx, my) > 6) { bouge = true; carte.classList.add('en-main'); carte.style.zIndex = String(++z); zone.classList.add('table-touchee'); }
+      if (!bouge) return;
+      e.dx = Math.max(dx0 + bornes.gx, Math.min(dx0 + bornes.dx, dx0 + mx));
+      e.dy = Math.max(dy0 + bornes.hy, Math.min(dy0 + bornes.by, dy0 + my));
+      const t = performance.now(), dt = Math.max(8, t - dernier.t) / 1000;
+      e.vx = (ev.clientX - dernier.x) / dt; e.vy = (ev.clientY - dernier.y) / dt;
+      e.penche = Math.max(-10, Math.min(10, e.vx / 120));
+      dernier = { x: ev.clientX, y: ev.clientY, t };
+    });
+    const lacherCarte = () => {
+      if (!e.prise) return;
+      e.prise = false;
+      carte.classList.remove('en-main');
+      if (bouge) { carte.dataset.deplacee = '1'; setTimeout(() => { delete carte.dataset.deplacee; }, 0); }
+    };
+    carte.addEventListener('pointerup', lacherCarte);
+    carte.addEventListener('pointercancel', () => { e.prise = false; carte.classList.remove('en-main'); });
+    /* Après un geste, le relâchement ne vaut pas un clic. */
+    carte.addEventListener('click', (ev) => { if (carte.dataset.deplacee || carte.classList.contains('vient-de-bouger')) { ev.preventDefault(); ev.stopImmediatePropagation(); } }, true);
+    carte.addEventListener('pointerup', () => { if (bouge) { carte.classList.add('vient-de-bouger'); setTimeout(() => carte.classList.remove('vient-de-bouger'), 60); } });
+  });
+  const ranger = $('[data-ranger]', zone);
+  ranger && ranger.addEventListener('click', () => { etats.forEach((e) => { gsap.to(e, { dx: 0, dy: 0, duration: 0.8, ease: 'power3.inOut' }); }); zone.classList.remove('table-touchee'); });
   quand('pret', () => {
+    /* Invitation au jeu : la carte de droite glisse un peu, puis revient. */
+    gsap.to(etats.at(3), { dx: -26, dy: 8, duration: 0.55, ease: 'power2.out', delay: 0.7, yoyo: true, repeat: 1 });
     boucle(zone, (dt, t) => {
       cartes.forEach((c, i) => {
+        const e = etats.at(i);
+        if (!e.prise) {
+          e.dx += e.vx * dt * 0.35; e.dy += e.vy * dt * 0.35;
+          const amorti = Math.exp(-dt * 6); e.vx *= amorti; e.vy *= amorti;
+          e.penche *= Math.exp(-dt * 5);
+        }
         const flotte = Math.sin(t * 0.8 + i * 1.3) * 9;
-        gsap.set(c, { y: flotte + progresTable * vitesses[i], rotation: rot[i] + Math.sin(t * 0.6 + i) * 1.1 + progresTable * (i % 2 ? 4 : -4) });
+        gsap.set(c, { x: e.dx, y: e.dy + flotte + progresTable * vitesses.at(i), rotation: rot.at(i) + Math.sin(t * 0.6 + i) * 1.1 + e.penche + progresTable * (i % 2 ? 4 : -4) });
       });
     });
   });
+}
+
+/* Plein écran : les deux mots s'écartent puis s'effacent, l'illustration reste seule. */
+function pleinMots() {
+  const mots = $('.plein-mots');
+  if (!mots) return;
+  gsap.fromTo(mots, { opacity: 1 }, { opacity: 0, ease: 'none', scrollTrigger: { trigger: mots.closest('[data-fx="plein-ecran"]'), start: 'top+=30% top', end: 'top+=55% top', scrub: 0.4 } });
 }
 
 /* Polaroïds du portrait : les petits travaux tournent légèrement autour de la photo pendant le défilement. */
@@ -83,7 +185,7 @@ function polaroids() {
 function lettre() {
   const carte = $('[data-effet="lettre"]');
   if (!carte) return;
-  gsap.fromTo(carte, { rotation: -1, y: 0 }, { rotation: 0.6, y: -24, ease: 'none', scrollTrigger: { trigger: carte.parentElement, start: 'top top', end: 'bottom top', scrub: 0.6 } });
+  gsap.fromTo(carte, { y: 0 }, { y: -24, ease: 'none', scrollTrigger: { trigger: carte.parentElement, start: 'top top', end: 'bottom top', scrub: 0.6 } });
 }
 
 /* ----- Projets : filtres et visionneuse ----- */
@@ -93,26 +195,40 @@ function projets() {
   if (!grille || !donnees) return;
   const P = JSON.parse(donnees.textContent);
   const items = $$('.projet', grille);
+  const parSlug = new Map(items.map((li) => [li.id.replace('projet-', ''), li]));
+  const annees = $$('.annee', grille);
   const compte = $('[data-compte]');
-  const boutons = $$('[data-filtre]');
-  const appliquer = (f, maj = true) => {
-    if (!boutons.some((b) => b.dataset.filtre === f)) f = 'tous';
-    boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
+  const bMetier = $$('button[data-filtre]'), bSecteur = $$('button[data-secteur]');
+  const choix = { filtre: 'tous', secteur: 'tous' };
+  const appliquer = (maj = true) => {
+    if (!bMetier.some((b) => b.dataset.filtre === choix.filtre)) choix.filtre = 'tous';
+    if (!bSecteur.some((b) => b.dataset.secteur === choix.secteur)) choix.secteur = 'tous';
+    bMetier.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtre === choix.filtre)));
+    bSecteur.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.secteur === choix.secteur)));
     let n = 0;
-    items.forEach((li) => { const ok = f === 'tous' || li.dataset.cats.split(' ').includes(f); li.classList.toggle('filtre-cache', !ok); if (ok) n++; });
+    const vus = new Set();
+    items.forEach((li) => {
+      const ok = (choix.filtre === 'tous' || li.dataset.cats.split(' ').includes(choix.filtre)) && (choix.secteur === 'tous' || li.dataset.secteur === choix.secteur);
+      li.classList.toggle('filtre-cache', !ok);
+      if (ok) { n++; vus.add(li.dataset.groupe); }
+    });
+    annees.forEach((a) => a.classList.toggle('filtre-cache', !vus.has(a.dataset.annee)));
     if (compte) compte.textContent = String(n);
     if (maj) {
       const u = new URL(location.href);
-      if (f === 'tous') u.searchParams.delete('filtre'); else u.searchParams.set('filtre', f);
+      for (const k of ['filtre', 'secteur']) { if (choix[k] === 'tous') u.searchParams.delete(k); else u.searchParams.set(k, choix[k]); }
       history.replaceState(history.state, '', u.pathname + u.search + u.hash);
-      if (gsap) gsap.fromTo($$('.projet:not(.filtre-cache)', grille), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.03, ease: 'power2.out', clearProps: 'transform,opacity' });
+      if (gsap) gsap.fromTo($$('.projet:not(.filtre-cache)', grille), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.02, ease: 'power2.out', clearProps: 'transform,opacity' });
       rafraichir && rafraichir();
       const haut = $('#liste').getBoundingClientRect().top;
       if (haut < 0) $('#liste').scrollIntoView({ block: 'start' });
     }
   };
-  boutons.forEach((b) => b.addEventListener('click', () => appliquer(b.dataset.filtre)));
-  appliquer(new URLSearchParams(location.search).get('filtre') || 'tous', false);
+  bMetier.forEach((b) => b.addEventListener('click', () => { choix.filtre = b.dataset.filtre; appliquer(); }));
+  bSecteur.forEach((b) => b.addEventListener('click', () => { choix.secteur = b.dataset.secteur; appliquer(); }));
+  const q = new URLSearchParams(location.search);
+  choix.filtre = q.get('filtre') || 'tous'; choix.secteur = q.get('secteur') || 'tous';
+  appliquer(false);
 
   /* Visionneuse. */
   const v = $('[data-visionneuse]');
@@ -138,9 +254,10 @@ function projets() {
   const remplir = () => {
     const p = P[courant];
     $('[data-v-titre]', v).textContent = p.titre;
-    $('[data-v-meta]', v).textContent = p.annee;
+    $('[data-v-meta]', v).textContent = p.annee || p.client;
     $('[data-v-client]', v).textContent = p.client;
     $('[data-v-annee]', v).textContent = p.annee;
+    $('[data-v-annee]', v).parentElement.hidden = !p.annee;
     $('[data-v-role]', v).textContent = p.role;
     $('[data-v-credit]', v).textContent = p.credit || '';
     $('[data-v-credit-bloc]', v).hidden = !p.credit;
@@ -181,7 +298,12 @@ function projets() {
     (retour && document.contains(retour) ? retour : carte)?.focus();
   };
   const changerImage = (d) => { const n = P[courant].images.length; image = (image + d + n) % n; montrer(); };
-  const changerProjet = (d) => { const visibles = P.map((p, i) => i).filter((i) => !items[i].classList.contains('filtre-cache')); const k = visibles.indexOf(courant); ouvrir(P[visibles[(k + d + visibles.length) % visibles.length]].slug); };
+  const changerProjet = (d) => {
+    const visibles = items.filter((li) => !li.classList.contains('filtre-cache')).map((li) => li.id.replace('projet-', ''));
+    if (!visibles.length) return;
+    const k = visibles.indexOf(P[courant].slug);
+    ouvrir(visibles.at((k + d + visibles.length) % visibles.length));
+  };
   $$('[data-projet]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); ouvrir(a.dataset.projet, a); }));
   $('[data-v-fermer]', v).addEventListener('click', fermer);
   $('[data-v-prec]', v).addEventListener('click', () => changerImage(-1));
@@ -245,20 +367,6 @@ function contact() {
       try { await navigator.clipboard.writeText($('[data-courriel-texte]', form).textContent); copier.textContent = copier.dataset.copie; } catch {}
     });
   }
-  /* Carte : un lieu choisi dans la liste fait grossir son point, et inversement. */
-  const lieux = $$('[data-lieu]'), points = $$('[data-point]');
-  if (!lieux.length) return;
-  const activer = (i) => {
-    lieux.forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.lieu === i)));
-    points.forEach((p) => p.classList.toggle('actif', +p.dataset.point === i));
-  };
-  lieux.forEach((b) => {
-    b.addEventListener('click', () => activer(+b.dataset.lieu));
-    if (souris) b.addEventListener('mouseenter', () => activer(+b.dataset.lieu));
-  });
-  if (gsap) {
-    gsap.fromTo(points.map((p) => p.firstElementChild), { scale: 0 }, { scale: 1, duration: 0.6, ease: 'back.out(2)', stagger: 0.12, clearProps: 'transform', scrollTrigger: { trigger: '.carte-svg', start: 'top 70%' } });
-  }
 }
 
 /* ----- Intro et ouvertures ----- */
@@ -283,6 +391,7 @@ demarrer({
     croquis();
     table();
     polaroids();
+    pleinMots();
     lettre();
     projets();
     contact();

@@ -5,14 +5,8 @@ import { titre } from '../gabarits/commun.mjs';
 
 export const page = { cle: 'contact', fichier: 'contact', imagePartage: 'grok/contact-ouverture-1280.webp' };
 
-/* Contour schématique de la France (latitude, longitude), projeté en x/y. */
-const CONTOUR = [[51.05, 2.5], [50.6, 3.2], [50.1, 4.2], [49.9, 4.85], [49.5, 5.9], [49.1, 6.8], [49.0, 8.2], [48.3, 7.75], [47.6, 7.55], [47.4, 6.9], [46.4, 6.1], [46.2, 6.8], [45.9, 7.0], [45.1, 6.65], [44.4, 6.9], [43.8, 7.5], [43.1, 6.2], [43.25, 5.3], [43.4, 4.6], [43.45, 3.6], [43.1, 3.05], [42.45, 3.15], [42.7, 1.75], [42.8, 0.6], [43.0, -0.7], [43.35, -1.8], [44.6, -1.25], [45.6, -1.2], [46.2, -1.5], [47.0, -2.2], [47.3, -2.6], [47.7, -3.4], [48.0, -4.7], [48.6, -4.65], [48.8, -3.1], [48.65, -2.0], [48.7, -1.55], [49.7, -1.9], [49.4, -1.2], [49.35, 0.0], [49.75, 0.35], [50.1, 1.5], [50.95, 1.65]];
-const LAT0 = 51.3, LON0 = -5.2, K = 60, COS = Math.cos(46.5 * Math.PI / 180);
-const xy = ([lat, lon]) => [((lon - LON0) * COS * K).toFixed(1), ((LAT0 - lat) * K).toFixed(1)];
-
 export default (c) => {
   const P = Object.fromEntries(c.donnees.projets.map((p) => [p.slug, p]));
-  const chemin = 'M' + CONTOUR.map((p) => xy(p).join(' ')).join(' L') + ' Z';
   const f = (k) => c.t(`contact.formulaire.${k}`);
   return html`
 <section class="page-ouverture page-ouverture--contact" id="debut">
@@ -58,20 +52,17 @@ export default (c) => {
 </section>
 
 <section class="carte" id="carte">
-  <div class="conteneur carte-grille">
-    <div>
+  <div class="conteneur">
+    <div class="tete-section">
       ${titre(c, 'contact.carte', { attrs: 'data-anime="lignes"' })}
       <p data-anime>${c.t('contact.carte.texte')}</p>
-      <p class="carte-aide" data-anime><span class="aide-tactile">${c.t('contact.carte.aide')}</span><span class="aide-souris">${c.t('contact.carte.aideSouris')}</span></p>
-      <ul class="lieux" data-anime="cascade">${c.donnees.lieux.map((l, i) => html`<li><button type="button" class="lieu" data-lieu="${i}" aria-pressed="false"><strong>${l.nom}</strong> <span>${l.projets.map((s) => P[s].titre).join(' · ')}</span></button></li>`)}</ul>
     </div>
-    <figure class="carte-figure" data-visuel>
-      <svg class="carte-svg" viewBox="0 0 690 640" role="img" aria-labelledby="carte-legende" data-fx="trace">
-        <path class="carte-contour" d="${chemin}" data-fx-trait/>
-        ${c.donnees.lieux.map((l, i) => { const [x, y] = xy([l.lat, l.lon]); return brut(`<g class="lieu-point${l.principal ? ' lieu-point--principal' : ''}" data-point="${i}" data-superpose><circle cx="${x}" cy="${y}" r="${l.principal ? 11 : 8}"/></g>`); })}
-      </svg>
-      <figcaption id="carte-legende">${c.t('contact.carte.legende')}</figcaption>
-    </figure>
+    <ul class="lieux-grille" data-anime="cascade">${c.donnees.lieux.map((l) => html`<li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>${l.nom}</p>
+      <ul class="lieu-projets">${l.projets.slice(0, 3).map((s) => html`<li><a href="${c.url('projets', '', `projet=${s}`)}" data-libelle="${c.libelle('projets')}">
+        ${c.media({ nom: P[s].images[0].nom, alt: P[s].images[0].alt, classe: 'media--oeuvre', sizes: '120px' })}
+        <span>${P[s].titre}</span></a></li>`)}</ul>
+    </li>`)}</ul>
   </div>
 </section>
 `;

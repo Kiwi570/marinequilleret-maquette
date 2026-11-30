@@ -9,10 +9,13 @@ export function crayon(classe = '', attrs = '') {
 }
 
 /* Titre dont un mot est entouré au crayon (effet « crayonne » : trait qui se dessine au défilement). */
-export function titre(c, base, { niveau = 'h2', classe = '', attrs = '', apres = false, avant = true } = {}) {
+export function titre(c, base, { niveau = 'h2', classe = '', attrs = '', apres = false, avant = true, trait = niveau === 'h1' } = {}) {
   const a = avant ? c.t(`${base}.titre1`) : '';
   const b = apres ? c.t(`${base}.titre2`) : '';
-  return html`<${brut(niveau)} class="titre ${classe}"${brut(attrs ? ' ' + attrs : '')}>${a}${avant ? ' ' : ''}<span class="entoure" data-effet="crayonne">${c.t(`${base}.mot`)}</span>${apres ? ' ' : ''}${b}</${brut(niveau)}>`;
+  const mot = trait
+    ? html`<span class="entoure" data-effet="crayonne">${c.t(`${base}.mot`)}</span>`
+    : html`<span class="mot-couleur">${c.t(`${base}.mot`)}</span>`;
+  return html`<${brut(niveau)} class="titre ${classe}"${brut(attrs ? ' ' + attrs : '')}>${a}${avant ? ' ' : ''}${mot}${apres ? ' ' : ''}${b}</${brut(niveau)}>`;
 }
 
 /* Appel final, commun à toutes les pages (fond bleu nuit, pointes de crayons). */
@@ -21,7 +24,7 @@ export function appelFinal(c) {
   ${c.media({ nom: 'grok/appel-fond', alt: c.s('appel.alt'), classe: 'appel-fond', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="conteneur appel-contenu">
     <p class="surtitre" data-anime>${c.t('appel.surtitre')}</p>
-    ${titre(c, 'appel', { apres: true, classe: 'titre--clair' })}
+    ${titre(c, 'appel', { apres: true, classe: 'titre--clair', trait: true })}
     <p class="appel-texte" data-anime>${c.t('appel.texte')}</p>
     <p class="appel-actions" data-anime>${c.lien('contact', { classe: 'bouton bouton--clair', texte: c.t('appel.action'), attrs: 'data-survol="magnetique"' })} <span>${c.t('appel.ou')} <a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></span></p>
   </div>

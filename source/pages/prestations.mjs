@@ -39,9 +39,9 @@ export default (c) => {
       </div>
       <div class="offre-exemples">
         <p class="surtitre">${c.t('prestations.exemples')}</p>
-        <ul data-anime="cascade" class="exemples exemples--${o.exemples.length}">${o.exemples.map((s) => html`<li><a href="${c.url('projets', '', `projet=${s}`)}" data-libelle="${c.libelle('projets')}" style="--teinte:${P[s].couleur}">
-          ${c.media({ nom: P[s].images[0].nom, alt: P[s].images[0].alt, classe: 'media--oeuvre', sizes: '(max-width: 760px) 44vw, 18vw' })}
-          <span>${P[s].titre}</span></a></li>`)}</ul>
+        <ul data-anime="cascade" class="exemples exemples--${o.exemples.length === 1 ? 'seul' : o.exemples.length}">${(o.exemples.length === 1 ? P[o.exemples[0]].images.map((im) => [o.exemples[0], im]) : o.exemples.map((s) => [s, P[s].images[0]])).map(([s, im]) => html`<li><a href="${c.url('projets', '', `projet=${s}`)}" data-libelle="${c.libelle('projets')}" style="--teinte:${P[s].couleur}">
+          ${c.media({ nom: im.nom, alt: im.alt, classe: 'media--oeuvre', sizes: o.exemples.length === 1 ? '(max-width: 760px) 92vw, 26vw' : '(max-width: 760px) 44vw, 18vw' })}
+          <span><span class="pastille" aria-hidden="true"></span>${P[s].titre}</span></a></li>`)}</ul>
       </div>
     </article>`)}
   </div>

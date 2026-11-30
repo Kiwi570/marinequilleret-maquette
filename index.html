@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/caprasimo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF6EE">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -115,58 +115,71 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </p>
     <p class="hero-info hero-apparait" data-info-cle data-anime="gsap">13 ans · 33 projets à voir · Montpellier</p>
   </div>
-  <div class="hero-table" data-effet="table" role="group" aria-label="Quelques travaux de Marine">
-    <a class="hero-carte carte-a" href="/projets?projet=mathilde-garcia" data-libelle="Projets" aria-label="Mathilde Garcia, généalogiste">
+  <div class="hero-table" data-effet="table" data-grille="manipuler" role="group" aria-label="Quelques travaux de Marine">
+    <a class="hero-carte carte-a" href="/projets?projet=mathilde-garcia" data-libelle="Projets" aria-label="Mathilde Garcia, généalogiste" draggable="false">
       <figure class="media media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 22vw" alt="Illustration du bureau de la généalogiste : photos anciennes, loupe, café" width="1600" height="900" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 24vw" alt="Illustration du bureau de la généalogiste : photos anciennes, loupe, café" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </a><a class="hero-carte carte-b" href="/projets?projet=royaume-bleu" data-libelle="Projets" aria-label="Le Royaume Bleu">
+    </a><a class="hero-carte carte-b" href="/projets?projet=quartier-du-fort" data-libelle="Projets" aria-label="Quartier du Fort" draggable="false">
       <figure class="media media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/royaume-bleu-2-1600.webp" srcset="/assets/images/projets/royaume-bleu-2-480.webp 480w, /assets/images/projets/royaume-bleu-2-960.webp 960w, /assets/images/projets/royaume-bleu-2-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 22vw" alt="Illustration bleue : un enfant sous un arbre en fleurs" width="1600" height="955" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/quartier-du-fort-1-1600.webp" srcset="/assets/images/projets/quartier-du-fort-1-480.webp 480w, /assets/images/projets/quartier-du-fort-1-960.webp 960w, /assets/images/projets/quartier-du-fort-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 24vw" alt="Triptyque Une démarche co-construite" width="1600" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </a><a class="hero-carte carte-c" href="/projets?projet=carrousel" data-libelle="Projets" aria-label="Carrousel vénitien">
+    </a><a class="hero-carte carte-c" href="/projets?projet=carrousel" data-libelle="Projets" aria-label="Carrousel vénitien" draggable="false">
       <figure class="media media--oeuvre" data-iris-centre style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 22vw" alt="Illustration en couleur du carrousel vénitien" width="1600" height="1122" fetchpriority="high" loading="eager" decoding="async">
+    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 24vw" alt="Illustration en couleur du carrousel vénitien" width="1600" height="1122" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
-    </a><a class="hero-carte carte-d" href="/projets?projet=tosta" data-libelle="Projets" aria-label="Tosta">
+    </a><a class="hero-carte carte-d" href="/projets?projet=tosta" data-libelle="Projets" aria-label="Tosta" draggable="false">
       <figure class="media media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/tosta-2-1600.webp" srcset="/assets/images/projets/tosta-2-480.webp 480w, /assets/images/projets/tosta-2-960.webp 960w, /assets/images/projets/tosta-2-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 22vw" alt="Affiche Tosta verte" width="1600" height="1829" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/tosta-2-1600.webp" srcset="/assets/images/projets/tosta-2-480.webp 480w, /assets/images/projets/tosta-2-960.webp 960w, /assets/images/projets/tosta-2-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 24vw" alt="Affiche Tosta verte" width="1600" height="1829" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </a><a class="hero-carte carte-e" href="/projets?projet=le-botanique" data-libelle="Projets" aria-label="Le Botanique">
+    </a><a class="hero-carte carte-e" href="/projets?projet=le-botanique" data-libelle="Projets" aria-label="Le Botanique" draggable="false">
       <figure class="media media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 22vw" alt="Tasses émaillées aux feuillages bleus" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 24vw" alt="Tasses émaillées aux feuillages bleus" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
     </a>
+    <button type="button" class="table-ranger" data-ranger>Ranger la table</button>
+    <p class="table-indice" aria-hidden="true"><span class="aide-souris">Attrapez un dessin, posez-le ailleurs</span><span class="aide-tactile">Faites glisser un dessin</span></p>
   </div>
 </section>
 <section class="manifeste" id="univers">
   <div class="conteneur manifeste-grille">
     <div>
       <p class="surtitre" data-anime>Mon univers</p>
-      <p class="manifeste-texte" data-anime="mots">J’ai un univers coloré et plein de tendresse. J’aime travailler sur les petits détails, souligner la poésie du quotidien et utiliser l’illustration comme un véritable outil pédagogique.</p>
+      <p class="manifeste-texte" data-anime="mots">J’ai un univers <strong>coloré</strong> et plein de <strong>tendresse</strong>. J’aime travailler sur les petits détails, souligner la <strong>poésie du quotidien</strong> et utiliser l’illustration comme un véritable outil pédagogique.</p>
       <p class="signature" data-anime>Marine</p>
     </div>
     <figure class="media manifeste-media media--oeuvre" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/royaume-bleu-4-1600.webp" srcset="/assets/images/projets/royaume-bleu-4-480.webp 480w, /assets/images/projets/royaume-bleu-4-960.webp 960w, /assets/images/projets/royaume-bleu-4-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 40vw" alt="Illustration à l’aquarelle du Royaume Bleu : une fête sous les lampions" width="1600" height="962" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/osez-votre-sante-1-1600.webp" srcset="/assets/images/projets/osez-votre-sante-1-480.webp 480w, /assets/images/projets/osez-votre-sante-1-960.webp 960w, /assets/images/projets/osez-votre-sante-1-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 40vw" alt="Illustration nocturne pour Osez votre santé : une marguerite qui dort sous la lune" width="1600" height="1033" loading="lazy" decoding="async">
   </picture>
 </figure>
+  </div>
+</section>
+<section class="plein" id="royaume-bleu" data-fx="plein-ecran" style="--fx-longueur: 210svh" aria-label="Le Royaume Bleu en plein écran">
+  <div data-collant>
+    <figure class="media plein-media" data-fx-cible style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/royaume-bleu-1-1600.webp" srcset="/assets/images/projets/royaume-bleu-1-480.webp 480w, /assets/images/projets/royaume-bleu-1-960.webp 960w, /assets/images/projets/royaume-bleu-1-1600.webp 1600w" sizes="100vw" alt="Illustration bleue du Royaume Bleu : une maison champignon dans la forêt" width="1600" height="920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <p class="plein-mots" aria-hidden="true" data-audit-ignorer><span data-fx-ecarte="g">La poésie</span> <span data-fx-ecarte="d">du quotidien</span></p>
+    <p class="plein-legende" data-fx-apres>Le Royaume Bleu, éditions Planétoïdes, 2021 · maquette et illustrations · <a href="/projets?projet=royaume-bleu" data-libelle="Projets">Voir le projet</a></p>
   </div>
 </section>
 <section class="selection" id="selection" data-effet="teinte">
   <div class="conteneur">
     <div class="tete-section">
-      <h2 class="titre " data-anime="lignes">Quelques <span class="entoure" data-effet="crayonne">histoires</span> en images</h2>
+      <h2 class="titre " data-anime="lignes">Quelques <span class="mot-couleur">histoires</span> en images</h2>
       <p data-anime>Sensible aux histoires qui façonnent chaque projet : expositions, livres jeunesse, identités, devantures.</p>
     </div>
     <div class="choix-grille">
@@ -174,11 +187,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="choix-lien" href="/projets?projet=arctique" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Illustration de l’exposition : manchots et kayakiste sur la banquise" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Illustration de l’exposition : manchots et kayakiste sur la banquise" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">IRD, Institut de recherche pour le développement · 2025</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>IRD, Institut de recherche pour le développement · 2025</span>
             <span class="choix-titre">Un océan en mutation</span>
             <span class="choix-role">Réalisation de 17 panneaux : direction artistique, maquette et illustrations</span>
             <span class="choix-ouvrir">Voir le projet</span>
@@ -188,11 +201,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="choix-lien" href="/projets?projet=royaume-bleu" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/royaume-bleu-1-1600.webp" srcset="/assets/images/projets/royaume-bleu-1-480.webp 480w, /assets/images/projets/royaume-bleu-1-960.webp 960w, /assets/images/projets/royaume-bleu-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Illustration bleue : une maison champignon dans la forêt" width="1600" height="920" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/royaume-bleu-5-1600.webp" srcset="/assets/images/projets/royaume-bleu-5-480.webp 480w, /assets/images/projets/royaume-bleu-5-960.webp 960w, /assets/images/projets/royaume-bleu-5-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Couverture du Royaume Bleu" width="1600" height="982" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">Éditions Planétoïdes · 2021</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>Éditions Planétoïdes · 2021</span>
             <span class="choix-titre">Le Royaume Bleu</span>
             <span class="choix-role">Création de la maquette et des illustrations</span>
             <span class="choix-ouvrir">Voir le projet</span>
@@ -202,27 +215,27 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="choix-lien" href="/projets?projet=guide-biblio-explorateurs" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/guide-biblio-explorateurs-1-1600.webp" srcset="/assets/images/projets/guide-biblio-explorateurs-1-480.webp 480w, /assets/images/projets/guide-biblio-explorateurs-1-960.webp 960w, /assets/images/projets/guide-biblio-explorateurs-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Le Guide pour biblio-explorateurs et ses marque-pages" width="1600" height="2133" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/guide-biblio-explorateurs-1-1600.webp" srcset="/assets/images/projets/guide-biblio-explorateurs-1-480.webp 480w, /assets/images/projets/guide-biblio-explorateurs-1-960.webp 960w, /assets/images/projets/guide-biblio-explorateurs-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Le Guide pour biblio-explorateurs et ses marque-pages" width="1600" height="2133" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">Service de culture scientifique, Université de Montpellier · 2024</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>Service de culture scientifique, Université de Montpellier · 2024</span>
             <span class="choix-titre">Guide pour biblio-explorateurs</span>
             <span class="choix-role">Direction artistique et création de la maquette du livre</span>
             <span class="choix-ouvrir">Voir le projet</span>
           </span>
         </a>
-      </article><article class="choix" style="--teinte:#6E2D82" data-teinte="#6E2D82">
-        <a class="choix-lien" href="/projets?projet=tosta" data-libelle="Projets">
+      </article><article class="choix" style="--teinte:#8A6451" data-teinte="#8A6451">
+        <a class="choix-lien" href="/projets?projet=caroline-terral" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/tosta-1-1600.webp" srcset="/assets/images/projets/tosta-1-480.webp 480w, /assets/images/projets/tosta-1-960.webp 960w, /assets/images/projets/tosta-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Affiche Tosta violette" width="1600" height="1829" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/caroline-terral-1-1600.webp" srcset="/assets/images/projets/caroline-terral-1-480.webp 480w, /assets/images/projets/caroline-terral-1-960.webp 960w, /assets/images/projets/caroline-terral-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Affiches du spectacle collées dans un couloir de métro" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">Tosta, sandwichs à Paris · 2020</span>
-            <span class="choix-titre">Tosta</span>
-            <span class="choix-role">Création du logotype, de l’identité visuelle et des différents supports graphiques</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>Caroline Terral, coach, formatrice et conférencière · 2023-2024</span>
+            <span class="choix-titre">Caroline Terral et Maman CRAQUE !</span>
+            <span class="choix-role">Refonte graphique, création d’affiche, de flyer et de carte de vœux, création d’un personnage original en illustration</span>
             <span class="choix-ouvrir">Voir le projet</span>
           </span>
         </a>
@@ -230,11 +243,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="choix-lien" href="/projets?projet=france-nature-environnement" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/france-nature-environnement-1-1600.webp" srcset="/assets/images/projets/france-nature-environnement-1-480.webp 480w, /assets/images/projets/france-nature-environnement-1-960.webp 960w, /assets/images/projets/france-nature-environnement-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Brochure agroécologie posée sur fond jaune" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/france-nature-environnement-1-1600.webp" srcset="/assets/images/projets/france-nature-environnement-1-480.webp 480w, /assets/images/projets/france-nature-environnement-1-960.webp 960w, /assets/images/projets/france-nature-environnement-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Brochure agroécologie posée sur fond jaune" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">France Nature Environnement · 2023</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>France Nature Environnement · 2023</span>
             <span class="choix-titre">Brochure Natura 2000 et mascottes</span>
             <span class="choix-role">Création et DA de la brochure, création des illustrations ; création d’une série d’illustrations type « mascotte »</span>
             <span class="choix-ouvrir">Voir le projet</span>
@@ -244,11 +257,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="choix-lien" href="/projets?projet=petits-commerces" data-libelle="Projets">
           <figure class="media choix-media media--oeuvre" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/projets/petits-commerces-4-1600.webp" srcset="/assets/images/projets/petits-commerces-4-480.webp 480w, /assets/images/projets/petits-commerces-4-960.webp 960w, /assets/images/projets/petits-commerces-4-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Rue du Château-d’Eau dessinée" width="1600" height="1131" loading="lazy" decoding="async">
+    <img src="/assets/images/projets/petits-commerces-4-1600.webp" srcset="/assets/images/projets/petits-commerces-4-480.webp 480w, /assets/images/projets/petits-commerces-4-960.webp 960w, /assets/images/projets/petits-commerces-4-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 30vw" alt="Rue du Château-d’Eau dessinée" width="1600" height="1131" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-texte">
-            <span class="choix-meta">Commerces du quartier du Château-d’Eau, Paris 10e · 2020</span>
+            <span class="choix-meta"><span class="pastille" aria-hidden="true"></span>Commerces du quartier du Château-d’Eau, Paris 10e · 2020</span>
             <span class="choix-titre">Petits commerces</span>
             <span class="choix-role">Illustrations</span>
             <span class="choix-ouvrir">Voir le projet</span>
@@ -259,99 +272,75 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="centre" data-anime><a href="/projets" class="bouton" data-libelle="Projets" data-survol="magnetique">Voir les 33 projets</a></p>
   </div>
 </section>
-<section class="metiers" id="metiers">
-  <div class="conteneur">
-    <h2 class="titre " data-anime="lignes">Deux métiers, <span class="entoure" data-effet="crayonne">un crayon</span></h2>
-    <div class="metiers-grille">
-      <article class="metier">
-        <figure class="media metier-media media--oeuvre" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/projets/le-botanique-2-1600.webp" srcset="/assets/images/projets/le-botanique-2-480.webp 480w, /assets/images/projets/le-botanique-2-960.webp 960w, /assets/images/projets/le-botanique-2-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Menu du Botanique" width="1600" height="1113" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <h3>Graphiste</h3>
-        <p>J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique.</p>
-        <ul class="puces" data-anime="cascade"><li>Identité visuelle et logotype</li><li>Plaquette, flyer, rapport annuel, magazine</li><li>Bannières web, newsletter, GIF personnalisé</li><li>Présentations d’entreprise (PowerPoint, InDesign)</li></ul>
-      </article>
-      <article class="metier">
-        <figure class="media metier-media media--oeuvre" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/projets/2pao-1-1600.webp" srcset="/assets/images/projets/2pao-1-480.webp 480w, /assets/images/projets/2pao-1-960.webp 960w, /assets/images/projets/2pao-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Portrait illustré d’une soignante" width="1600" height="1067" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <h3>Illustratrice</h3>
-        <p>Passionnée par la création d’images sous toutes ses formes, dessin à l’ordinateur ou à la main.</p>
-        <ul class="puces" data-anime="cascade"><li>Vulgarisation scientifique et supports pédagogiques</li><li>Illustration d’articles et de lettres d’information</li><li>Livres jeunesse</li><li>Storyboards sous Illustrator</li></ul>
-      </article>
-    </div>
-    <p class="centre" data-anime><a href="/prestations" class="bouton bouton--contour" data-libelle="Prestations">Voir les prestations</a></p>
-  </div>
-</section>
 <section class="croquis" id="croquis">
-  <div class="conteneur">
-    <div class="tete-section">
-      <h2 class="titre " data-anime="lignes">Du croquis <span class="entoure" data-effet="crayonne">à l’image</span></h2>
-      <p data-anime>Trois illustrations pour Hérault Logement, du premier croquis au trait jusqu’à la couleur. Faites défiler : la couleur arrive.</p>
+  <div class="conteneur croquis-grille">
+    <div class="croquis-texte">
+      <h2 class="titre titre--clair" data-anime="lignes">Du croquis <span class="mot-couleur">à l’image</span></h2>
+      <p data-anime>Trois illustrations pour Hérault Logement, du premier croquis au trait jusqu’à la couleur.</p>
+      <div class="croquis-onglets" role="group" aria-label="Choisir une illustration">
+        <button type="button" class="croquis-onglet" data-paire="0" aria-pressed="true">
+          <figure class="media onglet-vignette media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pages/croquis-1-couleur-480.webp" srcset="/assets/images/pages/croquis-1-couleur-480.webp 480w" sizes="64px" alt="" width="480" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span>RSE</span></button><button type="button" class="croquis-onglet" data-paire="1" aria-pressed="false">
+          <figure class="media onglet-vignette media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pages/croquis-2-couleur-480.webp" srcset="/assets/images/pages/croquis-2-couleur-480.webp 480w" sizes="64px" alt="" width="480" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span>Proximité</span></button><button type="button" class="croquis-onglet" data-paire="2" aria-pressed="false">
+          <figure class="media onglet-vignette media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pages/croquis-3-couleur-480.webp" srcset="/assets/images/pages/croquis-3-couleur-480.webp 480w" sizes="64px" alt="" width="480" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span>Propriétaire</span></button>
+      </div>
+      <p class="croquis-aide"><span class="aide-souris">Tirez le crayon pour révéler la couleur</span><span class="aide-tactile">Faites glisser le crayon pour révéler la couleur</span></p>
+      <p class="croquis-lien"><a href="/projets?projet=herault-logement" class="bouton bouton--clair" data-libelle="Projets">Voir le projet Hérault Logement</a></p>
     </div>
-    <div class="croquis-rangee">
-      <figure class="croquis-cadre" data-effet="croquis">
-        <div class="croquis-images">
-          <figure class="media croquis-couleur media--oeuvre" style="--cadrage:50% 50%">
+    <figure class="croquis-cadre" data-effet="croquis">
+      <div class="croquis-images">
+        <figure class="media croquis-couleur media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/pages/croquis-1-couleur-480.webp" srcset="/assets/images/pages/croquis-1-couleur-480.webp 480w" sizes="(max-width: 760px) 70vw, 30vw" alt="Illustration finale : RSE" width="480" height="480" loading="lazy" decoding="async">
+    <img src="/assets/images/pages/croquis-1-couleur-480.webp" srcset="/assets/images/pages/croquis-1-couleur-480.webp 480w" sizes="(max-width: 760px) 74vw, 460px" alt="Illustration finale : RSE" width="480" height="480" loading="lazy" decoding="async">
   </picture>
 </figure>
-          <figure class="media croquis-trait media--oeuvre" style="--cadrage:50% 50%">
+        <figure class="media croquis-trait media--oeuvre" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/pages/croquis-1-trait-600.webp" srcset="/assets/images/pages/croquis-1-trait-480.webp 480w, /assets/images/pages/croquis-1-trait-600.webp 600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Croquis : RSE" width="600" height="600" loading="lazy" decoding="async">
+    <img src="/assets/images/pages/croquis-1-trait-600.webp" srcset="/assets/images/pages/croquis-1-trait-480.webp 480w, /assets/images/pages/croquis-1-trait-600.webp 600w" sizes="(max-width: 760px) 74vw, 460px" alt="Croquis : RSE" width="600" height="600" loading="lazy" decoding="async">
   </picture>
 </figure>
-          <span class="croquis-mine" aria-hidden="true"></span>
+        <span class="croquis-mine" aria-hidden="true"></span>
+        <div class="croquis-poignee" role="slider" tabindex="0" aria-label="Révéler la couleur" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 %">
+          <svg viewBox="0 0 24 120" width="24" height="120" aria-hidden="true" focusable="false"><rect x="4" y="2" width="16" height="92" rx="3" fill="#C2412A"/><rect x="4" y="2" width="16" height="10" rx="3" fill="#E9A23B"/><path d="M4 94h16l-8 22z" fill="#EBD3B0"/><path d="M9.5 108h5l-2.5 8z" fill="#2A2420"/></svg>
         </div>
-        <figcaption><strong>RSE</strong> <span>Croquis → Illustration finale</span></figcaption>
-      </figure><figure class="croquis-cadre" data-effet="croquis">
-        <div class="croquis-images">
-          <figure class="media croquis-couleur media--oeuvre" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/pages/croquis-2-couleur-480.webp" srcset="/assets/images/pages/croquis-2-couleur-480.webp 480w" sizes="(max-width: 760px) 70vw, 30vw" alt="Illustration finale : Proximité" width="480" height="480" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <figure class="media croquis-trait media--oeuvre" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/pages/croquis-2-trait-960.webp" srcset="/assets/images/pages/croquis-2-trait-480.webp 480w, /assets/images/pages/croquis-2-trait-960.webp 960w" sizes="(max-width: 760px) 70vw, 30vw" alt="Croquis : Proximité" width="960" height="960" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <span class="croquis-mine" aria-hidden="true"></span>
-        </div>
-        <figcaption><strong>Proximité</strong> <span>Croquis → Illustration finale</span></figcaption>
-      </figure><figure class="croquis-cadre" data-effet="croquis">
-        <div class="croquis-images">
-          <figure class="media croquis-couleur media--oeuvre" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/pages/croquis-3-couleur-480.webp" srcset="/assets/images/pages/croquis-3-couleur-480.webp 480w" sizes="(max-width: 760px) 70vw, 30vw" alt="Illustration finale : Propriétaire" width="480" height="480" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <figure class="media croquis-trait media--oeuvre" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/pages/croquis-3-trait-600.webp" srcset="/assets/images/pages/croquis-3-trait-480.webp 480w, /assets/images/pages/croquis-3-trait-600.webp 600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Croquis : Propriétaire" width="600" height="600" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <span class="croquis-mine" aria-hidden="true"></span>
-        </div>
-        <figcaption><strong>Propriétaire</strong> <span>Croquis → Illustration finale</span></figcaption>
-      </figure>
-    </div>
-    <p class="centre" data-anime><a href="/projets?projet=herault-logement" class="bouton bouton--contour" data-libelle="Projets">Voir le projet Hérault Logement</a></p>
+      </div>
+      <figcaption><strong data-croquis-nom>RSE</strong> <span>Croquis → Illustration finale</span></figcaption>
+    </figure>
   </div>
+  <script type="application/json" id="donnees-croquis">[{"cle":"rse","nom":"RSE","trait":"pages/croquis-1-trait","couleur":"pages/croquis-1-couleur","lt":[480,600],"lc":[480],"altTrait":"Croquis : RSE","altCouleur":"Illustration finale : RSE"},{"cle":"proximite","nom":"Proximité","trait":"pages/croquis-2-trait","couleur":"pages/croquis-2-couleur","lt":[480,960],"lc":[480],"altTrait":"Croquis : Proximité","altCouleur":"Illustration finale : Proximité"},{"cle":"proprietaire","nom":"Propriétaire","trait":"pages/croquis-3-trait","couleur":"pages/croquis-3-couleur","lt":[480,600],"lc":[480],"altTrait":"Croquis : Propriétaire","altCouleur":"Illustration finale : Propriétaire"}]</script>
 </section>
 <section class="confiance" id="clients">
   <div class="conteneur">
-    <h2 class="titre " data-anime="lignes">Des clients <span class="entoure" data-effet="crayonne">passionnés</span> de toutes tailles, de tous secteurs</h2>
-    <ul class="chiffres-liste" data-anime="cascade">
-      <li><strong class="chiffre" data-compteur="13">13</strong> <span>ans d’accompagnement</span></li>
-      <li><strong class="chiffre" data-compteur="33">33</strong> <span>projets à voir sur ce site</span></li>
-      <li><strong class="chiffre" data-compteur="17">17</strong> <span>panneaux pour l’exposition Arctique de l’IRD</span></li>
-    </ul>
+    <div class="tete-section">
+      <h2 class="titre " data-anime="lignes">Ils m’ont fait <span class="mot-couleur">confiance</span></h2>
+      <p data-anime>Des clients passionnés de toutes tailles, de tous secteurs : instituts de recherche, universités, associations, collectivités, commerces et indépendants.</p>
+    </div>
+    <div class="confiance-grille">
+      <ul class="chiffres-liste" data-anime="cascade">
+        <li><strong class="chiffre" data-compteur="13">13</strong> <span>ans d’accompagnement</span></li>
+        <li><strong class="chiffre" data-compteur="33">33</strong> <span>projets à voir sur ce site</span></li>
+        <li><strong class="chiffre" data-compteur="17">17</strong> <span>panneaux pour l’exposition Arctique de l’IRD</span></li>
+      </ul>
+      <figure class="citation">
+        <p class="surtitre" data-anime>Ce qu’en disent mes clients</p>
+        <blockquote data-anime="mots"><p>« Nous avons eu le grand plaisir de travailler avec Marine Quilleret pour notre exposition sur l’océan arctique. Sa créativité, son professionnalisme et son souci du détail ont largement dépassé nos attentes. Marine a su capturer l’essence de notre thème avec brio, et ses visuels ont véritablement donné vie à notre projet. Nous la recommandons vivement à quiconque cherche une graphiste talentueuse et dédiée. Merci, Marine, pour votre travail exceptionnel ! »</p></blockquote>
+        <figcaption data-anime><strong>Julie Sansoulet</strong><br>Responsable du service communication et culture scientifique, IRD Occitanie<br><a href="/projets?projet=arctique" class="lien-fleche" data-libelle="Projets">Voir l’exposition</a></figcaption>
+      </figure>
+    </div>
   </div>
   <div class="ruban-section">
     <div class="ruban" id="ruban-clients" data-boucle-css data-ruban data-visuel data-effet="ruban-clients" role="region" aria-label="Logos de clients">
@@ -432,20 +421,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <button type="button" class="ruban-pause" data-pause-pour="ruban-clients" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
   </div>
 </section>
-<section class="temoignage" id="temoignage">
-  <div class="conteneur temoignage-grille">
-    <figure class="media temoignage-media media--oeuvre" data-fx="zoom" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/projets/arctique-2-1600.webp" srcset="/assets/images/projets/arctique-2-480.webp 480w, /assets/images/projets/arctique-2-960.webp 960w, /assets/images/projets/arctique-2-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="Illustration de la banquise et des eaux arctiques" width="1600" height="914" loading="lazy" decoding="async">
-  </picture>
-</figure>
-    <figure class="citation">
-      <p class="surtitre" data-anime>Ce qu’en disent mes clients</p>
-      <blockquote data-anime="mots"><p>« Nous avons eu le grand plaisir de travailler avec Marine Quilleret pour notre exposition sur l’océan arctique. Sa créativité, son professionnalisme et son souci du détail ont largement dépassé nos attentes. Marine a su capturer l’essence de notre thème avec brio, et ses visuels ont véritablement donné vie à notre projet. Nous la recommandons vivement à quiconque cherche une graphiste talentueuse et dédiée. Merci, Marine, pour votre travail exceptionnel ! »</p></blockquote>
-      <figcaption data-anime><strong>Julie Sansoulet</strong><br>Responsable du service communication et culture scientifique, IRD Occitanie<br><a href="/projets?projet=arctique" class="lien-fleche" data-libelle="Projets">Voir l’exposition</a></figcaption>
-    </figure>
-  </div>
-</section>
 <section class="apercu-portrait" id="portrait">
   <div class="conteneur apercu-grille">
     <div class="polaroid" data-fx="vitesse" data-fx-force="3">
@@ -456,7 +431,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     </div>
     <div>
-      <h2 class="titre " data-anime="lignes">Disponible, à l’écoute et <span class="entoure" data-effet="crayonne">rigoureuse</span></h2>
+      <h2 class="titre " data-anime="lignes">Disponible, à l’écoute et <span class="mot-couleur">rigoureuse</span></h2>
       <p data-anime>Graphiste spécialisée en illustration à Montpellier, j’accompagne des institutions, des associations, des commerces et des indépendants.</p>
       <p data-anime><a href="/portrait" class="bouton bouton--contour" data-libelle="Portrait">Lire mon portrait</a></p>
     </div>

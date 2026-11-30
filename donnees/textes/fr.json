@@ -97,13 +97,16 @@
       "action": "Dire bonjour ou demander un devis",
       "action2": "Voir les projets",
       "info": "13 ans · 33 projets à voir · Montpellier",
-      "region": "Quelques travaux de Marine"
+      "region": "Quelques travaux de Marine",
+      "indice": "Attrapez un dessin, posez-le ailleurs",
+      "indiceTactile": "Faites glisser un dessin",
+      "ranger": "Ranger la table"
     },
     "manifeste": {
       "surtitre": "Mon univers",
-      "texte": "J’ai un univers coloré et plein de tendresse. J’aime travailler sur les petits détails, souligner la poésie du quotidien et utiliser l’illustration comme un véritable outil pédagogique.",
+      "texte": "J’ai un univers <strong>coloré</strong> et plein de <strong>tendresse</strong>. J’aime travailler sur les petits détails, souligner la <strong>poésie du quotidien</strong> et utiliser l’illustration comme un véritable outil pédagogique.",
       "signature": "Marine",
-      "alt": "Illustration à l’aquarelle du Royaume Bleu : une fête sous les lampions"
+      "alt": "Illustration nocturne pour Osez votre santé : une marguerite qui dort sous la lune"
     },
     "selection": {
       "titre1": "Quelques",
@@ -113,32 +116,25 @@
       "lien": "Voir les 33 projets",
       "ouvrir": "Voir le projet"
     },
-    "metiers": {
-      "titre1": "Deux métiers,",
-      "mot": "un crayon",
-      "graphiste": "Graphiste",
-      "graphisteTexte": "J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique.",
-      "graphisteListe": "Identité visuelle et logotype|Plaquette, flyer, rapport annuel, magazine|Bannières web, newsletter, GIF personnalisé|Présentations d’entreprise (PowerPoint, InDesign)",
-      "illustratrice": "Illustratrice",
-      "illustratriceTexte": "Passionnée par la création d’images sous toutes ses formes, dessin à l’ordinateur ou à la main.",
-      "illustratriceListe": "Vulgarisation scientifique et supports pédagogiques|Illustration d’articles et de lettres d’information|Livres jeunesse|Storyboards sous Illustrator",
-      "lien": "Voir les prestations"
-    },
     "croquis": {
       "titre1": "Du croquis",
       "mot": "à l’image",
-      "texte": "Trois illustrations pour Hérault Logement, du premier croquis au trait jusqu’à la couleur. Faites défiler : la couleur arrive.",
+      "texte": "Trois illustrations pour Hérault Logement, du premier croquis au trait jusqu’à la couleur.",
       "trait": "Croquis",
       "couleur": "Illustration finale",
       "rse": "RSE",
       "proximite": "Proximité",
       "proprietaire": "Propriétaire",
-      "lien": "Voir le projet Hérault Logement"
+      "lien": "Voir le projet Hérault Logement",
+      "aide": "Tirez le crayon pour révéler la couleur",
+      "aideTactile": "Faites glisser le crayon pour révéler la couleur",
+      "poignee": "Révéler la couleur",
+      "onglets": "Choisir une illustration"
     },
     "confiance": {
-      "titre1": "Des clients",
-      "mot": "passionnés",
-      "titre2": "de toutes tailles, de tous secteurs",
+      "titre1": "Ils m’ont fait",
+      "mot": "confiance",
+      "texte": "Des clients passionnés de toutes tailles, de tous secteurs : instituts de recherche, universités, associations, collectivités, commerces et indépendants.",
       "c1": "ans d’accompagnement",
       "c2": "projets à voir sur ce site",
       "c3": "panneaux pour l’exposition Arctique de l’IRD",
@@ -157,6 +153,14 @@
       "texte": "Graphiste spécialisée en illustration à Montpellier, j’accompagne des institutions, des associations, des commerces et des indépendants.",
       "lien": "Lire mon portrait",
       "alt": "Marine Quilleret à sa table de travail, entourée de maquettes de panneaux"
+    },
+    "plein": {
+      "gauche": "La poésie",
+      "droite": "du quotidien",
+      "legende": "Le Royaume Bleu, éditions Planétoïdes, 2021 · maquette et illustrations",
+      "lien": "Voir le projet",
+      "alt": "Illustration bleue du Royaume Bleu : une maison champignon dans la forêt",
+      "titre": "Le Royaume Bleu en plein écran"
     }
   },
   "projets": {
@@ -182,7 +186,13 @@
     "images": "images",
     "glisser": "Faites glisser ou utilisez les flèches",
     "semblable": "Un projet semblable ? Écrivez-moi",
-    "sansAnnee": "Date non précisée"
+    "sansAnnee": "Date non précisée",
+    "metier": "Métier",
+    "secteurs": "Secteur",
+    "alaune": "À la une",
+    "autres": "Autres projets",
+    "image": "image",
+    "texteUne": "Trois projets qui disent tout de son travail : la science qu’on explique, le livre jeunesse, l’édition soignée."
   },
   "prestations": {
     "surtitre": "Prestations",
@@ -253,7 +263,7 @@
       "deuxAlt": "Illustration bleue du Royaume Bleu : un enfant sous un arbre en fleurs",
       "trois": "L’illustration qui explique",
       "troisTexte": "Les 17 panneaux de l’exposition Un océan en mutation, pour l’IRD.",
-      "troisAlt": "Illustration de l’exposition sur l’Arctique : manchots et kayakiste"
+      "troisAlt": "Trois panneaux de l’exposition Un océan en mutation"
     },
     "outils": {
       "titre1": "À la main ou à",
@@ -306,10 +316,7 @@
     "carte": {
       "titre1": "Des projets de Montpellier",
       "mot": "à Paris",
-      "texte": "Quelques lieux de projets présentés sur ce site.",
-      "legende": "Carte schématique de la France",
-      "aide": "Touchez un lieu pour voir ses projets",
-      "aideSouris": "Survolez un lieu pour voir ses projets"
+      "texte": "Quelques lieux de projets présentés sur ce site."
     }
   },
   "introuvable": {
@@ -319,5 +326,11 @@
     "retour": "Revenir à l’accueil",
     "projets": "Voir les projets",
     "alt": "Une gomme et des copeaux de crayon sur une feuille blanche"
+  },
+  "secteurs": {
+    "tous": "Tous les secteurs",
+    "science": "Science, santé, éducation",
+    "institutions": "Collectivités et institutions",
+    "commerces": "Commerces, éditeurs et indépendants"
   }
 }

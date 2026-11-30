@@ -1,0 +1,17 @@
+{
+ "id": "20261130-151307-complet-cible-partiel",
+ "date": "2026-11-30T15:17:06.585Z",
+ "niveau": "complet",
+ "pages": "/,/projets",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

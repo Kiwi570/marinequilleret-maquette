@@ -42,7 +42,7 @@ export default (c) => {
   <div class="conteneur">
     ${titre(c, 'portrait.univers', { attrs: 'data-anime="lignes"' })}
     <ul class="aime-grille" data-anime="cascade">
-      ${[['un', 'projets/petits-commerces-2', 'petits-commerces'], ['deux', 'projets/royaume-bleu-2', 'royaume-bleu'], ['trois', 'projets/arctique-1', 'arctique']].map(([k, n, s]) => html`<li class="aime-carte" style="--teinte:${P[s].couleur}">
+      ${[['un', 'projets/petits-commerces-2', 'petits-commerces'], ['deux', 'projets/royaume-bleu-2', 'royaume-bleu'], ['trois', 'projets/arctique-3', 'arctique']].map(([k, n, s]) => html`<li class="aime-carte" style="--teinte:${P[s].couleur}">
         <a href="${c.url('projets', '', `projet=${s}`)}" data-libelle="${c.libelle('projets')}">
           ${c.media({ nom: n, alt: c.s(`portrait.univers.${k}Alt`), classe: 'media--oeuvre', sizes: '(max-width: 760px) 92vw, 30vw' })}
           <strong>${c.t(`portrait.univers.${k}`)}</strong>

@@ -5,13 +5,20 @@ import { titre, appelFinal } from '../gabarits/commun.mjs';
 
 export const page = { cle: 'projets', fichier: 'projets', imagePartage: 'projets/royaume-bleu-1-1600.webp' };
 
-const RUBAN = ['carrousel-1', 'tosta-1', 'royaume-bleu-1', 'mathilde-garcia-1', 'arctique-1', 'petits-commerces-2', 'le-botanique-1', 'caroline-terral-1', 'litternature-1', 'quartier-du-fort-1', 'osez-votre-sante-1', 'samtinalit-1'];
+const RUBAN = ['carrousel-2', 'tosta-2', 'royaume-bleu-2', 'mathilde-garcia-2', 'arctique-5', 'petits-commerces-2', 'le-botanique-3', 'caroline-terral-2', 'litternature-2', 'quartier-du-fort-2', 'osez-votre-sante-2', 'samtinalit-2'];
 const CATS = ['identite', 'edition', 'illustration', 'powerpoint'];
+const SECTEURS = ['science', 'institutions', 'commerces'];
+const UNE = [['arctique', 'projets/arctique-2'], ['royaume-bleu', 'projets/royaume-bleu-3'], ['guide-biblio-explorateurs', 'projets/guide-biblio-explorateurs-2']];
 
 export default (c) => {
   const P = c.donnees.projets;
   const parNom = Object.fromEntries(P.flatMap((p) => p.images.map((i) => [i.nom, i.alt])));
-  const annee = (p) => p.annee || c.s('projets.sansAnnee');
+  const annee = (p) => p.annee || '';
+  const parSlug = Object.fromEntries(P.map((p) => [p.slug, p]));
+  /* Rangement par année (la plus récente d'abord), projets sans date à la fin. */
+  const groupe = (p) => (p.annee ? p.annee.slice(-4) : 'autres');
+  const ANNEES = [...new Set(P.map(groupe))].sort((a, b) => (a === 'autres') - (b === 'autres') || b.localeCompare(a));
+  const TRIES = [...P].sort((a, b) => groupe(b).localeCompare(groupe(a)));
   /* Données de la visionneuse : lues par site.js (textes déjà dans la page, sans JavaScript aussi). */
   const json = JSON.stringify(P.map((p) => ({ slug: p.slug, titre: p.titre, client: p.client, annee: annee(p), role: p.role, credit: p.credit, desc: p.desc, couleur: p.couleur, cats: p.cats,
     images: p.images.map((i) => ({ nom: i.nom, alt: i.alt, l: (c.donnees.images[i.nom] || {}).largeurs || [] })) }))).replace(/</g, '\\u003c');
@@ -25,32 +32,63 @@ export default (c) => {
   </div>
   <div class="ruban-travaux" data-iris-centre>
     <div class="ruban-travaux-piste" id="ruban-travaux" data-boucle-css data-ruban data-effet="ruban-travaux" role="region" aria-label="${c.s('projets.region')}">
-      ${[0, 1].map((k) => RUBAN.map((n) => html`<span class="ruban-travail"${k ? brut(' aria-hidden="true"') : ''}>${c.media({ nom: `projets/${n}`, alt: k ? '' : parNom[`projets/${n}`], classe: 'media--oeuvre', priorite: !k && n === 'carrousel-1', sizes: '30vw' })}</span>`))}
+      ${[0, 1].map((k) => RUBAN.map((n) => html`<span class="ruban-travail"${k ? brut(' aria-hidden="true"') : ''}>${c.media({ nom: `projets/${n}`, alt: k ? '' : parNom[`projets/${n}`], classe: 'media--oeuvre', priorite: !k && n === 'carrousel-2', sizes: '30vw' })}</span>`))}
     </div>
     <button type="button" class="ruban-pause ruban-pause--flottant" data-pause-pour="ruban-travaux" data-libelle-pause="${c.s('commun.pause')}" data-libelle-lecture="${c.s('commun.lecture')}"><span data-libelle-bouton>${c.t('commun.pause')}</span></button>
   </div>
 </section>
 
-<section class="liste-projets" id="liste">
+<section class="une" id="une">
   <div class="conteneur">
-    <div class="filtres" role="group" aria-label="${c.s('projets.filtres')}">
-      <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">${c.t('categories.tous')} <span>${P.length}</span></button>
-      ${CATS.map((k) => html`<button type="button" class="filtre" data-filtre="${k}" aria-pressed="false">${c.t(`categories.${k}`)} <span>${P.filter((p) => p.cats.includes(k)).length}</span></button>`)}
-      <p class="filtres-compte" role="status"><span data-compte>${P.length}</span> ${c.t('projets.compte')}</p>
+    <div class="tete-section">
+      <h2 class="titre" data-anime="lignes">${c.t('projets.alaune')}</h2>
+      <p data-anime>${c.t('projets.texteUne')}</p>
     </div>
-    <ul class="projets-grille" data-anime="cascade">
-      ${P.map((p) => html`<li class="projet" id="projet-${p.slug}" data-cats="${p.cats.join(' ')}" style="--teinte:${p.couleur}">
-        <a class="projet-lien" href="${c.url('projets', '', `projet=${p.slug}`)}" data-sans-transition data-projet="${p.slug}">
-          ${c.media({ nom: p.images[0].nom, alt: p.images[0].alt, classe: 'projet-media media--oeuvre', sizes: '(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px' })}
+    <ul class="une-grille" data-anime="cascade">
+      ${UNE.map(([slug, image], i) => { const p = parSlug[slug]; return html`<li class="une-carte une-carte--${i ? 'petite' : 'grande'}">
+        <a href="${c.url('projets', '', `projet=${slug}`)}" data-sans-transition data-projet="${slug}">
+          ${c.media({ nom: image, alt: parNom[image], classe: 'media--oeuvre une-media', sizes: i ? '(max-width: 760px) 92vw, 30vw' : '(max-width: 760px) 92vw, 58vw', attrs: 'data-fx="vitesse" data-fx-force="2"' })}
           <span class="projet-texte">
-            <span class="projet-meta">${annee(p)} · ${p.cats.map((k) => c.s(`categories.${k}`)).join(', ')}</span>
+            <span class="projet-meta"><span class="pastille" style="--teinte:${p.couleur}" aria-hidden="true"></span>${[p.annee, ...p.cats.map((k) => c.s(`categories.${k}`))].filter(Boolean).join(' · ')}</span>
             <span class="projet-titre">${p.titre}</span>
             <span class="projet-client">${p.client}</span>
             <span class="projet-role">${p.role}${p.credit ? ` · ${p.credit}` : ''}</span>
-            <span class="projet-nombre">${p.images.length} ${c.t('projets.images')}</span>
           </span>
         </a>
-      </li>`)}
+      </li>`; })}
+    </ul>
+  </div>
+</section>
+
+<section class="liste-projets" id="liste">
+  <div class="conteneur">
+    <div class="filtres">
+      <div class="filtres-groupe" role="group" aria-label="${c.s('projets.metier')}">
+        <p class="filtres-titre" aria-hidden="true">${c.t('projets.metier')}</p>
+        <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">${c.t('categories.tous')} <span>${P.length}</span></button>
+        ${CATS.map((k) => html`<button type="button" class="filtre" data-filtre="${k}" aria-pressed="false">${c.t(`categories.${k}`)} <span>${P.filter((p) => p.cats.includes(k)).length}</span></button>`)}
+      </div>
+      <div class="filtres-groupe" role="group" aria-label="${c.s('projets.secteurs')}">
+        <p class="filtres-titre" aria-hidden="true">${c.t('projets.secteurs')}</p>
+        <button type="button" class="filtre" data-secteur="tous" aria-pressed="true">${c.t('secteurs.tous')}</button>
+        ${SECTEURS.map((k) => html`<button type="button" class="filtre" data-secteur="${k}" aria-pressed="false">${c.t(`secteurs.${k}`)} <span>${P.filter((p) => p.secteur === k).length}</span></button>`)}
+      </div>
+      <p class="filtres-compte" role="status"><span data-compte>${P.length}</span> ${c.t('projets.compte')}</p>
+    </div>
+    <ul class="projets-grille" data-anime="cascade">
+      ${ANNEES.map((a) => [html`<li class="annee" data-annee="${a}"><span>${a === 'autres' ? c.t('projets.autres') : a}</span></li>`,
+        TRIES.filter((p) => groupe(p) === a).map((p) => html`<li class="projet" id="projet-${p.slug}" data-cats="${p.cats.join(' ')}" data-secteur="${p.secteur}" data-groupe="${a}" style="--teinte:${p.couleur}">
+        <a class="projet-lien" href="${c.url('projets', '', `projet=${p.slug}`)}" data-sans-transition data-projet="${p.slug}">
+          ${c.media({ nom: p.images[0].nom, alt: p.images[0].alt, classe: 'projet-media media--oeuvre', sizes: '(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px' })}
+          <span class="projet-texte">
+            <span class="projet-meta"><span class="pastille" aria-hidden="true"></span>${[p.annee, ...p.cats.map((k) => c.s(`categories.${k}`))].filter(Boolean).join(' · ')}</span>
+            <span class="projet-titre">${p.titre}</span>
+            <span class="projet-client">${p.client}</span>
+            <span class="projet-role">${p.role}${p.credit ? ` · ${p.credit}` : ''}</span>
+            <span class="projet-nombre">${p.images.length} ${p.images.length > 1 ? c.t('projets.images') : c.t('projets.image')}</span>
+          </span>
+        </a>
+      </li>`)])}
     </ul>
   </div>
 </section>

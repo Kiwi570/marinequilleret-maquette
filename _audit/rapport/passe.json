@@ -1,13 +1,14 @@
 {
- "id": "20261130-140949-complet-cible-partiel",
- "date": "2026-11-30T14:12:31.033Z",
+ "id": "20261130-151307-complet-cible-partiel",
+ "date": "2026-11-30T15:17:06.585Z",
  "niveau": "complet",
- "pages": "/,/portrait,/404",
+ "pages": "/,/projets",
  "etapes": [
   "fichiers",
-  "mesures"
+  "mesures",
+  "parcours"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
  "aRegarder": 2,
  "nonLances": 0,

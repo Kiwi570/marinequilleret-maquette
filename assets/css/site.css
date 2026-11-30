@@ -118,20 +118,23 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 
 .manifeste { padding-block: clamp(56px, 8vw, 110px) clamp(40px, 6vw, 80px); }
 .manifeste-grille { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
-.manifeste-texte { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.1rem + 2vw, 2.9rem); line-height: 1.22; margin-bottom: .6em; }
+.manifeste-texte { font-size: clamp(1.4rem, 1.05rem + 1.4vw, 2.3rem); line-height: 1.35; margin-bottom: .6em; }
+.manifeste-texte strong { font-family: var(--police-titres); font-weight: 400; color: var(--accent); }
+.manifeste-texte strong:nth-of-type(2) { color: var(--c-sauge); }
+.manifeste-texte strong:nth-of-type(3) { color: var(--c-bleu); }
 .signature { font-family: var(--police-titres); font-size: 1.5rem; color: var(--accent); }
 .signature::before { content: '— '; }
-.manifeste-media { padding: 10px; box-shadow: var(--ombre); transform: rotate(2deg); }
+.manifeste-media { padding: 10px; box-shadow: var(--ombre); }
 .manifeste-media img { height: auto; }
 
-.selection { padding-block: clamp(64px, 9vw, 130px); background-color: color-mix(in srgb, var(--teinte-section, var(--creme)) 15%, var(--creme)); transition: background-color .9s var(--courbe); }
+.selection { padding-block: clamp(64px, 9vw, 130px); background-color: color-mix(in srgb, var(--teinte-section, var(--creme)) 8%, var(--creme)); transition: background-color .9s var(--courbe); }
 .tete-section { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 12px clamp(24px, 5vw, 64px); align-items: end; margin-bottom: clamp(28px, 5vw, 56px); }
 .tete-section .titre { margin: 0; }
 .tete-section p { margin: 0; max-width: 34em; }
 .choix-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px) clamp(18px, 3vw, 40px); }
 .choix:nth-child(3n + 2) { margin-top: clamp(30px, 6vw, 90px); margin-bottom: calc(-1 * clamp(30px, 6vw, 90px)); }
 .choix-lien { display: block; text-decoration: none; }
-.choix-media { aspect-ratio: 4 / 3; padding: 14px; background: color-mix(in srgb, var(--teinte) 22%, var(--papier)); box-shadow: var(--ombre); }
+.choix-media { aspect-ratio: 4 / 3; padding: 14px; background: var(--papier); box-shadow: var(--ombre); }
 .choix-media img { border-radius: 6px; }
 .choix-texte { display: grid; gap: 4px; padding: 16px 4px 0; }
 .choix-meta { font-size: .9rem; font-weight: 600; color: var(--texte-doux); }
@@ -146,7 +149,7 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .metier-media { aspect-ratio: 16 / 10; margin-bottom: 20px; padding: 10px; box-shadow: var(--ombre); }
 .metier h3 { margin-bottom: .3em; }
 
-.croquis { padding-block: clamp(64px, 9vw, 120px); background: var(--papier); border-block: 1px solid var(--ligne); }
+.croquis { padding-block: clamp(64px, 9vw, 120px); background: var(--nuit); color: var(--creme); }
 .croquis-rangee { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 40px); }
 .croquis-cadre { margin: 0; }
 .croquis-images { position: relative; aspect-ratio: 1; max-width: 400px; margin-inline: auto; border-radius: var(--rayon); overflow: hidden; box-shadow: var(--ombre); background: var(--papier); }
@@ -164,7 +167,7 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .chiffres-liste li:nth-child(2) { border-color: var(--c-sauge); }
 .chiffres-liste li:nth-child(3) { border-color: var(--c-bleu); }
 .chiffre { font-family: var(--police-titres); font-weight: 400; font-size: clamp(3rem, 2rem + 4vw, 5.6rem); line-height: 1; display: inline-block; min-width: 2ch; }
-.ruban-section { display: flex; align-items: center; gap: 12px; padding: 22px var(--gouttiere); border-top: 1px solid var(--ligne); overflow: hidden; background: var(--papier); }
+.ruban-section { display: flex; align-items: center; gap: 12px; padding: 22px var(--gouttiere); border-block: 1px solid var(--ligne); overflow: hidden; }
 .ruban { flex: 1; overflow: hidden; min-width: 0; }
 .ruban-piste { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(28px, 5vw, 72px); width: max-content; align-items: center; animation: defile 40s linear infinite; }
 .ruban-piste li { flex: none; }
@@ -182,7 +185,7 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .citation blockquote p { margin: 0; }
 .citation figcaption { color: var(--texte-doux); }
 .citation figcaption strong { color: var(--texte); font-family: var(--police-titres); font-weight: 400; font-size: 1.35rem; }
-.citation--grande blockquote { font-family: var(--police-titres); font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.6rem); line-height: 1.22; }
+.citation--grande blockquote { font-size: clamp(1.35rem, 1.05rem + 1.2vw, 2.1rem); line-height: 1.38; }
 
 .apercu-portrait { padding-block: clamp(48px, 7vw, 100px) clamp(72px, 10vw, 140px); }
 .apercu-grille { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
@@ -237,10 +240,10 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .filtre span { font-weight: 400; opacity: .8; margin-left: .2em; }
 .filtre[aria-pressed="true"] { background: var(--texte); color: var(--creme); }
 .filtres-compte { margin: 0 0 0 auto; color: var(--texte-doux); font-weight: 600; }
-.projets-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px) clamp(16px, 2.4vw, 32px); }
+.projets-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: clamp(20px, 3vw, 40px) clamp(16px, 2.4vw, 32px); }
 .projet { position: relative; }
 .projet-lien { display: block; text-decoration: none; }
-.projet-media { aspect-ratio: 4 / 3; padding: 12px; background: color-mix(in srgb, var(--teinte) 20%, var(--papier)); box-shadow: var(--ombre); transition: transform .5s var(--courbe), box-shadow .5s var(--courbe); }
+.projet-media { aspect-ratio: 4 / 3; padding: 12px; background: var(--papier); box-shadow: var(--ombre); transition: transform .5s var(--courbe), box-shadow .5s var(--courbe); }
 .projet-media img { border-radius: 4px; }
 @media (hover: hover) and (pointer: fine) { .projet-lien:hover .projet-media { transform: translateY(-6px) rotate(-1deg); } }
 .projet-texte { display: grid; gap: 3px; padding: 14px 2px 0; }
@@ -287,11 +290,11 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .offre:nth-child(5n + 5) .offre-num { color: var(--c-prune); }
 .offre-titre { font-size: clamp(1.9rem, 1.4rem + 1.8vw, 3rem); }
 .exemples { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.exemples--1 { grid-template-columns: minmax(0, 1fr); max-width: 520px; }
+.exemples--seul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .exemples a { display: grid; gap: 8px; text-decoration: none; font-weight: 600; font-size: .95rem; }
-.exemples .media { aspect-ratio: 1; padding: 8px; background: color-mix(in srgb, var(--teinte) 20%, var(--papier)); box-shadow: var(--ombre); }
-.exemples--1 .media { aspect-ratio: 16 / 10; }
-.amont { padding-block: clamp(56px, 8vw, 110px); background: var(--papier); border-block: 1px solid var(--ligne); }
+.exemples .media { aspect-ratio: 1; padding: 8px; background: var(--papier); box-shadow: var(--ombre); }
+.exemples--seul .media { aspect-ratio: 4 / 3; }
+.amont { padding-block: clamp(56px, 8vw, 110px); }
 .amont-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
 .amont-media img, .outils-media img, .histoire-media img { height: auto; }
 .detail { padding-block: clamp(64px, 9vw, 120px); }
@@ -303,10 +306,10 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .histoire { padding-block: clamp(56px, 8vw, 110px); }
 .histoire-grille, .outils-grille { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
 .histoire-media, .outils-media { padding: 10px; box-shadow: var(--ombre); }
-.aime { padding-block: clamp(56px, 8vw, 110px); background: var(--papier); border-block: 1px solid var(--ligne); }
+.aime { padding-block: clamp(56px, 8vw, 110px); }
 .aime-grille { list-style: none; margin: clamp(20px, 3vw, 40px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); }
 .aime-carte a { display: grid; gap: 6px; text-decoration: none; }
-.aime-carte .media { aspect-ratio: 4 / 3; padding: 10px; background: color-mix(in srgb, var(--teinte) 20%, var(--papier)); box-shadow: var(--ombre); margin-bottom: 8px; }
+.aime-carte .media { aspect-ratio: 4 / 3; padding: 10px; background: var(--papier); box-shadow: var(--ombre); margin-bottom: 8px; }
 .aime-carte strong { font-family: var(--police-titres); font-weight: 400; font-size: 1.5rem; line-height: 1.1; }
 .outils { padding-block: clamp(56px, 8vw, 110px); }
 .outils-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -326,7 +329,7 @@ h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
 .coord-bouton { font-size: 1.05rem; overflow-wrap: anywhere; }
 .contact-table { position: relative; padding: clamp(28px, 6vh, 72px) 0 clamp(20px, 4vh, 40px) clamp(0px, 4vw, 56px); }
 .contact-fond { position: absolute; inset: 0 0 0 clamp(60px, 14vw, 220px); border-radius: 22px; }
-.carte-papier { position: relative; z-index: 1; width: min(520px, 100%); padding: clamp(20px, 2.6vw, 34px); background: var(--papier); border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(42, 36, 32, .55); transform: rotate(-1deg); }
+.carte-papier { position: relative; z-index: 1; width: min(520px, 100%); padding: clamp(20px, 2.6vw, 34px); background: var(--papier); border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(42, 36, 32, .55); }
 .carte-papier .champ { margin-bottom: 12px; }
 .ecrire { padding-block: clamp(48px, 7vw, 100px); background: var(--papier); border-block: 1px solid var(--ligne); }
 .ecrire-grille { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
@@ -373,6 +376,119 @@ html:not(.js) .hero.ecran { min-height: 0; }
   .contact-table { padding-left: 0; }
 }
 .mention-ia { font-size: 13px; }
+
+/* --- v2 --- */
+.mot-couleur { color: var(--accent); }
+.titre--clair .mot-couleur { color: #F2B84B; }
+.pastille { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--teinte); margin-right: .45em; vertical-align: .05em; box-shadow: inset 0 0 0 1px rgba(42, 36, 32, .15); }
+
+/* Table de travaux : on attrape, on pose. */
+.hero-carte { touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; cursor: grab; }
+.hero-carte img { -webkit-user-drag: none; pointer-events: none; }
+.hero-carte.en-main { cursor: grabbing; box-shadow: 0 2px 0 rgba(42, 36, 32, .06), 0 34px 50px -24px rgba(42, 36, 32, .55); }
+.table-indice { position: absolute; left: 0; right: 0; bottom: -40px; margin: 0; text-align: center; font-size: .9rem; font-weight: 600; color: var(--texte-doux); pointer-events: none; }
+.table-touchee .table-indice { opacity: 0; transition: opacity .4s; }
+.table-ranger { display: none; position: absolute; right: 0; bottom: -52px; z-index: 30; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--texte); background: var(--creme); font-weight: 600; }
+.table-touchee .table-ranger { display: inline-flex; align-items: center; }
+.aide-souris { display: none; }
+@media (hover: hover) and (pointer: fine) { .aide-souris { display: inline; } .aide-tactile { display: none; } }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .hero-table { height: min(62svh, 560px); }
+  .carte-a { width: 60%; } .carte-b { width: 56%; } .carte-c { width: 64%; left: 18%; } .carte-d { width: 38%; } .carte-e { width: 52%; }
+}
+
+/* Plein écran : Le Royaume Bleu s'ouvre jusqu'aux bords. */
+.plein { background: var(--creme); }
+.plein [data-collant] { display: grid; place-items: center; }
+.plein-media { position: absolute; inset: 0; border-radius: 0; background: var(--nuit); }
+.plein-media img { object-fit: cover; }
+.plein-mots { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; width: calc(100% - 2 * var(--gouttiere)); margin: 0; font-family: var(--police-titres); font-size: clamp(1.8rem, 3.4vw, 4.4rem); line-height: 1; color: var(--texte); pointer-events: none; }
+.plein-mots span { width: 27%; }
+.plein-mots span:first-child { text-align: right; }
+.plein-mots span:last-child { color: var(--c-bleu); text-align: left; }
+.plein-legende { position: absolute; left: 50%; bottom: calc(var(--barres-h) + 28px); z-index: 3; transform: translateX(-50%); margin: 0; padding: 10px 18px; border-radius: 999px; background: var(--creme); color: var(--texte); font-weight: 600; text-align: center; width: max-content; max-width: calc(100% - 2 * var(--gouttiere)); }
+.plein-legende a { color: var(--accent); }
+:is(html.secours, html:not(.js)) .plein-mots { display: none; }
+:is(html.secours, html:not(.js)) .plein-media { position: relative; height: 100svh; }
+:is(html.secours, html:not(.js)) .plein-legende { position: relative; left: auto; bottom: auto; transform: none; margin: 16px auto 0; }
+
+/* Croquis sur bleu nuit : une grande paire, on tire le crayon. */
+.croquis-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.croquis .titre { color: var(--creme); }
+.croquis-texte p { color: #E9DFCF; }
+.croquis-onglets { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 14px; }
+.croquis-onglet { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 16px 6px 6px; border-radius: 14px; border: 2px solid rgba(251, 246, 238, .35); background: transparent; color: var(--creme); font-weight: 600; }
+.croquis-onglet[aria-pressed="true"] { border-color: #F2B84B; background: rgba(251, 246, 238, .08); }
+.onglet-vignette { width: 44px; height: 44px; flex: none; border-radius: 8px; padding: 2px; }
+.croquis-aide { font-weight: 600; color: #F2B84B !important; }
+.croquis-lien { margin-top: 20px; }
+.croquis-cadre { margin: 0; }
+.croquis-images { position: relative; aspect-ratio: 1; width: min(460px, 100%); max-width: none; margin-inline: auto; border-radius: 18px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .6); background: var(--papier); touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; }
+.croquis-images img { pointer-events: none; -webkit-user-drag: none; }
+.croquis-poignee { position: absolute; top: 50%; left: calc(var(--p, 0) * 100%); z-index: 3; width: 56px; height: 56px; margin: -28px 0 0 -28px; display: grid; place-items: center; border-radius: 50%; background: var(--creme); box-shadow: 0 0 0 3px var(--accent), 0 10px 20px -6px rgba(0, 0, 0, .45); cursor: grab; }
+.croquis-poignee svg { width: 14px; height: 70px; transform: rotate(35deg); }
+.croquis-images.en-main .croquis-poignee { cursor: grabbing; }
+.croquis-cadre figcaption, .croquis .croquis-cadre figcaption span { color: #E9DFCF; }
+.croquis-cadre figcaption strong { color: var(--creme); }
+.croquis-mine { opacity: 1; }
+:is(html.secours, html:not(.js)) .croquis-cadre { --p: .5; }
+
+/* Ils m'ont fait confiance : chiffres et témoignage côte à côte. */
+.confiance { padding-block: clamp(64px, 9vw, 120px) 0; }
+.confiance-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start; margin-bottom: clamp(40px, 6vw, 72px); }
+.confiance .chiffres-liste { grid-template-columns: minmax(0, 1fr); margin: 0; gap: 18px; }
+.confiance .chiffres-liste li { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 16px; }
+
+/* Projets : à la une, années, deux groupes de filtres. */
+.une { padding-block: clamp(32px, 5vw, 64px) 0; }
+.une-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: clamp(18px, 3vw, 36px); }
+.une-carte a { display: block; text-decoration: none; }
+.une-carte--grande { grid-row: span 2; }
+.une-media { aspect-ratio: 4 / 3; padding: 14px; background: var(--papier); box-shadow: var(--ombre); }
+.une-carte--petite .une-media { aspect-ratio: 16 / 9; }
+.une-carte--grande .projet-titre { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); }
+.filtres { display: grid; gap: 12px; }
+.filtres-groupe { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.filtres-titre { margin: 0 6px 0 0; min-width: 4.5em; font-size: .9rem; font-weight: 600; color: var(--texte-doux); }
+.filtres-compte { margin: 0; }
+.annee { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; margin-top: 8px; font-family: var(--police-titres); font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); color: var(--accent); }
+.annee::after { content: ''; flex: 1; height: 2px; background: var(--ligne); }
+.annee.filtre-cache { display: none; }
+
+/* Contact : lieux et projets. */
+.lieux-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.lieu-carte { padding: 18px; border-radius: var(--rayon); background: var(--papier); box-shadow: var(--ombre); }
+.lieu-nom { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-family: var(--police-titres); font-size: 1.3rem; }
+.lieu-point { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(194, 65, 42, .18); }
+.lieu-projets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.lieu-projets a { display: grid; gap: 6px; text-decoration: none; font-size: .85rem; font-weight: 600; line-height: 1.25; }
+.lieu-projets .media { aspect-ratio: 1; padding: 4px; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--ligne); }
+
+@media (max-width: 760px) {
+  .croquis-grille, .confiance-grille { grid-template-columns: minmax(0, 1fr); }
+  .croquis-images { width: min(74vw, 320px, 42svh); }
+  .croquis-cadre { order: -1; }
+  .une-grille { grid-template-columns: minmax(0, 1fr); }
+  .une-carte--grande { grid-row: auto; }
+  .une-carte--petite .une-media { aspect-ratio: 4 / 3; }
+  .plein-media img { object-fit: contain; }
+  .plein-mots { flex-direction: column; justify-content: space-between; height: 72svh; font-size: 2rem; }
+  .plein-mots span { width: auto; text-align: center !important; }
+  .plein-legende { font-size: .9rem; border-radius: 16px; }
+  .page-ouverture--contact { display: flex; flex-direction: column; align-items: stretch; }
+  .page-ouverture--contact .ouverture-texte { display: contents; }
+  .page-ouverture--contact .surtitre { order: 1; }
+  .page-ouverture--contact .titre { order: 2; }
+  .page-ouverture--contact .ouverture-intro { order: 3; }
+  .page-ouverture--contact .coordonnees { order: 4; margin-top: 8px; }
+  .page-ouverture--contact .coordonnees .reseaux, .page-ouverture--contact .coordonnees .info-cle + * { display: none; }
+  .page-ouverture--contact .contact-table { order: 5; }
+  .contact-table { display: flex; flex-direction: column; }
+  .carte-papier { order: 1; }
+  .contact-fond { order: 2; margin: 14px 0 0; }
+  .filtres-titre { width: 100%; }
+}
 
 /* Pied de page. */
 .pied { background: var(--creme); }

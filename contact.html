@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/caprasimo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF6EE">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -150,20 +150,111 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="carte" id="carte">
-  <div class="conteneur carte-grille">
-    <div>
-      <h2 class="titre " data-anime="lignes">Des projets de Montpellier <span class="entoure" data-effet="crayonne">à Paris</span></h2>
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 class="titre " data-anime="lignes">Des projets de Montpellier <span class="mot-couleur">à Paris</span></h2>
       <p data-anime>Quelques lieux de projets présentés sur ce site.</p>
-      <p class="carte-aide" data-anime><span class="aide-tactile">Touchez un lieu pour voir ses projets</span><span class="aide-souris">Survolez un lieu pour voir ses projets</span></p>
-      <ul class="lieux" data-anime="cascade"><li><button type="button" class="lieu" data-lieu="0" aria-pressed="false"><strong>Montpellier</strong> <span>Guide pour biblio-explorateurs · LitterNature · Rapport d’activité 2024 · Rapports annuels 2022 et 2023 · 2PAO</span></button></li><li><button type="button" class="lieu" data-lieu="1" aria-pressed="false"><strong>La Grande-Motte</strong> <span>Carrousel vénitien</span></button></li><li><button type="button" class="lieu" data-lieu="2" aria-pressed="false"><strong>Saint-Mathieu-de-Tréviers</strong> <span>Samtinalit, librairie-café</span></button></li><li><button type="button" class="lieu" data-lieu="3" aria-pressed="false"><strong>Anduze</strong> <span>Ampholia Fragrances</span></button></li><li><button type="button" class="lieu" data-lieu="4" aria-pressed="false"><strong>Saint-Papoul</strong> <span>Projet éolien de Saint-Papoul</span></button></li><li><button type="button" class="lieu" data-lieu="5" aria-pressed="false"><strong>Toulouse et Cugnaux</strong> <span>GeCo Immobilier · Le Botanique · Cultures Paysannes</span></button></li><li><button type="button" class="lieu" data-lieu="6" aria-pressed="false"><strong>Paris et Chennevières-sur-Marne</strong> <span>Tosta · Petits commerces · Quartier du Fort</span></button></li></ul>
     </div>
-    <figure class="carte-figure" data-visuel>
-      <svg class="carte-svg" viewBox="0 0 690 640" role="img" aria-labelledby="carte-legende" data-fx="trace">
-        <path class="carte-contour" d="M318.0 15.0 L346.9 42.0 L388.2 72.0 L415.1 84.0 L458.4 108.0 L495.6 132.0 L553.4 138.0 L534.9 180.0 L526.6 222.0 L499.7 234.0 L466.7 294.0 L495.6 306.0 L503.9 324.0 L489.4 372.0 L499.7 414.0 L524.5 450.0 L470.8 492.0 L433.7 483.0 L404.8 474.0 L363.5 471.0 L340.7 492.0 L344.9 531.0 L287.0 516.0 L239.5 510.0 L185.9 498.0 L140.4 477.0 L163.1 402.0 L165.2 342.0 L152.8 306.0 L123.9 258.0 L107.4 240.0 L74.3 216.0 L20.7 198.0 L22.7 162.0 L86.7 150.0 L132.2 159.0 L150.7 156.0 L136.3 96.0 L165.2 114.0 L214.8 117.0 L229.2 93.0 L276.7 72.0 L282.9 21.0 Z" data-fx-trait/>
-        <g class="lieu-point lieu-point--principal" data-point="0" data-superpose><circle cx="375.0" cy="461.4" r="11"/></g><g class="lieu-point" data-point="1" data-superpose><circle cx="383.3" cy="464.4" r="8"/></g><g class="lieu-point" data-point="2" data-superpose><circle cx="374.2" cy="451.8" r="8"/></g><g class="lieu-point" data-point="3" data-superpose><circle cx="379.1" cy="435.0" r="8"/></g><g class="lieu-point" data-point="4" data-superpose><circle cx="299.4" cy="478.2" r="8"/></g><g class="lieu-point" data-point="5" data-superpose><circle cx="274.2" cy="462.0" r="8"/></g><g class="lieu-point" data-point="6" data-superpose><circle cx="311.8" cy="146.4" r="8"/></g>
-      </svg>
-      <figcaption id="carte-legende">Carte schématique de la France</figcaption>
-    </figure>
+    <ul class="lieux-grille" data-anime="cascade"><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Montpellier</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=guide-biblio-explorateurs" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/guide-biblio-explorateurs-1-1600.webp" srcset="/assets/images/projets/guide-biblio-explorateurs-1-480.webp 480w, /assets/images/projets/guide-biblio-explorateurs-1-960.webp 960w, /assets/images/projets/guide-biblio-explorateurs-1-1600.webp 1600w" sizes="120px" alt="Le Guide pour biblio-explorateurs et ses marque-pages" width="1600" height="2133" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Guide pour biblio-explorateurs</span></a></li><li><a href="/projets?projet=litternature" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/litternature-1-1600.webp" srcset="/assets/images/projets/litternature-1-480.webp 480w, /assets/images/projets/litternature-1-960.webp 960w, /assets/images/projets/litternature-1-1600.webp 1600w" sizes="120px" alt="Logotype LitterNature entouré de plantes et d’insectes" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>LitterNature</span></a></li><li><a href="/projets?projet=rapport-fac-sciences" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/rapport-fac-sciences-1-1600.webp" srcset="/assets/images/projets/rapport-fac-sciences-1-480.webp 480w, /assets/images/projets/rapport-fac-sciences-1-960.webp 960w, /assets/images/projets/rapport-fac-sciences-1-1600.webp 1600w" sizes="120px" alt="Couverture illustrée du rapport d’activité 2024" width="1600" height="1053" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Rapport d’activité 2024</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>La Grande-Motte</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=carrousel" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="120px" alt="Illustration en couleur du carrousel vénitien" width="1600" height="1122" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Carrousel vénitien</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Saint-Mathieu-de-Tréviers</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=samtinalit" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/samtinalit-1-1600.webp" srcset="/assets/images/projets/samtinalit-1-480.webp 480w, /assets/images/projets/samtinalit-1-960.webp 960w, /assets/images/projets/samtinalit-1-1600.webp 1600w" sizes="120px" alt="Logo de Samtinalit : deux chiens autour d’un livre ouvert" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Samtinalit, librairie-café</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Anduze</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=ampholia-fragrances" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/ampholia-fragrances-1-960.webp" srcset="/assets/images/projets/ampholia-fragrances-1-480.webp 480w, /assets/images/projets/ampholia-fragrances-1-960.webp 960w" sizes="120px" alt="Logotype Ampholia Fragrances sur fond terre cuite" width="960" height="639" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Ampholia Fragrances</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Saint-Papoul</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=saint-papoul" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/saint-papoul-1-1600.webp" srcset="/assets/images/projets/saint-papoul-1-480.webp 480w, /assets/images/projets/saint-papoul-1-960.webp 960w, /assets/images/projets/saint-papoul-1-1600.webp 1600w" sizes="120px" alt="Recto de la plaquette sur le projet éolien" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Projet éolien de Saint-Papoul</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Toulouse et Cugnaux</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=geco-immobilier" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/geco-immobilier-1-480.webp" srcset="/assets/images/projets/geco-immobilier-1-480.webp 480w" sizes="120px" alt="Cartes de visite GeCo Immobilier" width="480" height="406" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>GeCo Immobilier</span></a></li><li><a href="/projets?projet=le-botanique" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="120px" alt="Tasses émaillées aux feuillages bleus" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Le Botanique</span></a></li><li><a href="/projets?projet=cultures-paysannes" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/cultures-paysannes-1-1600.webp" srcset="/assets/images/projets/cultures-paysannes-1-480.webp 480w, /assets/images/projets/cultures-paysannes-1-960.webp 960w, /assets/images/projets/cultures-paysannes-1-1600.webp 1600w" sizes="120px" alt="Logotype Cultures Paysannes" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Cultures Paysannes</span></a></li></ul>
+    </li><li class="lieu-carte">
+      <p class="lieu-nom"><span class="lieu-point" aria-hidden="true"></span>Paris et Chennevières-sur-Marne</p>
+      <ul class="lieu-projets"><li><a href="/projets?projet=tosta" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/tosta-1-1600.webp" srcset="/assets/images/projets/tosta-1-480.webp 480w, /assets/images/projets/tosta-1-960.webp 960w, /assets/images/projets/tosta-1-1600.webp 1600w" sizes="120px" alt="Affiche Tosta violette" width="1600" height="1829" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Tosta</span></a></li><li><a href="/projets?projet=petits-commerces" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/petits-commerces-1-1600.webp" srcset="/assets/images/projets/petits-commerces-1-480.webp 480w, /assets/images/projets/petits-commerces-1-960.webp 960w, /assets/images/projets/petits-commerces-1-1600.webp 1600w" sizes="120px" alt="Devanture illustrée d’un café" width="1600" height="1070" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Petits commerces</span></a></li><li><a href="/projets?projet=quartier-du-fort" data-libelle="Projets">
+        <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/quartier-du-fort-1-1600.webp" srcset="/assets/images/projets/quartier-du-fort-1-480.webp 480w, /assets/images/projets/quartier-du-fort-1-960.webp 960w, /assets/images/projets/quartier-du-fort-1-1600.webp 1600w" sizes="120px" alt="Triptyque Une démarche co-construite" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span>Quartier du Fort</span></a></li></ul>
+    </li></ul>
   </div>
 </section>
 </main>
