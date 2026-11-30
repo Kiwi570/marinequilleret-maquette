@@ -1,0 +1,942 @@
+[
+ {
+  "slug": "arctique",
+  "titre": "Un océan en mutation",
+  "client": "IRD, Institut de recherche pour le développement",
+  "annee": "2025",
+  "cats": [
+   "edition",
+   "illustration"
+  ],
+  "role": "Réalisation de 17 panneaux : direction artistique, maquette et illustrations",
+  "desc": "Une exposition sur l'Arctique : le climat qui change, la richesse des écosystèmes, la vie des populations, les modèles qui prévoient l'avenir de la région.",
+  "couleur": "#3B7B83",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/arctique-1",
+    "alt": "Illustration de l’exposition : manchots et kayakiste sur la banquise"
+   },
+   {
+    "nom": "projets/arctique-2",
+    "alt": "Illustration de la banquise et des eaux arctiques"
+   },
+   {
+    "nom": "projets/arctique-3",
+    "alt": "Trois panneaux de l’exposition Un océan en mutation"
+   },
+   {
+    "nom": "projets/arctique-4",
+    "alt": "Panneaux de l’exposition sur l’océan Arctique"
+   },
+   {
+    "nom": "projets/arctique-5",
+    "alt": "Panneau illustré : ours polaire et réseau trophique"
+   }
+  ]
+ },
+ {
+  "slug": "carrousel",
+  "titre": "Carrousel vénitien",
+  "client": "Carrousel vénitien de La Grande-Motte",
+  "annee": "2025",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Création d’une illustration couleur et d’une version coloriage",
+  "desc": "Une illustration fidèle du manège, déclinée en coloriage distribué aux enfants à la sortie des écoles.",
+  "couleur": "#C5934A",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/carrousel-1",
+    "alt": "Illustration en couleur du carrousel vénitien"
+   },
+   {
+    "nom": "projets/carrousel-2",
+    "alt": "Le carrousel dessiné au trait, en couleurs douces"
+   },
+   {
+    "nom": "projets/carrousel-3",
+    "alt": "La version coloriage du carrousel"
+   }
+  ]
+ },
+ {
+  "slug": "guide-biblio-explorateurs",
+  "titre": "Guide pour biblio-explorateurs",
+  "client": "Service de culture scientifique, Université de Montpellier",
+  "annee": "2024",
+  "cats": [
+   "edition"
+  ],
+  "role": "Direction artistique et création de la maquette du livre",
+  "desc": "Un livre pour le jeune public et les familles, qui explore la biodiversité cachée dans la littérature jeunesse, après plus de trois ans de travail sur le projet LitterNature.",
+  "couleur": "#D02F40",
+  "credit": "Illustrations de Gilles Macagno",
+  "images": [
+   {
+    "nom": "projets/guide-biblio-explorateurs-1",
+    "alt": "Le Guide pour biblio-explorateurs et ses marque-pages"
+   },
+   {
+    "nom": "projets/guide-biblio-explorateurs-2",
+    "alt": "Double page du guide posée sur un parquet"
+   },
+   {
+    "nom": "projets/guide-biblio-explorateurs-3",
+    "alt": "Couverture et double page du guide"
+   },
+   {
+    "nom": "projets/guide-biblio-explorateurs-4",
+    "alt": "Double page du guide sur les insectes"
+   },
+   {
+    "nom": "projets/guide-biblio-explorateurs-5",
+    "alt": "Double page du guide sur les plantes"
+   }
+  ]
+ },
+ {
+  "slug": "mathilde-garcia",
+  "titre": "Mathilde Garcia, généalogiste",
+  "client": "Mathilde Garcia, généalogiste",
+  "annee": "2024",
+  "cats": [
+   "identite",
+   "illustration"
+  ],
+  "role": "Création du logo, de l’identité visuelle, de plusieurs templates pour animer ses réseaux sociaux et d’une illustration pour la page d’accueil de son site",
+  "desc": "Une identité autour de l’enquête et du côté ludique de la découverte du passé.",
+  "couleur": "#DCA35A",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/mathilde-garcia-1",
+    "alt": "Illustration du bureau de la généalogiste : photos anciennes, loupe, café"
+   },
+   {
+    "nom": "projets/mathilde-garcia-2",
+    "alt": "Logo de Mathilde Garcia sur fond moutarde"
+   },
+   {
+    "nom": "projets/mathilde-garcia-3",
+    "alt": "Modèles de publications pour les réseaux sociaux"
+   },
+   {
+    "nom": "projets/mathilde-garcia-4",
+    "alt": "Planche de l’identité visuelle"
+   },
+   {
+    "nom": "projets/mathilde-garcia-5",
+    "alt": "Modèles de publications, version orange"
+   }
+  ]
+ },
+ {
+  "slug": "samtinalit",
+  "titre": "Samtinalit, librairie-café",
+  "client": "Samtinalit, librairie-café à Saint-Mathieu-de-Tréviers",
+  "annee": "2024",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype, de la carte de visite et placement des éléments sur la devanture",
+  "desc": "Un lieu chaleureux et vivant, résumé par un logo où les deux petits chiens de la libraire entourent un livre.",
+  "couleur": "#A1654B",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/samtinalit-1",
+    "alt": "Logo de Samtinalit : deux chiens autour d’un livre ouvert"
+   },
+   {
+    "nom": "projets/samtinalit-2",
+    "alt": "Marque-page de la librairie-café"
+   },
+   {
+    "nom": "projets/samtinalit-3",
+    "alt": "Carte de visite de Samtinalit"
+   },
+   {
+    "nom": "projets/samtinalit-4",
+    "alt": "Enseigne ronde sur la façade"
+   }
+  ]
+ },
+ {
+  "slug": "saint-papoul",
+  "titre": "Projet éolien de Saint-Papoul",
+  "client": "Commune de Saint-Papoul, EDF Renouvelables",
+  "annee": "2024",
+  "cats": [
+   "edition",
+   "illustration"
+  ],
+  "role": "Direction artistique, création de la maquette, réalisation d’illustrations",
+  "desc": "Une plaquette recto verso pour la concertation sur le projet éolien : informer, répondre aux questions, recueillir les contributions des habitants.",
+  "couleur": "#E4BDA9",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/saint-papoul-1",
+    "alt": "Recto de la plaquette sur le projet éolien"
+   },
+   {
+    "nom": "projets/saint-papoul-2",
+    "alt": "Verso de la plaquette"
+   },
+   {
+    "nom": "projets/saint-papoul-3",
+    "alt": "Paysage illustré avec les éoliennes"
+   },
+   {
+    "nom": "projets/saint-papoul-4",
+    "alt": "Illustration de l’abbaye de Saint-Papoul"
+   }
+  ]
+ },
+ {
+  "slug": "hilkka-domzig",
+  "titre": "Hilkka Domzig",
+  "client": "Hilkka Domzig, coach et consultante en éducation et parentalité",
+  "annee": "",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Carte postale illustrée faisant office de carte de visite, et pancarte pour son cabinet",
+  "desc": "Une carte postale illustrée qui sert de carte de visite.",
+  "couleur": "#DFC7B6",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/hilkka-domzig-1",
+    "alt": "Carte postale illustrée d’Hilkka Domzig, recto et verso"
+   }
+  ]
+ },
+ {
+  "slug": "france-nature-environnement",
+  "titre": "Brochure Natura 2000 et mascottes",
+  "client": "France Nature Environnement",
+  "annee": "2023",
+  "cats": [
+   "edition",
+   "illustration"
+  ],
+  "role": "Création et DA de la brochure, création des illustrations ; création d’une série d’illustrations type « mascotte »",
+  "desc": "Des agriculteurs des sites Natura 2000 du Languedoc-Roussillon racontent leurs pratiques agroécologiques ; et le hérisson, animal totem de FNE, toujours engagé.",
+  "couleur": "#F4E163",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/france-nature-environnement-1",
+    "alt": "Brochure agroécologie posée sur fond jaune"
+   },
+   {
+    "nom": "projets/france-nature-environnement-2",
+    "alt": "Brochure La biodiversité, une alliée pour l’agriculture"
+   },
+   {
+    "nom": "projets/france-nature-environnement-3",
+    "alt": "Double page de la brochure"
+   },
+   {
+    "nom": "projets/france-nature-environnement-4",
+    "alt": "Mascotte hérisson de FNE"
+   },
+   {
+    "nom": "projets/france-nature-environnement-5",
+    "alt": "Mascotte hérisson qui dessine"
+   },
+   {
+    "nom": "projets/france-nature-environnement-6",
+    "alt": "Illustration d’un oiseau en vol"
+   }
+  ]
+ },
+ {
+  "slug": "quartier-du-fort",
+  "titre": "Quartier du Fort",
+  "client": "Epamarne, Chennevières-sur-Marne",
+  "annee": "2023",
+  "cats": [
+   "identite",
+   "edition",
+   "illustration"
+  ],
+  "role": "Création de l’identité visuelle, réalisation d’illustrations, conception de l’affiche, de la brochure et du triptyque",
+  "desc": "La communication de la concertation préalable sur le nouveau quartier autour du fort.",
+  "couleur": "#E6BC30",
+  "credit": "Sous la direction de l’agence BeTrue",
+  "images": [
+   {
+    "nom": "projets/quartier-du-fort-1",
+    "alt": "Triptyque Une démarche co-construite"
+   },
+   {
+    "nom": "projets/quartier-du-fort-2",
+    "alt": "Triptyque ouvert sur fond turquoise"
+   },
+   {
+    "nom": "projets/quartier-du-fort-3",
+    "alt": "Brochure ouverte sur fond vert"
+   },
+   {
+    "nom": "projets/quartier-du-fort-4",
+    "alt": "Illustration d’une rue du quartier"
+   },
+   {
+    "nom": "projets/quartier-du-fort-5",
+    "alt": "Illustration d’une place animée"
+   }
+  ]
+ },
+ {
+  "slug": "caroline-terral",
+  "titre": "Caroline Terral et Maman CRAQUE !",
+  "client": "Caroline Terral, coach, formatrice et conférencière",
+  "annee": "2023-2024",
+  "cats": [
+   "identite",
+   "illustration"
+  ],
+  "role": "Refonte graphique, création d’affiche, de flyer et de carte de vœux, création d’un personnage original en illustration",
+  "desc": "Deux logotypes pour distinguer l’image institutionnelle de Caroline de son personnage de scène, Maman CRAQUE !",
+  "couleur": "#8A6451",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/caroline-terral-1",
+    "alt": "Affiches du spectacle collées dans un couloir de métro"
+   },
+   {
+    "nom": "projets/caroline-terral-2",
+    "alt": "Carte de vœux illustrée"
+   },
+   {
+    "nom": "projets/caroline-terral-3",
+    "alt": "Flyer plié sur fond bleu nuit"
+   },
+   {
+    "nom": "projets/caroline-terral-4",
+    "alt": "Affiche et flyer du spectacle"
+   },
+   {
+    "nom": "projets/caroline-terral-5",
+    "alt": "Logotype Maman CRAQUE !"
+   }
+  ]
+ },
+ {
+  "slug": "geco-immobilier",
+  "titre": "GeCo Immobilier",
+  "client": "GeCo Immobilier, Toulouse",
+  "annee": "2023",
+  "cats": [
+   "identite",
+   "illustration"
+  ],
+  "role": "Création du logo et de la carte de visite, de l’identité visuelle, des illustrations et du site web",
+  "desc": "Une identité inspirée du gecko, symbole de souplesse, pour une agence aux services sur mesure.",
+  "couleur": "#CB7E54",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/geco-immobilier-1",
+    "alt": "Cartes de visite GeCo Immobilier"
+   },
+   {
+    "nom": "projets/geco-immobilier-2",
+    "alt": "Illustration d’une maison au toit en écailles"
+   },
+   {
+    "nom": "projets/geco-immobilier-3",
+    "alt": "Page d’accueil du site GeCo Immobilier"
+   },
+   {
+    "nom": "projets/geco-immobilier-4",
+    "alt": "Illustration de personnages"
+   }
+  ]
+ },
+ {
+  "slug": "osez-votre-sante",
+  "titre": "Osez votre santé",
+  "client": "Osez votre santé, compléments buvables",
+  "annee": "2023",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Illustrations",
+  "desc": "Des illustrations pour une gamme de compléments alimentaires buvables.",
+  "couleur": "#4085C5",
+  "credit": "Direction artistique de l’agence BeTrue",
+  "images": [
+   {
+    "nom": "projets/osez-votre-sante-1",
+    "alt": "Illustration nocturne : une marguerite qui dort sous la lune"
+   },
+   {
+    "nom": "projets/osez-votre-sante-2",
+    "alt": "Illustration Ode à la femme : une pivoine"
+   },
+   {
+    "nom": "projets/osez-votre-sante-3",
+    "alt": "Flacon Énergie et son étiquette illustrée"
+   },
+   {
+    "nom": "projets/osez-votre-sante-4",
+    "alt": "Flacon Zen et son étiquette illustrée"
+   }
+  ]
+ },
+ {
+  "slug": "ampholia-fragrances",
+  "titre": "Ampholia Fragrances",
+  "client": "Ampholia Fragrances, Anduze",
+  "annee": "2023",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype et de la carte de visite",
+  "desc": "Des boules de senteur en terre cuite nées de l’atelier de potiers familial : le logo reprend la signature des poteries.",
+  "couleur": "#CB6F54",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/ampholia-fragrances-1",
+    "alt": "Logotype Ampholia Fragrances sur fond terre cuite"
+   },
+   {
+    "nom": "projets/ampholia-fragrances-2",
+    "alt": "Logotype et signature « un souffle de terre parfumée »"
+   }
+  ]
+ },
+ {
+  "slug": "herault-logement",
+  "titre": "Hérault Logement en images",
+  "client": "Hérault Logement",
+  "annee": "2022-2023",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Série d’illustrations aux couleurs de la charte, mini BD humoristique et plans illustrés",
+  "desc": "Les thèmes du bailleur social du Département en illustrations, une mini BD sur la prévention des chutes pour les seniors, des plans illustrés pour le Salon des maires de l’Hérault 2022.",
+  "couleur": "#A3B30E",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/herault-logement-1",
+    "alt": "Illustration : promenade du chien devant une résidence"
+   },
+   {
+    "nom": "projets/herault-logement-2",
+    "alt": "Case de la mini BD sur la prévention des chutes"
+   },
+   {
+    "nom": "projets/herault-logement-3",
+    "alt": "Case de la mini BD : à l’ordinateur avec le chien"
+   },
+   {
+    "nom": "projets/herault-logement-4",
+    "alt": "Illustration RSE : un arbre habité"
+   },
+   {
+    "nom": "projets/herault-logement-5",
+    "alt": "Illustration Proximité"
+   },
+   {
+    "nom": "projets/herault-logement-6",
+    "alt": "Plan illustré d’un logement type"
+   }
+  ]
+ },
+ {
+  "slug": "voeux-herault-logement",
+  "titre": "Carte de vœux 2022",
+  "client": "Hérault Logement",
+  "annee": "2022",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Illustration",
+  "desc": "Une illustration pour la carte de vœux 2022 du bailleur.",
+  "couleur": "#C69C7B",
+  "credit": "Avec l’agence BeTrue",
+  "images": [
+   {
+    "nom": "projets/voeux-herault-logement-1",
+    "alt": "Carte de vœux pop-up dépliée"
+   },
+   {
+    "nom": "projets/voeux-herault-logement-2",
+    "alt": "Détail de la carte de vœux"
+   }
+  ]
+ },
+ {
+  "slug": "mg-france",
+  "titre": "Petit guide de la santé planétaire",
+  "client": "MG France",
+  "annee": "2022",
+  "cats": [
+   "edition"
+  ],
+  "role": "Création et DA de la brochure, ajustements des illustrations",
+  "desc": "Un guide compact pour les médecins généralistes face à l’urgence climatique.",
+  "couleur": "#49A16E",
+  "credit": "Sous la direction de l’agence BeTrue",
+  "images": [
+   {
+    "nom": "projets/mg-france-1",
+    "alt": "Couvertures du Petit guide de la santé planétaire"
+   },
+   {
+    "nom": "projets/mg-france-2",
+    "alt": "Sommaire de la brochure"
+   },
+   {
+    "nom": "projets/mg-france-3",
+    "alt": "Double page Se déplacer autrement"
+   },
+   {
+    "nom": "projets/mg-france-4",
+    "alt": "Double page Changement climatique"
+   }
+  ]
+ },
+ {
+  "slug": "litternature",
+  "titre": "LitterNature",
+  "client": "Université de Montpellier",
+  "annee": "2022",
+  "cats": [
+   "identite",
+   "edition"
+  ],
+  "role": "Création du logotype, de l’identité visuelle de l’exposition ainsi que des panneaux explicatifs",
+  "desc": "Une exposition participative pour les enfants, qui rend accessibles l’évolution et la classification du vivant en mêlant fantaisie et connaissances.",
+  "couleur": "#EAB968",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/litternature-1",
+    "alt": "Logotype LitterNature entouré de plantes et d’insectes"
+   },
+   {
+    "nom": "projets/litternature-2",
+    "alt": "Quatre panneaux de l’exposition"
+   },
+   {
+    "nom": "projets/litternature-3",
+    "alt": "Panneaux de l’exposition en extérieur"
+   },
+   {
+    "nom": "projets/litternature-4",
+    "alt": "Panneaux explicatifs illustrés"
+   },
+   {
+    "nom": "projets/litternature-5",
+    "alt": "L’exposition installée dans une médiathèque"
+   }
+  ]
+ },
+ {
+  "slug": "cultures-paysannes",
+  "titre": "Cultures Paysannes",
+  "client": "Cultures Paysannes, magasin de producteurs à Cugnaux",
+  "annee": "2022",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype et d’une mini charte graphique",
+  "desc": "Une identité chaleureuse pour un lieu de consommation responsable.",
+  "couleur": "#DEC7B2",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/cultures-paysannes-1",
+    "alt": "Logotype Cultures Paysannes"
+   },
+   {
+    "nom": "projets/cultures-paysannes-2",
+    "alt": "Étiquettes suspendues aux couleurs de la charte"
+   }
+  ]
+ },
+ {
+  "slug": "montpellier-management",
+  "titre": "Rapports annuels 2022 et 2023",
+  "client": "Montpellier Management",
+  "annee": "",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Illustrations des rapports annuels 2022 et 2023",
+  "desc": "Des illustrations pour les rapports annuels de l’école.",
+  "couleur": "#D94138",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/montpellier-management-1",
+    "alt": "Rapport annuel illustré de Montpellier Management"
+   }
+  ]
+ },
+ {
+  "slug": "rapport-fac-sciences",
+  "titre": "Rapport d’activité 2024",
+  "client": "Faculté des sciences de Montpellier",
+  "annee": "",
+  "cats": [
+   "edition",
+   "illustration"
+  ],
+  "role": "Direction artistique, maquette et illustration",
+  "desc": "Le rapport d’activité 2024 de la faculté.",
+  "couleur": "#C0BC60",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/rapport-fac-sciences-1",
+    "alt": "Couverture illustrée du rapport d’activité 2024"
+   }
+  ]
+ },
+ {
+  "slug": "tour-des-valeurs",
+  "titre": "Le Tour des valeurs",
+  "client": "UCANSS",
+  "annee": "",
+  "cats": [
+   "identite",
+   "illustration"
+  ],
+  "role": "Logo, design des cartes et illustrations",
+  "desc": "Un jeu de cartes illustré.",
+  "couleur": "#DFCBA8",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/tour-des-valeurs-1",
+    "alt": "Cartes illustrées du jeu Le Tour des valeurs"
+   }
+  ]
+ },
+ {
+  "slug": "2pao",
+  "titre": "2PAO",
+  "client": "RAMIP, réseau de santé en addictologie, Occitanie",
+  "annee": "2021",
+  "cats": [
+   "identite",
+   "illustration"
+  ],
+  "role": "Logotype, illustrations",
+  "desc": "Une série de personnages satiriques pour présenter les métiers de l’association lors de sa restructuration.",
+  "couleur": "#099DCC",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/2pao-1",
+    "alt": "Portrait illustré d’une soignante"
+   },
+   {
+    "nom": "projets/2pao-2",
+    "alt": "Portrait illustré d’un soignant qui s’explique"
+   },
+   {
+    "nom": "projets/2pao-3",
+    "alt": "Portrait illustré, tasse à la main"
+   },
+   {
+    "nom": "projets/2pao-4",
+    "alt": "Croquis des personnages en noir et blanc"
+   }
+  ]
+ },
+ {
+  "slug": "royaume-bleu",
+  "titre": "Le Royaume Bleu",
+  "client": "Éditions Planétoïdes",
+  "annee": "2021",
+  "cats": [
+   "edition",
+   "illustration"
+  ],
+  "role": "Création de la maquette et des illustrations",
+  "desc": "Un livre jeunesse écrit et illustré pendant le premier confinement avec une amie d’enfance : un enfant au cœur d’une aventure.",
+  "couleur": "#3990CD",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/royaume-bleu-1",
+    "alt": "Illustration bleue : une maison champignon dans la forêt"
+   },
+   {
+    "nom": "projets/royaume-bleu-2",
+    "alt": "Illustration bleue : un enfant sous un arbre en fleurs"
+   },
+   {
+    "nom": "projets/royaume-bleu-3",
+    "alt": "Illustration bleue : un bateau sur la mer"
+   },
+   {
+    "nom": "projets/royaume-bleu-4",
+    "alt": "Illustration à l’aquarelle : une fête sous les lampions"
+   },
+   {
+    "nom": "projets/royaume-bleu-5",
+    "alt": "Couverture du Royaume Bleu"
+   },
+   {
+    "nom": "projets/royaume-bleu-6",
+    "alt": "Croquis du livre au crayon"
+   }
+  ]
+ },
+ {
+  "slug": "le-botanique",
+  "titre": "Le Botanique",
+  "client": "Le Botanique, restaurant végétal à Toulouse",
+  "annee": "2020",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype, de l’identité visuelle et des différents supports graphiques",
+  "desc": "Une identité complète pour un restaurant aux vins naturels et à la cuisine végétale, locale et biologique.",
+  "couleur": "#0B5580",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/le-botanique-1",
+    "alt": "Tasses émaillées aux feuillages bleus"
+   },
+   {
+    "nom": "projets/le-botanique-2",
+    "alt": "Menu du Botanique"
+   },
+   {
+    "nom": "projets/le-botanique-3",
+    "alt": "Sous-verres illustrés"
+   },
+   {
+    "nom": "projets/le-botanique-4",
+    "alt": "Planche de recherches de l’identité"
+   }
+  ]
+ },
+ {
+  "slug": "petits-commerces",
+  "titre": "Petits commerces",
+  "client": "Commerces du quartier du Château-d’Eau, Paris 10e",
+  "annee": "2020",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Illustrations",
+  "desc": "Pendant le confinement, les devantures des petits commerces du quartier du Château-d’Eau, dessinées en hommage.",
+  "couleur": "#A06F45",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/petits-commerces-1",
+    "alt": "Devanture illustrée d’un café"
+   },
+   {
+    "nom": "projets/petits-commerces-2",
+    "alt": "Devanture illustrée d’une boutique"
+   },
+   {
+    "nom": "projets/petits-commerces-3",
+    "alt": "Devanture illustrée d’une fromagerie"
+   },
+   {
+    "nom": "projets/petits-commerces-4",
+    "alt": "Rue du Château-d’Eau dessinée"
+   }
+  ]
+ },
+ {
+  "slug": "tosta",
+  "titre": "Tosta",
+  "client": "Tosta, sandwichs à Paris",
+  "annee": "2020",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype, de l’identité visuelle et des différents supports graphiques",
+  "desc": "Un univers coloré et décontracté, inspiré de la street food, avec des éléments à utiliser en tampons ou en stickers.",
+  "couleur": "#6E2D82",
+  "credit": "En binôme avec Valentine Berthou",
+  "images": [
+   {
+    "nom": "projets/tosta-1",
+    "alt": "Affiche Tosta violette"
+   },
+   {
+    "nom": "projets/tosta-2",
+    "alt": "Affiche Tosta verte"
+   },
+   {
+    "nom": "projets/tosta-3",
+    "alt": "Chevalet Tosta devant la boutique"
+   },
+   {
+    "nom": "projets/tosta-4",
+    "alt": "Carte de fidélité Tosta"
+   },
+   {
+    "nom": "projets/tosta-5",
+    "alt": "Flyers Tosta"
+   }
+  ]
+ },
+ {
+  "slug": "le-groupement",
+  "titre": "Le Groupement",
+  "client": "Le Groupement, association d’assistants médicaux",
+  "annee": "2020",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype, de la papeterie et d’une mini charte graphique",
+  "desc": "Une identité pour une association qui aide les assistants médicaux à trouver un poste auprès des médecins.",
+  "couleur": "#222F4F",
+  "credit": "Avec l’agence BeTrue",
+  "images": [
+   {
+    "nom": "projets/le-groupement-1",
+    "alt": "Logotype Le Groupement sur fond bleu nuit"
+   },
+   {
+    "nom": "projets/le-groupement-2",
+    "alt": "Déclinaisons du logotype"
+   }
+  ]
+ },
+ {
+  "slug": "newrest",
+  "titre": "Newrest, Daily Break",
+  "client": "Newrest",
+  "annee": "2019",
+  "cats": [
+   "powerpoint"
+  ],
+  "role": "Création du masque PowerPoint d’après la charte établie et refonte graphique de la présentation",
+  "desc": "Un modèle PowerPoint conforme à la charte du groupe et la présentation repensée de Daily Break, un concept de café et de restauration rapide.",
+  "couleur": "#B68665",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/newrest-1",
+    "alt": "Pages de la présentation Daily Break"
+   },
+   {
+    "nom": "projets/newrest-2",
+    "alt": "Présentation affichée sur un ordinateur portable"
+   }
+  ]
+ },
+ {
+  "slug": "pilio",
+  "titre": "Pilio",
+  "client": "Pilio, gestion administrative",
+  "annee": "2019",
+  "cats": [
+   "identite"
+  ],
+  "role": "Création du logotype",
+  "desc": "Le logo d’une plateforme qui aide les entreprises dans leur gestion administrative.",
+  "couleur": "#4CB1F9",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/pilio-1",
+    "alt": "Logotype Pilio"
+   },
+   {
+    "nom": "projets/pilio-2",
+    "alt": "Logotype Pilio sur une boîte blanche"
+   }
+  ]
+ },
+ {
+  "slug": "assos",
+  "titre": "A.S.S.O.S",
+  "client": "A.S.S.O.S",
+  "annee": "",
+  "cats": [
+   "edition"
+  ],
+  "role": "Mise en page du flyer",
+  "desc": "La mise en page d’un flyer recto verso.",
+  "couleur": "#A0CCD3",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/assos-1",
+    "alt": "Flyer A.S.S.O.S, recto et verso"
+   }
+  ]
+ },
+ {
+  "slug": "anna-picazo",
+  "titre": "Anna Picazo",
+  "client": "Anna Picazo",
+  "annee": "",
+  "cats": [
+   "identite"
+  ],
+  "role": "Logotype et identité visuelle",
+  "desc": "Un logotype et une identité visuelle.",
+  "couleur": "#CC8748",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/anna-picazo-1",
+    "alt": "Cartes de visite d’Anna Picazo sur fond orange"
+   }
+  ]
+ },
+ {
+  "slug": "france-digitale",
+  "titre": "Dossier de presse",
+  "client": "France Digitale",
+  "annee": "",
+  "cats": [
+   "edition"
+  ],
+  "role": "Design graphique et mise en page du dossier de presse",
+  "desc": "Le dossier de presse de l’association.",
+  "couleur": "#2622AF",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/france-digitale-1",
+    "alt": "Pages du dossier de presse sur fond bleu"
+   }
+  ]
+ },
+ {
+  "slug": "riviere-des-galets",
+  "titre": "Tote bag d’inauguration",
+  "client": "Centrale solaire La Rivière des Galets",
+  "annee": "",
+  "cats": [
+   "illustration"
+  ],
+  "role": "Illustration pour un tote bag d’inauguration",
+  "desc": "Une illustration imprimée sur le tote bag remis à l’inauguration.",
+  "couleur": "#B98467",
+  "credit": "",
+  "images": [
+   {
+    "nom": "projets/riviere-des-galets-1",
+    "alt": "Tote bag illustré porté à l’épaule"
+   }
+  ]
+ }
+]

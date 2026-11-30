@@ -1,0 +1,25 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ProfessionalService",
+ "name": "Marine Quilleret, graphiste et illustratrice",
+ "description": "Graphiste spécialisée en illustration à Montpellier : logotypes, identités visuelles, édition, illustrations, présentations PowerPoint.",
+ "areaServed": "France",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Montpellier",
+  "postalCode": "34090",
+  "addressCountry": "FR"
+ },
+ "telephone": "+33643637813",
+ "email": "mquilleret@gmail.com",
+ "founder": {
+  "@type": "Person",
+  "name": "Marine Quilleret",
+  "jobTitle": "Graphiste et illustratrice"
+ },
+ "sameAs": [
+  "https://www.linkedin.com/in/marine-quilleret-4b017966/",
+  "https://www.instagram.com/marinequilleret",
+  "https://www.pinterest.fr/mawinou/"
+ ]
+}

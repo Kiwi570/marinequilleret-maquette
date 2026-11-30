@@ -1,0 +1,1544 @@
+[
+ {
+  "source": "recu/marque/marine-quilleret.png",
+  "nom": "marque/marine-quilleret",
+  "role": "logo",
+  "alt": "Marine Quilleret"
+ },
+ {
+  "source": "recu/2025.jpg",
+  "nom": "projets/arctique-1",
+  "role": "oeuvre",
+  "alt": "Illustration de l’exposition : manchots et kayakiste sur la banquise",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-27.jpg",
+  "nom": "projets/arctique-2",
+  "role": "oeuvre",
+  "alt": "Illustration de la banquise et des eaux arctiques",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2025-4.jpg",
+  "nom": "projets/arctique-3",
+  "role": "oeuvre",
+  "alt": "Trois panneaux de l’exposition Un océan en mutation",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/exposition-ocean-arctique-ird.jpg",
+  "nom": "projets/arctique-4",
+  "role": "oeuvre",
+  "alt": "Panneaux de l’exposition sur l’océan Arctique",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2025-2.jpg",
+  "nom": "projets/arctique-5",
+  "role": "oeuvre",
+  "alt": "Panneau illustré : ours polaire et réseau trophique",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/carroussel-venitien-2025-2.jpg",
+  "nom": "projets/carrousel-1",
+  "role": "oeuvre",
+  "alt": "Illustration en couleur du carrousel vénitien",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/carroussel-venitien-grande-motte.jpg",
+  "nom": "projets/carrousel-2",
+  "role": "oeuvre",
+  "alt": "Le carrousel dessiné au trait, en couleurs douces",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/carroussel-venitien-2025.jpg",
+  "nom": "projets/carrousel-3",
+  "role": "oeuvre",
+  "alt": "La version coloriage du carrousel",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/universite-montpellier.jpg",
+  "nom": "projets/guide-biblio-explorateurs-1",
+  "role": "oeuvre",
+  "alt": "Le Guide pour biblio-explorateurs et ses marque-pages",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-3.jpg",
+  "nom": "projets/guide-biblio-explorateurs-2",
+  "role": "oeuvre",
+  "alt": "Double page du guide posée sur un parquet",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-5.jpg",
+  "nom": "projets/guide-biblio-explorateurs-3",
+  "role": "oeuvre",
+  "alt": "Couverture et double page du guide",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-4.jpg",
+  "nom": "projets/guide-biblio-explorateurs-4",
+  "role": "oeuvre",
+  "alt": "Double page du guide sur les insectes",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-8.jpg",
+  "nom": "projets/guide-biblio-explorateurs-5",
+  "role": "oeuvre",
+  "alt": "Double page du guide sur les plantes",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/mathilde-garcia-genealogiste.jpg",
+  "nom": "projets/mathilde-garcia-1",
+  "role": "oeuvre",
+  "alt": "Illustration du bureau de la généalogiste : photos anciennes, loupe, café",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2024-3.jpg",
+  "nom": "projets/mathilde-garcia-2",
+  "role": "oeuvre",
+  "alt": "Logo de Mathilde Garcia sur fond moutarde",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2024-4.jpg",
+  "nom": "projets/mathilde-garcia-3",
+  "role": "oeuvre",
+  "alt": "Modèles de publications pour les réseaux sociaux",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2024.jpg",
+  "nom": "projets/mathilde-garcia-4",
+  "role": "oeuvre",
+  "alt": "Planche de l’identité visuelle",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2024-5.jpg",
+  "nom": "projets/mathilde-garcia-5",
+  "role": "oeuvre",
+  "alt": "Modèles de publications, version orange",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/librairie-cafe-samtinalit-2024-3.jpg",
+  "nom": "projets/samtinalit-1",
+  "role": "oeuvre",
+  "alt": "Logo de Samtinalit : deux chiens autour d’un livre ouvert",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/librairie-cafe-samtinalit-2024-2.jpg",
+  "nom": "projets/samtinalit-2",
+  "role": "oeuvre",
+  "alt": "Marque-page de la librairie-café",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/librairie-cafe-samtinalit.jpg",
+  "nom": "projets/samtinalit-3",
+  "role": "oeuvre",
+  "alt": "Carte de visite de Samtinalit",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-11.jpg",
+  "nom": "projets/samtinalit-4",
+  "role": "oeuvre",
+  "alt": "Enseigne ronde sur la façade",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/commune-saint-papoul-edf-2.jpg",
+  "nom": "projets/saint-papoul-1",
+  "role": "oeuvre",
+  "alt": "Recto de la plaquette sur le projet éolien",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/commune-saint-papoul-edf-3.jpg",
+  "nom": "projets/saint-papoul-2",
+  "role": "oeuvre",
+  "alt": "Verso de la plaquette",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-13.jpg",
+  "nom": "projets/saint-papoul-3",
+  "role": "oeuvre",
+  "alt": "Paysage illustré avec les éoliennes",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/commune-saint-papoul-edf.jpg",
+  "nom": "projets/saint-papoul-4",
+  "role": "oeuvre",
+  "alt": "Illustration de l’abbaye de Saint-Papoul",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/hilkka-domzig-coach-consultante.jpg",
+  "nom": "projets/hilkka-domzig-1",
+  "role": "oeuvre",
+  "alt": "Carte postale illustrée d’Hilkka Domzig, recto et verso",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-nature-environnement-2023-2.jpg",
+  "nom": "projets/france-nature-environnement-1",
+  "role": "oeuvre",
+  "alt": "Brochure agroécologie posée sur fond jaune",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/zone-natura-2000-france.jpg",
+  "nom": "projets/france-nature-environnement-2",
+  "role": "oeuvre",
+  "alt": "Brochure La biodiversité, une alliée pour l’agriculture",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-nature-environnement-2023-4.jpg",
+  "nom": "projets/france-nature-environnement-3",
+  "role": "oeuvre",
+  "alt": "Double page de la brochure",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-nature-environnement-2023-7.jpg",
+  "nom": "projets/france-nature-environnement-4",
+  "role": "oeuvre",
+  "alt": "Mascotte hérisson de FNE",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-nature-environnement-2023-9.jpg",
+  "nom": "projets/france-nature-environnement-5",
+  "role": "oeuvre",
+  "alt": "Mascotte hérisson qui dessine",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-nature-environnement-2023-5.jpg",
+  "nom": "projets/france-nature-environnement-6",
+  "role": "oeuvre",
+  "alt": "Illustration d’un oiseau en vol",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/quartier-fort-epamarne.jpg",
+  "nom": "projets/quartier-du-fort-1",
+  "role": "oeuvre",
+  "alt": "Triptyque Une démarche co-construite",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-14.jpg",
+  "nom": "projets/quartier-du-fort-2",
+  "role": "oeuvre",
+  "alt": "Triptyque ouvert sur fond turquoise",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/quartier-fort-epamarne-2023.jpg",
+  "nom": "projets/quartier-du-fort-3",
+  "role": "oeuvre",
+  "alt": "Brochure ouverte sur fond vert",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/quartier-fort-epamarne-2023-3.jpg",
+  "nom": "projets/quartier-du-fort-4",
+  "role": "oeuvre",
+  "alt": "Illustration d’une rue du quartier",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-15.jpg",
+  "nom": "projets/quartier-du-fort-5",
+  "role": "oeuvre",
+  "alt": "Illustration d’une place animée",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/caroline-terral.jpg",
+  "nom": "projets/caroline-terral-1",
+  "role": "oeuvre",
+  "alt": "Affiches du spectacle collées dans un couloir de métro",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/caroline-terral-2023-2024.jpg",
+  "nom": "projets/caroline-terral-2",
+  "role": "oeuvre",
+  "alt": "Carte de vœux illustrée",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/caroline-terral-2023-2024-2.jpg",
+  "nom": "projets/caroline-terral-3",
+  "role": "oeuvre",
+  "alt": "Flyer plié sur fond bleu nuit",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/caroline-terral-2023-2024-3.jpg",
+  "nom": "projets/caroline-terral-4",
+  "role": "oeuvre",
+  "alt": "Affiche et flyer du spectacle",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/caroline-terral-2023-2024-9.jpg",
+  "nom": "projets/caroline-terral-5",
+  "role": "oeuvre",
+  "alt": "Logotype Maman CRAQUE !",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/geco-immobilier.jpg",
+  "nom": "projets/geco-immobilier-1",
+  "role": "oeuvre",
+  "alt": "Cartes de visite GeCo Immobilier",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/geco-immobilier-2023-4.jpg",
+  "nom": "projets/geco-immobilier-2",
+  "role": "oeuvre",
+  "alt": "Illustration d’une maison au toit en écailles",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/geco-immobilier-2023-3.jpg",
+  "nom": "projets/geco-immobilier-3",
+  "role": "oeuvre",
+  "alt": "Page d’accueil du site GeCo Immobilier",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/geco-immobilier-2023-5.jpg",
+  "nom": "projets/geco-immobilier-4",
+  "role": "oeuvre",
+  "alt": "Illustration de personnages",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-18.jpg",
+  "nom": "projets/osez-votre-sante-1",
+  "role": "oeuvre",
+  "alt": "Illustration nocturne : une marguerite qui dort sous la lune",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/ode-femme.jpg",
+  "nom": "projets/osez-votre-sante-2",
+  "role": "oeuvre",
+  "alt": "Illustration Ode à la femme : une pivoine",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/energie.jpg",
+  "nom": "projets/osez-votre-sante-3",
+  "role": "oeuvre",
+  "alt": "Flacon Énergie et son étiquette illustrée",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/zen.jpg",
+  "nom": "projets/osez-votre-sante-4",
+  "role": "oeuvre",
+  "alt": "Flacon Zen et son étiquette illustrée",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/ampholia-fragrances.jpg",
+  "nom": "projets/ampholia-fragrances-1",
+  "role": "oeuvre",
+  "alt": "Logotype Ampholia Fragrances sur fond terre cuite",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2023.jpg",
+  "nom": "projets/ampholia-fragrances-2",
+  "role": "oeuvre",
+  "alt": "Logotype et signature « un souffle de terre parfumée »",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/marine-quilleret-designer-graphique.jpg",
+  "nom": "projets/herault-logement-1",
+  "role": "oeuvre",
+  "alt": "Illustration : promenade du chien devant une résidence",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2022-2023-7.jpg",
+  "nom": "projets/herault-logement-2",
+  "role": "oeuvre",
+  "alt": "Case de la mini BD sur la prévention des chutes",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2022-2023-8.jpg",
+  "nom": "projets/herault-logement-3",
+  "role": "oeuvre",
+  "alt": "Case de la mini BD : à l’ordinateur avec le chien",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/rse.jpg",
+  "nom": "projets/herault-logement-4",
+  "role": "oeuvre",
+  "alt": "Illustration RSE : un arbre habité",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/proximite.jpg",
+  "nom": "projets/herault-logement-5",
+  "role": "oeuvre",
+  "alt": "Illustration Proximité",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2022-2023.jpg",
+  "nom": "projets/herault-logement-6",
+  "role": "oeuvre",
+  "alt": "Plan illustré d’un logement type",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-20.jpg",
+  "nom": "projets/voeux-herault-logement-1",
+  "role": "oeuvre",
+  "alt": "Carte de vœux pop-up dépliée",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/voeux-herault-logement-2022-2.jpg",
+  "nom": "projets/voeux-herault-logement-2",
+  "role": "oeuvre",
+  "alt": "Détail de la carte de vœux",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-19.jpg",
+  "nom": "projets/mg-france-1",
+  "role": "oeuvre",
+  "alt": "Couvertures du Petit guide de la santé planétaire",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/mg-france-2022.jpg",
+  "nom": "projets/mg-france-2",
+  "role": "oeuvre",
+  "alt": "Sommaire de la brochure",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/mg-france-2022-4.jpg",
+  "nom": "projets/mg-france-3",
+  "role": "oeuvre",
+  "alt": "Double page Se déplacer autrement",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/mg-france-2022-3.jpg",
+  "nom": "projets/mg-france-4",
+  "role": "oeuvre",
+  "alt": "Double page Changement climatique",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/litternature-2022.jpg",
+  "nom": "projets/litternature-1",
+  "role": "oeuvre",
+  "alt": "Logotype LitterNature entouré de plantes et d’insectes",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/litternature-2022-9.jpg",
+  "nom": "projets/litternature-2",
+  "role": "oeuvre",
+  "alt": "Quatre panneaux de l’exposition",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/litternature-2022-6.jpg",
+  "nom": "projets/litternature-3",
+  "role": "oeuvre",
+  "alt": "Panneaux de l’exposition en extérieur",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/litternature-2022-8.jpg",
+  "nom": "projets/litternature-4",
+  "role": "oeuvre",
+  "alt": "Panneaux explicatifs illustrés",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/litternature-2022-4.jpg",
+  "nom": "projets/litternature-5",
+  "role": "oeuvre",
+  "alt": "L’exposition installée dans une médiathèque",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/cultures-paysannes.jpg",
+  "nom": "projets/cultures-paysannes-1",
+  "role": "oeuvre",
+  "alt": "Logotype Cultures Paysannes",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2022.jpg",
+  "nom": "projets/cultures-paysannes-2",
+  "role": "oeuvre",
+  "alt": "Étiquettes suspendues aux couleurs de la charte",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/rapport-annuel-montpellier-management.jpg",
+  "nom": "projets/montpellier-management-1",
+  "role": "oeuvre",
+  "alt": "Rapport annuel illustré de Montpellier Management",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/rapport-activite-2024-fac.jpg",
+  "nom": "projets/rapport-fac-sciences-1",
+  "role": "oeuvre",
+  "alt": "Couverture illustrée du rapport d’activité 2024",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/jeu-tour-valeurs-ucanss.jpg",
+  "nom": "projets/tour-des-valeurs-1",
+  "role": "oeuvre",
+  "alt": "Cartes illustrées du jeu Le Tour des valeurs",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-23.jpg",
+  "nom": "projets/2pao-1",
+  "role": "oeuvre",
+  "alt": "Portrait illustré d’une soignante",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/association-2pao-8.jpg",
+  "nom": "projets/2pao-2",
+  "role": "oeuvre",
+  "alt": "Portrait illustré d’un soignant qui s’explique",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/association-2pao-14.jpg",
+  "nom": "projets/2pao-3",
+  "role": "oeuvre",
+  "alt": "Portrait illustré, tasse à la main",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-22.jpg",
+  "nom": "projets/2pao-4",
+  "role": "oeuvre",
+  "alt": "Croquis des personnages en noir et blanc",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2021-5.jpg",
+  "nom": "projets/royaume-bleu-1",
+  "role": "oeuvre",
+  "alt": "Illustration bleue : une maison champignon dans la forêt",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2021-6.jpg",
+  "nom": "projets/royaume-bleu-2",
+  "role": "oeuvre",
+  "alt": "Illustration bleue : un enfant sous un arbre en fleurs",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2021-7.jpg",
+  "nom": "projets/royaume-bleu-3",
+  "role": "oeuvre",
+  "alt": "Illustration bleue : un bateau sur la mer",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2021-8.jpg",
+  "nom": "projets/royaume-bleu-4",
+  "role": "oeuvre",
+  "alt": "Illustration à l’aquarelle : une fête sous les lampions",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2021-4.jpg",
+  "nom": "projets/royaume-bleu-5",
+  "role": "oeuvre",
+  "alt": "Couverture du Royaume Bleu",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-25.jpg",
+  "nom": "projets/royaume-bleu-6",
+  "role": "oeuvre",
+  "alt": "Croquis du livre au crayon",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-4.jpg",
+  "nom": "projets/le-botanique-1",
+  "role": "oeuvre",
+  "alt": "Tasses émaillées aux feuillages bleus",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-7.jpg",
+  "nom": "projets/le-botanique-2",
+  "role": "oeuvre",
+  "alt": "Menu du Botanique",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/premium-coaster-design-labels.jpg",
+  "nom": "projets/le-botanique-3",
+  "role": "oeuvre",
+  "alt": "Sous-verres illustrés",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-5.jpg",
+  "nom": "projets/le-botanique-4",
+  "role": "oeuvre",
+  "alt": "Planche de recherches de l’identité",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-10.jpg",
+  "nom": "projets/petits-commerces-1",
+  "role": "oeuvre",
+  "alt": "Devanture illustrée d’un café",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-11.jpg",
+  "nom": "projets/petits-commerces-2",
+  "role": "oeuvre",
+  "alt": "Devanture illustrée d’une boutique",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-13.jpg",
+  "nom": "projets/petits-commerces-3",
+  "role": "oeuvre",
+  "alt": "Devanture illustrée d’une fromagerie",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/petits-commerces-paris.jpg",
+  "nom": "projets/petits-commerces-4",
+  "role": "oeuvre",
+  "alt": "Rue du Château-d’Eau dessinée",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-15.jpg",
+  "nom": "projets/tosta-1",
+  "role": "oeuvre",
+  "alt": "Affiche Tosta violette",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-16.jpg",
+  "nom": "projets/tosta-2",
+  "role": "oeuvre",
+  "alt": "Affiche Tosta verte",
+  "beaute": 5,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/tosta.jpg",
+  "nom": "projets/tosta-3",
+  "role": "oeuvre",
+  "alt": "Chevalet Tosta devant la boutique",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-14.jpg",
+  "nom": "projets/tosta-4",
+  "role": "oeuvre",
+  "alt": "Carte de fidélité Tosta",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2020-20.jpg",
+  "nom": "projets/tosta-5",
+  "role": "oeuvre",
+  "alt": "Flyers Tosta",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/groupement-2020.jpg",
+  "nom": "projets/le-groupement-1",
+  "role": "oeuvre",
+  "alt": "Logotype Le Groupement sur fond bleu nuit",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/groupement-2020-2.jpg",
+  "nom": "projets/le-groupement-2",
+  "role": "oeuvre",
+  "alt": "Déclinaisons du logotype",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-34.jpg",
+  "nom": "projets/newrest-1",
+  "role": "oeuvre",
+  "alt": "Pages de la présentation Daily Break",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-33.jpg",
+  "nom": "projets/newrest-2",
+  "role": "oeuvre",
+  "alt": "Présentation affichée sur un ordinateur portable",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2019-2.jpg",
+  "nom": "projets/pilio-1",
+  "role": "oeuvre",
+  "alt": "Logotype Pilio",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/graphiste-illustratrice-montpellier-36.jpg",
+  "nom": "projets/pilio-2",
+  "role": "oeuvre",
+  "alt": "Logotype Pilio sur une boîte blanche",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/hello-moi-c-est.jpg",
+  "nom": "projets/assos-1",
+  "role": "oeuvre",
+  "alt": "Flyer A.S.S.O.S, recto et verso",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/anna-picazo.jpg",
+  "nom": "projets/anna-picazo-1",
+  "role": "oeuvre",
+  "alt": "Cartes de visite d’Anna Picazo sur fond orange",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/france-digitale.jpg",
+  "nom": "projets/france-digitale-1",
+  "role": "oeuvre",
+  "alt": "Pages du dossier de presse sur fond bleu",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/centre-solaire-riviere-galets.jpg",
+  "nom": "projets/riviere-des-galets-1",
+  "role": "oeuvre",
+  "alt": "Tote bag illustré porté à l’épaule",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/dire-bonjour-demander-devis-2.jpg",
+  "nom": "pages/marine-portrait",
+  "role": "oeuvre",
+  "alt": "Marine Quilleret à sa table de travail, entourée de maquettes de panneaux",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   768
+  ]
+ },
+ {
+  "source": "recu/dire-bonjour-demander-devis.jpg",
+  "nom": "pages/croquis-crayon",
+  "role": "oeuvre",
+  "alt": "Dessin au crayon et aux crayons de couleur sur une grande feuille",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1600
+  ]
+ },
+ {
+  "source": "recu/2022-2023-10.jpg",
+  "nom": "pages/croquis-1-trait",
+  "role": "oeuvre",
+  "alt": "Croquis au trait : un arbre habité de petites maisons",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   600
+  ]
+ },
+ {
+  "source": "recu/rse.jpg",
+  "nom": "pages/croquis-1-couleur",
+  "role": "oeuvre",
+  "alt": "L’illustration finale en couleurs : l’arbre habité",
+  "beaute": 3,
+  "largeurs": [
+   480
+  ]
+ },
+ {
+  "source": "recu/2022-2023-4.jpg",
+  "nom": "pages/croquis-2-trait",
+  "role": "oeuvre",
+  "alt": "Croquis au trait : une femme qui tient une maison",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960
+  ]
+ },
+ {
+  "source": "recu/proximite.jpg",
+  "nom": "pages/croquis-2-couleur",
+  "role": "oeuvre",
+  "alt": "L’illustration finale en couleurs : la proximité",
+  "beaute": 3,
+  "largeurs": [
+   480
+  ]
+ },
+ {
+  "source": "recu/2022-2023-11.jpg",
+  "nom": "pages/croquis-3-trait",
+  "role": "oeuvre",
+  "alt": "Croquis au trait : une habitante sur le toit de sa maison",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   600
+  ]
+ },
+ {
+  "source": "recu/proprietaire.jpg",
+  "nom": "pages/croquis-3-couleur",
+  "role": "oeuvre",
+  "alt": "L’illustration finale en couleurs : la propriétaire",
+  "beaute": 3,
+  "largeurs": [
+   480
+  ]
+ },
+ {
+  "source": "recu/logo-sombre-2.png",
+  "nom": "logos/ird",
+  "role": "logo-client",
+  "alt": "IRD",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles-3.png",
+  "nom": "logos/universite-montpellier",
+  "role": "logo-client",
+  "alt": "Université de Montpellier",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles-4.png",
+  "nom": "logos/montpellier-management",
+  "role": "logo-client",
+  "alt": "Montpellier Management",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles-5.png",
+  "nom": "logos/ucanss",
+  "role": "logo-client",
+  "alt": "UCANSS",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles-6.png",
+  "nom": "logos/herault-logement",
+  "role": "logo-client",
+  "alt": "Hérault Logement",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logos/fne-normandie",
+  "role": "logo-client",
+  "alt": "France Nature Environnement Normandie",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles.png",
+  "nom": "logos/fne-occitanie",
+  "role": "logo-client",
+  "alt": "France Nature Environnement Occitanie-Méditerranée",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logos/edf-power-solutions",
+  "role": "logo-client",
+  "alt": "EDF power solutions",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/clients-passionnes-toutes-tailles-2.png",
+  "nom": "logos/bioviva",
+  "role": "logo-client",
+  "alt": "Bioviva",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/prestations-ouverture.jpg",
+  "source_mobile": "recu/grok/prestations-ouverture-mobile.jpg",
+  "nom": "grok/prestations-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Prestations",
+  "emplacement": "Ouverture de la page, à droite du titre (téléphone : en tête)",
+  "priorite": "indispensable",
+  "beaute": 5,
+  "alt": "Crayons de couleur rangés en arc-en-ciel à côté d’un carnet ouvert aux pages blanches",
+  "consigne_scene": "Overhead flat lay on a warm cream linen desk: a neat row of about twenty colored pencils arranged in rainbow order from coral red to deep navy, a blank open sketchbook with perfectly empty white pages, a small stack of plain paper color swatches, one graphite pencil and a white eraser; the left third of the frame is calm empty cream linen."
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "source_mobile": "recu/grok/contact-ouverture-mobile.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Contact",
+  "emplacement": "Ouverture de la page, à côté du formulaire",
+  "priorite": "indispensable",
+  "beaute": 5,
+  "alt": "Une enveloppe kraft vierge et une carte postale blanche sur une nappe en lin, avec trois crayons de couleur",
+  "consigne_scene": "Still life seen from slightly above on a cream linen tablecloth: a blank kraft paper envelope, a blank white postcard with nothing written on it, three colored pencils (coral, ochre, sage green) and a small sprig of lavender in a tiny glass jar; the left half of the frame stays calm and empty."
+ },
+ {
+  "source": "recu/grok/appel-fond.jpg",
+  "source_mobile": "recu/grok/appel-fond-mobile.jpg",
+  "nom": "grok/appel-fond",
+  "role": "section-fond",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Toutes les pages",
+  "emplacement": "Fond de l’appel final « Dire bonjour », sur bleu nuit",
+  "priorite": "conseillée",
+  "beaute": 4,
+  "alt": "Pointes de crayons de couleur en dégradé sur un fond bleu nuit",
+  "consigne_scene": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy."
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/404",
+  "role": "404",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Image de la page introuvable",
+  "priorite": "conseillée",
+  "beaute": 4,
+  "alt": "Une gomme et des copeaux de crayon sur une feuille blanche",
+  "consigne_scene": "A white eraser and a few curly colored pencil shavings (coral, ochre, blue) resting on a sheet of white drawing paper, a faint smudge where something was rubbed out, soft side light, playful and minimal, the left half of the frame is empty paper."
+ }
+]

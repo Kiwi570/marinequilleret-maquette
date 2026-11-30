@@ -1,0 +1,42 @@
+… fichiers
+  fait en 0 s
+… grille
+  fait en 33 s
+… mesures
+  21/66
+  44/66
+  64/66
+  fait en 94 s
+… mesures:balayage
+  fait en 30 s
+… films
+  fait en 144 s
+… bords
+  fait en 72 s
+… parcours:intro
+  fait en 59 s
+… parcours:menu
+  fait en 5 s
+… parcours:liens
+  fait en 46 s
+… parcours:hauteur
+  fait en 47 s
+… parcours:projet
+  fait en 24 s
+… ecran
+  fait en 13 s
+… fluidite
+  fait en 180 s
+… mouvement
+  fait en 131 s
+… vitesse
+  fait en 15 s
+… captures
+  fait en 131 s
+… safari
+  fait en 0 s
+
+Échecs : 10 · À regarder : 20 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/contact,/prestations,/projets,/portrait --seulement=fichiers,mesures
+Rapport : /home/claude/marinequilleret-maquette/_audit/rapport/rapport.md (passe 20261130-133458-standard)
+FIN code 1

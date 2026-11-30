@@ -1,0 +1,28 @@
+{
+  "siteActuel": "www.marinequilleret.com",
+  "pagesTypes": [
+    "/",
+    "/projets",
+    "/prestations",
+    "/portrait",
+    "/contact"
+  ],
+  "effets": [
+    "coloriage",
+    "table",
+    "teinte",
+    "crayonne",
+    "croquis",
+    "ruban-clients",
+    "ruban-travaux",
+    "polaroids",
+    "lettre"
+  ],
+  "grille": {
+    "dispenses": {
+      "manipuler": "v11 : objet à manipuler non obligatoire ; ici les travaux posés sur la table se cliquent et ouvrent chaque projet",
+      "fil": "v11 : pas de concept qui envahit ; le mot entouré au crayon revient dans chaque titre",
+      "retour": "v11 : conseil seulement"
+    }
+  }
+}

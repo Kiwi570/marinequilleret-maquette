@@ -1,0 +1,55 @@
+{
+  "nom": "Marine Quilleret",
+  "adresse": "https://marinequilleret-maquette.vercel.app",
+  "siteActuel": "www.marinequilleret.com",
+  "version": 1,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "projets",
+    "prestations",
+    "portrait",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": ""
+  },
+  "couleurs": {
+    "fond": "#FBF6EE",
+    "texte": "#2A2420",
+    "voile": "#1E2A4A",
+    "ouverture": "#1E2A4A",
+    "menu": "#FBF6EE",
+    "theme": "#FBF6EE"
+  },
+  "formeVoile": "vague",
+  "contact": {
+    "telephone": "06 43 63 78 13",
+    "telephoneLien": "+33643637813",
+    "email": "mquilleret@gmail.com",
+    "adresse": "Montpellier"
+  },
+  "reseaux": [
+    {
+      "nom": "LinkedIn",
+      "url": "https://www.linkedin.com/in/marine-quilleret-4b017966/"
+    },
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/marinequilleret"
+    },
+    {
+      "nom": "Pinterest",
+      "url": "https://www.pinterest.fr/mawinou/"
+    }
+  ],
+  "polices": [
+    "/assets/fonts/caprasimo-400.woff2",
+    "/assets/fonts/figtree-400.woff2"
+  ],
+  "imagePartage": "projets/carrousel-1-1600.webp",
+  "curseur": true
+}

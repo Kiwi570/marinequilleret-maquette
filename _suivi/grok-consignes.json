@@ -1,0 +1,103 @@
+{
+  "client": "Marine Quilleret",
+  "activite": "culture",
+  "direction": "Crayons de couleur",
+  "date": "2026-11-30T13:10:19.909Z",
+  "images": [
+    {
+      "nom": "grok/prestations-ouverture",
+      "fichier": "prestations-ouverture.jpg",
+      "page": "Prestations",
+      "emplacement": "Ouverture de la page, à droite du titre (téléphone : en tête) (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Overhead flat lay on a warm cream linen desk: a neat row of about twenty colored pencils arranged in rainbow order from coral red to deep navy, a blank open sketchbook with perfectly empty white pages, a small stack of plain paper color swatches, one graphite pencil and a white eraser; the left third of the frame is calm empty cream linen. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/prestations-ouverture",
+      "fichier": "prestations-ouverture-mobile.jpg",
+      "page": "Prestations",
+      "emplacement": "Ouverture de la page, à droite du titre (téléphone : en tête) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Overhead flat lay on a warm cream linen desk: a neat row of about twenty colored pencils arranged in rainbow order from coral red to deep navy, a blank open sketchbook with perfectly empty white pages, a small stack of plain paper color swatches, one graphite pencil and a white eraser; the left third of the frame is calm empty cream linen. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "fichier": "contact-ouverture.jpg",
+      "page": "Contact",
+      "emplacement": "Ouverture de la page, à côté du formulaire (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Still life seen from slightly above on a cream linen tablecloth: a blank kraft paper envelope, a blank white postcard with nothing written on it, three colored pencils (coral, ochre, sage green) and a small sprig of lavender in a tiny glass jar; the left half of the frame stays calm and empty. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "fichier": "contact-ouverture-mobile.jpg",
+      "page": "Contact",
+      "emplacement": "Ouverture de la page, à côté du formulaire (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Still life seen from slightly above on a cream linen tablecloth: a blank kraft paper envelope, a blank white postcard with nothing written on it, three colored pencils (coral, ochre, sage green) and a small sprig of lavender in a tiny glass jar; the left half of the frame stays calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/appel-fond",
+      "fichier": "appel-fond.jpg",
+      "page": "Toutes les pages",
+      "emplacement": "Fond de l’appel final « Dire bonjour », sur bleu nuit (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/appel-fond",
+      "fichier": "appel-fond-mobile.jpg",
+      "page": "Toutes les pages",
+      "emplacement": "Fond de l’appel final « Dire bonjour », sur bleu nuit (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Image de la page introuvable",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A white eraser and a few curly colored pencil shavings (coral, ochre, blue) resting on a sheet of white drawing paper, a faint smudge where something was rubbed out, soft side light, playful and minimal, the left half of the frame is empty paper. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portrait : Marine Quilleret, graphiste et illustratrice</title>
+<meta name="description" content="Marine Quilleret, graphiste spécialisée en illustration à Montpellier : son univers coloré, ses outils, ses clients.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://marinequilleret-maquette.vercel.app/portrait">
+<style>:root{--fond:#FBF6EE;--texte:#2A2420;--voile-fond:#1E2A4A;--ouverture-fond:#1E2A4A;--menu-fond:#FBF6EE}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/caprasimo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF6EE">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marine Quilleret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Portrait : Marine Quilleret, graphiste et illustratrice">
+<meta property="og:description" content="Marine Quilleret, graphiste spécialisée en illustration à Montpellier : son univers coloré, ses outils, ses clients.">
+<meta property="og:url" content="https://marinequilleret-maquette.vercel.app/portrait">
+<meta property="og:image" content="https://marinequilleret-maquette.vercel.app/assets/partage/portrait-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait de Marine Quilleret à sa table de travail">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Marine Quilleret, graphiste et illustratrice","description":"Graphiste spécialisée en illustration à Montpellier : logotypes, identités visuelles, édition, illustrations, présentations PowerPoint.","areaServed":"France","address":{"@type":"PostalAddress","addressLocality":"Montpellier","postalCode":"34090","addressCountry":"FR"},"telephone":"+33643637813","email":"mquilleret@gmail.com","founder":{"@type":"Person","name":"Marine Quilleret","jobTitle":"Graphiste et illustratrice"},"sameAs":["https://www.linkedin.com/in/marine-quilleret-4b017966/","https://www.instagram.com/marinequilleret","https://www.pinterest.fr/mawinou/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><svg class="crayon voile-crayon"  viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg><span data-voile-libelle>Portrait</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-hello" data-effet="coloriage"><span class="hello-trait">Hello !</span><span class="hello-hachures">Hello !</span><span class="hello-couleur">Hello !</span></p>
+  <p class="ouverture-ligne">Graphiste et illustratrice à Montpellier</p>
+  <svg class="crayon ouverture-crayon" data-ouverture-objet viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Marine Quilleret, retour à l’accueil" data-libelle="Accueil">
+      <span class="logo-nom">Marine <span>Quilleret</span></span><span class="logo-metier">Graphiste et illustratrice</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait" aria-current="page">Portrait</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets">Projets</a></li><li style="--i:2"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:3"><a href="/portrait" class="menu-lien" data-libelle="Portrait" aria-current="page">Portrait</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33643637813">Appeler 06 43 63 78 13</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture page-ouverture--polaroid" id="debut">
+  <div class="ouverture-texte">
+    <p class="surtitre" data-anime>Portrait</p>
+    <h1 class="titre " data-anime="lignes">Je suis <span class="entoure" data-effet="crayonne">Marine</span></h1>
+    <p class="ouverture-intro" data-anime>Graphiste spécialisée en illustration à Montpellier. J’ai un univers coloré et plein de tendresse.</p>
+    <p class="ouverture-actions" data-anime><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Dire bonjour</a> <span class="info-cle" data-info-cle>13 ans d’accompagnement · Montpellier</span></p>
+  </div>
+  <div class="polaroids" data-effet="polaroids">
+    <div class="polaroid polaroid--grand" data-iris-centre>
+      <figure class="media polaroid-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pages/marine-portrait-768.webp" srcset="/assets/images/pages/marine-portrait-480.webp 480w, /assets/images/pages/marine-portrait-768.webp 768w" sizes="(max-width: 760px) 58vw, 24vw" alt="Marine Quilleret à sa table de travail, entourée de maquettes de panneaux" width="768" height="1024" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <p class="polaroid-legende" aria-hidden="true">Marine</p>
+    </div>
+    <div class="polaroid polaroid--petit polaroid--a"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/samtinalit-1-1600.webp" srcset="/assets/images/projets/samtinalit-1-480.webp 480w, /assets/images/projets/samtinalit-1-960.webp 960w, /assets/images/projets/samtinalit-1-1600.webp 1600w" sizes="160px" alt="Logo de Samtinalit : deux chiens autour d’un livre ouvert" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="polaroid polaroid--petit polaroid--b"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/carrousel-2-1600.webp" srcset="/assets/images/projets/carrousel-2-480.webp 480w, /assets/images/projets/carrousel-2-960.webp 960w, /assets/images/projets/carrousel-2-1600.webp 1600w" sizes="160px" alt="Le carrousel dessiné au trait, en couleurs douces" width="1600" height="1075" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  </div>
+</section>
+<section class="histoire" id="histoire">
+  <div class="conteneur histoire-grille">
+    <div>
+      <h2 class="titre " data-anime="lignes">Sensible aux <span class="entoure" data-effet="crayonne">histoires</span></h2>
+      <p data-anime>Sensible aux histoires qui façonnent chaque projet, j’accompagne depuis 13 ans mes clients à développer leur communication sur différents supports graphiques, pour leur apporter de la cohérence, de la visibilité, et une identité visuelle en accord avec leurs valeurs.</p>
+      <p data-anime>J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique. Je suis également à l’aise avec les supports d’édition, et passionnée par l’illustration et la création d’images sous toutes ses formes, dessin à l’ordinateur ou à la main.</p>
+      <p data-anime>Je l’utilise pour des projets variés : vulgarisation scientifique, supports pédagogiques, illustration d’articles ou de lettres d’information, ou projets plus personnels comme l’illustration de livres jeunesse. Depuis plusieurs années, je prends aussi en charge le graphisme de vos présentations PowerPoint, pour leur apporter une touche de créativité, de structure et d’impact.</p>
+    </div>
+    <figure class="media histoire-media media--oeuvre" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 42vw" alt="Illustration du bureau de la généalogiste : photos anciennes, loupe, café" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="aime" id="aime">
+  <div class="conteneur">
+    <h2 class="titre " data-anime="lignes">Ce que <span class="entoure" data-effet="crayonne">j’aime</span></h2>
+    <ul class="aime-grille" data-anime="cascade">
+      <li class="aime-carte" style="--teinte:#A06F45">
+        <a href="/projets?projet=petits-commerces" data-libelle="Projets">
+          <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/petits-commerces-2-1600.webp" srcset="/assets/images/projets/petits-commerces-2-480.webp 480w, /assets/images/projets/petits-commerces-2-960.webp 960w, /assets/images/projets/petits-commerces-2-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="Devanture illustrée d’une boutique parisienne" width="1600" height="1070" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <strong>Les petits détails</strong>
+          <span>Les devantures du Château-d’Eau, dessinées pendant le confinement.</span>
+        </a>
+      </li><li class="aime-carte" style="--teinte:#3990CD">
+        <a href="/projets?projet=royaume-bleu" data-libelle="Projets">
+          <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/royaume-bleu-2-1600.webp" srcset="/assets/images/projets/royaume-bleu-2-480.webp 480w, /assets/images/projets/royaume-bleu-2-960.webp 960w, /assets/images/projets/royaume-bleu-2-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="Illustration bleue du Royaume Bleu : un enfant sous un arbre en fleurs" width="1600" height="955" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <strong>La poésie du quotidien</strong>
+          <span>Le Royaume Bleu, livre jeunesse écrit et illustré avec une amie d’enfance.</span>
+        </a>
+      </li><li class="aime-carte" style="--teinte:#3B7B83">
+        <a href="/projets?projet=arctique" data-libelle="Projets">
+          <figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="Illustration de l’exposition sur l’Arctique : manchots et kayakiste" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <strong>L’illustration qui explique</strong>
+          <span>Les 17 panneaux de l’exposition Un océan en mutation, pour l’IRD.</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="outils" id="outils">
+  <div class="conteneur outils-grille">
+    <figure class="media outils-media media--oeuvre" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pages/croquis-crayon-1280.webp" srcset="/assets/images/pages/croquis-crayon-640.webp 640w, /assets/images/pages/croquis-crayon-1280.webp 1280w, /assets/images/pages/croquis-crayon-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 48vw" alt="Dessin au crayon et aux crayons de couleur sur une grande feuille" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 class="titre " data-anime="lignes">À la main ou à <span class="entoure" data-effet="crayonne">l’ordinateur</span></h2>
+      <p data-anime>Le crayon pour chercher, Illustrator pour les illustrations et les storyboards, InDesign pour l’édition, PowerPoint pour les présentations.</p>
+      <ul class="pastilles" data-anime="cascade"><li style="--i:0">Dessin à la main</li><li style="--i:1">Illustrator</li><li style="--i:2">InDesign</li><li style="--i:3">PowerPoint</li></ul>
+    </div>
+  </div>
+</section>
+<section class="clients" id="clients">
+  <div class="conteneur">
+    <h2 class="titre " data-anime="lignes">Avec qui <span class="entoure" data-effet="crayonne">je travaille</span></h2>
+    <p data-anime>Des clients passionnés de toutes tailles, de tous secteurs : instituts de recherche, universités, associations, collectivités, bailleurs, agences, commerces et indépendants.</p>
+    <ul class="logos-grille" data-anime="cascade" data-visuel><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/ird-480.webp" srcset="/assets/images/logos/ird-240.webp 240w, /assets/images/logos/ird-480.webp 480w" sizes="200px" alt="IRD" width="480" height="105" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/universite-montpellier-480.webp" srcset="/assets/images/logos/universite-montpellier-240.webp 240w, /assets/images/logos/universite-montpellier-480.webp 480w" sizes="200px" alt="Université de Montpellier" width="480" height="196" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/montpellier-management-480.webp" srcset="/assets/images/logos/montpellier-management-240.webp 240w, /assets/images/logos/montpellier-management-480.webp 480w" sizes="200px" alt="Montpellier Management" width="480" height="144" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/ucanss-480.webp" srcset="/assets/images/logos/ucanss-240.webp 240w, /assets/images/logos/ucanss-480.webp 480w" sizes="200px" alt="UCANSS" width="480" height="144" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/herault-logement-480.webp" srcset="/assets/images/logos/herault-logement-240.webp 240w, /assets/images/logos/herault-logement-480.webp 480w" sizes="200px" alt="Hérault Logement" width="480" height="181" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/fne-normandie-480.webp" srcset="/assets/images/logos/fne-normandie-240.webp 240w, /assets/images/logos/fne-normandie-480.webp 480w" sizes="200px" alt="France Nature Environnement Normandie" width="480" height="465" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/fne-occitanie-480.webp" srcset="/assets/images/logos/fne-occitanie-240.webp 240w, /assets/images/logos/fne-occitanie-480.webp 480w" sizes="200px" alt="France Nature Environnement Occitanie-Méditerranée" width="480" height="465" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/edf-power-solutions-480.webp" srcset="/assets/images/logos/edf-power-solutions-240.webp 240w, /assets/images/logos/edf-power-solutions-480.webp 480w" sizes="200px" alt="EDF power solutions" width="480" height="163" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/bioviva-480.webp" srcset="/assets/images/logos/bioviva-240.webp 240w, /assets/images/logos/bioviva-480.webp 480w" sizes="200px" alt="Bioviva" width="480" height="217" loading="lazy" decoding="async">
+  </picture>
+</figure></li></ul>
+  </div>
+</section>
+<section class="appel" id="appel" data-masque-barre>
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-fond-mobile-640.webp 640w, /assets/images/grok/appel-fond-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/appel-fond-1280.webp" srcset="/assets/images/grok/appel-fond-640.webp 640w, /assets/images/grok/appel-fond-1280.webp 1280w, /assets/images/grok/appel-fond-1920.webp 1920w, /assets/images/grok/appel-fond-2560.webp 2560w" sizes="100vw" alt="Pointes de crayons de couleur en dégradé sur un fond bleu nuit" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-contenu">
+    <p class="surtitre" data-anime>Un projet en tête ?</p>
+    <h2 class="titre titre--clair">Dire <span class="entoure" data-effet="crayonne">bonjour</span> ou demander un devis</h2>
+    <p class="appel-texte" data-anime>Disponible, à l’écoute et rigoureuse, je serai ravie d’échanger avec vous si vous avez des questions et l’envie de vous lancer dans une collaboration.</p>
+    <p class="appel-actions" data-anime><a href="/contact" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Écrire à Marine</a> <span>ou appeler le <a href="tel:+33643637813">06 43 63 78 13</a></span></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="logo-nom">Marine <span>Quilleret</span></p>
+      <p>Graphiste et illustratrice · Montpellier</p>
+      <p><a href="tel:+33643637813">06 43 63 78 13</a><br><a href="mailto:mquilleret@gmail.com">mquilleret@gmail.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait" aria-current="page">Portrait</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.linkedin.com/in/marine-quilleret-4b017966/" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></li><li><a href="https://www.instagram.com/marinequilleret" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)">Instagram</a></li><li><a href="https://www.pinterest.fr/mawinou/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)">Pinterest</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© Marine Quilleret, graphiste et illustratrice à Montpellier</p>
+    <p>Mentions légales (à compléter) · Politique de confidentialité (à compléter)</p>
+    <p>Maquette de démonstration : le formulaire prépare un e-mail, rien n’est envoyé par ce site.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33643637813">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

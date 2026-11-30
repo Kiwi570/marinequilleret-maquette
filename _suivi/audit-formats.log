@@ -1,0 +1,32 @@
+… fichiers
+  fait en 0 s
+… mesures
+  18/234
+  44/234
+  76/234
+  100/234
+  127/234
+  157/234
+  177/234
+  203/234
+  226/234
+  fait en 283 s
+… mesures:balayage
+  fait en 46 s
+… parcours:intro
+  fait en 59 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 46 s
+… parcours:hauteur
+  fait en 47 s
+… parcours:projet
+  fait en 24 s
+… ecran
+  fait en 13 s
+
+Échecs : 2 · À regarder : 2 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/portrait --seulement=fichiers,mesures
+Rapport : /home/claude/marinequilleret-maquette/_audit/rapport/rapport.md (passe 20261130-135439-complet-partiel)
+FIN code 1

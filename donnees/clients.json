@@ -1,0 +1,38 @@
+[
+ {
+  "nom": "IRD",
+  "image": "logos/ird"
+ },
+ {
+  "nom": "Université de Montpellier",
+  "image": "logos/universite-montpellier"
+ },
+ {
+  "nom": "Montpellier Management",
+  "image": "logos/montpellier-management"
+ },
+ {
+  "nom": "UCANSS",
+  "image": "logos/ucanss"
+ },
+ {
+  "nom": "Hérault Logement",
+  "image": "logos/herault-logement"
+ },
+ {
+  "nom": "France Nature Environnement Normandie",
+  "image": "logos/fne-normandie"
+ },
+ {
+  "nom": "France Nature Environnement Occitanie-Méditerranée",
+  "image": "logos/fne-occitanie"
+ },
+ {
+  "nom": "EDF power solutions",
+  "image": "logos/edf-power-solutions"
+ },
+ {
+  "nom": "Bioviva",
+  "image": "logos/bioviva"
+ }
+]

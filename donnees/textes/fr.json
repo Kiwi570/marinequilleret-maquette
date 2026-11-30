@@ -1,0 +1,323 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "ecrire": "Écrire",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : le formulaire prépare un e-mail, rien n’est envoyé par ce site.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Graphiste et illustratrice à Montpellier",
+    "introHello": "Hello !",
+    "logo": "Marine Quilleret, retour à l’accueil",
+    "metier": "Graphiste et illustratrice",
+    "ville": "Montpellier",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "reseaux": "Réseaux",
+    "nouvelOnglet": "(nouvel onglet)",
+    "coordonnees": "Coordonnées",
+    "copyright": "© Marine Quilleret, graphiste et illustratrice à Montpellier"
+  },
+  "appel": {
+    "surtitre": "Un projet en tête ?",
+    "mot": "bonjour",
+    "texte": "Disponible, à l’écoute et rigoureuse, je serai ravie d’échanger avec vous si vous avez des questions et l’envie de vous lancer dans une collaboration.",
+    "action": "Écrire à Marine",
+    "ou": "ou appeler le",
+    "alt": "Pointes de crayons de couleur en dégradé sur un fond bleu nuit",
+    "titre1": "Dire",
+    "titre2": "ou demander un devis"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Marine Quilleret, graphiste et illustratrice à Montpellier",
+      "description": "Graphiste spécialisée en illustration à Montpellier depuis 13 ans : logotypes, identités visuelles, édition, illustrations et présentations PowerPoint.",
+      "nav": "Accueil",
+      "partageAlt": "Marine Quilleret, graphiste et illustratrice : le carrousel vénitien illustré",
+      "accroche": "Hello ! Moi c’est Marine."
+    },
+    "projets": {
+      "titre": "Projets : Marine Quilleret, graphiste et illustratrice",
+      "description": "33 projets d’identité visuelle, d’édition, d’illustration et de PowerPoint, de 2019 à 2025 : IRD, Université de Montpellier, France Nature Environnement, Tosta…",
+      "nav": "Projets",
+      "partageAlt": "Les projets de Marine Quilleret : Le Royaume Bleu",
+      "accroche": "Des projets de toutes les couleurs"
+    },
+    "prestations": {
+      "titre": "Prestations : Marine Quilleret, graphiste et illustratrice",
+      "description": "Illustration, logotype, identité visuelle, design éditorial et PowerPoint : ce que Marine Quilleret peut faire pour vous, avec des exemples réels.",
+      "nav": "Prestations",
+      "partageAlt": "Les prestations de Marine Quilleret",
+      "accroche": "Ce que je peux faire pour vous"
+    },
+    "portrait": {
+      "titre": "Portrait : Marine Quilleret, graphiste et illustratrice",
+      "description": "Marine Quilleret, graphiste spécialisée en illustration à Montpellier : son univers coloré, ses outils, ses clients.",
+      "nav": "Portrait",
+      "partageAlt": "Portrait de Marine Quilleret à sa table de travail",
+      "accroche": "Je suis Marine"
+    },
+    "contact": {
+      "titre": "Contact : Marine Quilleret, graphiste et illustratrice",
+      "description": "Dire bonjour ou demander un devis à Marine Quilleret : e-mail, téléphone et un formulaire qui prépare votre message.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Marine Quilleret",
+      "accroche": "Dire bonjour"
+    },
+    "404": {
+      "titre": "Page introuvable : Marine Quilleret",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "categories": {
+    "tous": "Tous",
+    "identite": "Identité visuelle",
+    "edition": "Édition",
+    "illustration": "Illustration",
+    "powerpoint": "PowerPoint"
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Graphiste et illustratrice à Montpellier",
+      "titre1": "Hello !",
+      "titre2": "Moi c’est",
+      "titre3": "Marine.",
+      "texte": "Depuis 13 ans, j’accompagne mes clients dans leur communication : logos, identités visuelles, éditions, illustrations et présentations.",
+      "action": "Dire bonjour ou demander un devis",
+      "action2": "Voir les projets",
+      "info": "13 ans · 33 projets à voir · Montpellier",
+      "region": "Quelques travaux de Marine"
+    },
+    "manifeste": {
+      "surtitre": "Mon univers",
+      "texte": "J’ai un univers coloré et plein de tendresse. J’aime travailler sur les petits détails, souligner la poésie du quotidien et utiliser l’illustration comme un véritable outil pédagogique.",
+      "signature": "Marine",
+      "alt": "Illustration à l’aquarelle du Royaume Bleu : une fête sous les lampions"
+    },
+    "selection": {
+      "titre1": "Quelques",
+      "mot": "histoires",
+      "titre2": "en images",
+      "texte": "Sensible aux histoires qui façonnent chaque projet : expositions, livres jeunesse, identités, devantures.",
+      "lien": "Voir les 33 projets",
+      "ouvrir": "Voir le projet"
+    },
+    "metiers": {
+      "titre1": "Deux métiers,",
+      "mot": "un crayon",
+      "graphiste": "Graphiste",
+      "graphisteTexte": "J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique.",
+      "graphisteListe": "Identité visuelle et logotype|Plaquette, flyer, rapport annuel, magazine|Bannières web, newsletter, GIF personnalisé|Présentations d’entreprise (PowerPoint, InDesign)",
+      "illustratrice": "Illustratrice",
+      "illustratriceTexte": "Passionnée par la création d’images sous toutes ses formes, dessin à l’ordinateur ou à la main.",
+      "illustratriceListe": "Vulgarisation scientifique et supports pédagogiques|Illustration d’articles et de lettres d’information|Livres jeunesse|Storyboards sous Illustrator",
+      "lien": "Voir les prestations"
+    },
+    "croquis": {
+      "titre1": "Du croquis",
+      "mot": "à l’image",
+      "texte": "Trois illustrations pour Hérault Logement, du premier croquis au trait jusqu’à la couleur. Faites défiler : la couleur arrive.",
+      "trait": "Croquis",
+      "couleur": "Illustration finale",
+      "rse": "RSE",
+      "proximite": "Proximité",
+      "proprietaire": "Propriétaire",
+      "lien": "Voir le projet Hérault Logement"
+    },
+    "confiance": {
+      "titre1": "Des clients",
+      "mot": "passionnés",
+      "titre2": "de toutes tailles, de tous secteurs",
+      "c1": "ans d’accompagnement",
+      "c2": "projets à voir sur ce site",
+      "c3": "panneaux pour l’exposition Arctique de l’IRD",
+      "region": "Logos de clients"
+    },
+    "temoignage": {
+      "surtitre": "Ce qu’en disent mes clients",
+      "citation": "« Nous avons eu le grand plaisir de travailler avec Marine Quilleret pour notre exposition sur l’océan arctique. Sa créativité, son professionnalisme et son souci du détail ont largement dépassé nos attentes. Marine a su capturer l’essence de notre thème avec brio, et ses visuels ont véritablement donné vie à notre projet. Nous la recommandons vivement à quiconque cherche une graphiste talentueuse et dédiée. Merci, Marine, pour votre travail exceptionnel ! »",
+      "auteur": "Julie Sansoulet",
+      "fonction": "Responsable du service communication et culture scientifique, IRD Occitanie",
+      "lien": "Voir l’exposition"
+    },
+    "portrait": {
+      "titre1": "Disponible, à l’écoute et",
+      "mot": "rigoureuse",
+      "texte": "Graphiste spécialisée en illustration à Montpellier, j’accompagne des institutions, des associations, des commerces et des indépendants.",
+      "lien": "Lire mon portrait",
+      "alt": "Marine Quilleret à sa table de travail, entourée de maquettes de panneaux"
+    }
+  },
+  "projets": {
+    "surtitre": "Portfolio",
+    "titre1": "Des projets de toutes les",
+    "mot": "couleurs",
+    "texte": "Identités visuelles, éditions, illustrations et présentations, de 2019 à 2025, pour des institutions, des associations, des commerces et des indépendants.",
+    "info": "33 projets · à filtrer par métier",
+    "action": "Parcourir les projets",
+    "filtres": "Filtrer les projets",
+    "compte": "projets affichés",
+    "region": "Ruban de travaux",
+    "client": "Client",
+    "annee": "Année",
+    "role": "Mon rôle",
+    "credit": "Avec",
+    "ouvrir": "Ouvrir le projet",
+    "fermer": "Fermer le projet",
+    "precedent": "Image précédente",
+    "suivant": "Image suivante",
+    "projetPrecedent": "Projet précédent",
+    "projetSuivant": "Projet suivant",
+    "images": "images",
+    "glisser": "Faites glisser ou utilisez les flèches",
+    "semblable": "Un projet semblable ? Écrivez-moi",
+    "sansAnnee": "Date non précisée"
+  },
+  "prestations": {
+    "surtitre": "Prestations",
+    "titre1": "Ce que je peux faire pour",
+    "mot": "vous",
+    "texte": "De la conception à la livraison, pour apporter à votre communication de la cohérence, de la visibilité, et une identité visuelle en accord avec vos valeurs.",
+    "info": "Illustration · Logotype · Identité · Édition · PowerPoint",
+    "action": "Demander un devis",
+    "alt": "Crayons de couleur rangés en arc-en-ciel à côté d’un carnet ouvert aux pages blanches",
+    "exemples": "Exemples",
+    "demander": "Demander un devis pour ce besoin",
+    "illustration": {
+      "titre": "Illustration",
+      "texte": "L’illustration représente immédiatement un message complexe. Je traduis votre message en image, pour une étiquette, un article ou une exposition, en complément de votre identité visuelle."
+    },
+    "logotype": {
+      "titre": "Logotype",
+      "texte": "Le logotype est la représentation graphique qui identifie une marque, une organisation ou un événement. Je crée votre logo, ou je modernise celui qui existe."
+    },
+    "identite": {
+      "titre": "Identité visuelle",
+      "texte": "Logotype, typographies, couleurs, iconographie : je crée l’ensemble des éléments graphiques qui font votre identité."
+    },
+    "edition": {
+      "titre": "Design éditorial",
+      "texte": "Je mets en forme vos contenus, visuels, textes, titres et graphiques, et je hiérarchise l’information, de la conception à la livraison : flyers, plaquettes, brochures, dossiers de presse, rapports annuels."
+    },
+    "powerpoint": {
+      "titre": "PowerPoint",
+      "texte": "Une présentation bien construite simplifie un message complexe. Je crée, refonds ou améliore vos présentations et vos masques, pour plus de créativité, de structure et d’impact."
+    },
+    "detail": {
+      "titre1": "En",
+      "mot": "détail",
+      "graphiste": "Graphiste",
+      "graphisteListe": "Réalisation de votre identité visuelle|Réalisation de votre projet d’édition : plaquette, flyer, rapport annuel, magazine|Bannières web, newsletter, GIF personnalisé|Présentation d’entreprise : PowerPoint, InDesign",
+      "illustratrice": "Illustratrice",
+      "illustratriceListe": "Réalisation d’illustrations, dessin à l’ordinateur ou à la main|Réalisation de storyboards sous Illustrator|Vulgarisation scientifique et supports pédagogiques|Illustration d’articles, de lettres d’information et de livres jeunesse"
+    },
+    "amont": {
+      "citation": "« J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique. »",
+      "auteur": "Marine Quilleret"
+    }
+  },
+  "portrait": {
+    "surtitre": "Portrait",
+    "titre1": "Je suis",
+    "mot": "Marine",
+    "texte": "Graphiste spécialisée en illustration à Montpellier. J’ai un univers coloré et plein de tendresse.",
+    "info": "13 ans d’accompagnement · Montpellier",
+    "action": "Dire bonjour",
+    "alt": "Marine Quilleret à sa table de travail, entourée de maquettes de panneaux",
+    "histoire": {
+      "titre1": "Sensible aux",
+      "mot": "histoires",
+      "p1": "Sensible aux histoires qui façonnent chaque projet, j’accompagne depuis 13 ans mes clients à développer leur communication sur différents supports graphiques, pour leur apporter de la cohérence, de la visibilité, et une identité visuelle en accord avec leurs valeurs.",
+      "p2": "J’aime particulièrement réfléchir en amont à la création de logotypes, d’identités visuelles ou à une refonte graphique. Je suis également à l’aise avec les supports d’édition, et passionnée par l’illustration et la création d’images sous toutes ses formes, dessin à l’ordinateur ou à la main.",
+      "p3": "Je l’utilise pour des projets variés : vulgarisation scientifique, supports pédagogiques, illustration d’articles ou de lettres d’information, ou projets plus personnels comme l’illustration de livres jeunesse. Depuis plusieurs années, je prends aussi en charge le graphisme de vos présentations PowerPoint, pour leur apporter une touche de créativité, de structure et d’impact."
+    },
+    "univers": {
+      "titre1": "Ce que",
+      "mot": "j’aime",
+      "un": "Les petits détails",
+      "unTexte": "Les devantures du Château-d’Eau, dessinées pendant le confinement.",
+      "unAlt": "Devanture illustrée d’une boutique parisienne",
+      "deux": "La poésie du quotidien",
+      "deuxTexte": "Le Royaume Bleu, livre jeunesse écrit et illustré avec une amie d’enfance.",
+      "deuxAlt": "Illustration bleue du Royaume Bleu : un enfant sous un arbre en fleurs",
+      "trois": "L’illustration qui explique",
+      "troisTexte": "Les 17 panneaux de l’exposition Un océan en mutation, pour l’IRD.",
+      "troisAlt": "Illustration de l’exposition sur l’Arctique : manchots et kayakiste"
+    },
+    "outils": {
+      "titre1": "À la main ou à",
+      "mot": "l’ordinateur",
+      "texte": "Le crayon pour chercher, Illustrator pour les illustrations et les storyboards, InDesign pour l’édition, PowerPoint pour les présentations.",
+      "liste": "Dessin à la main|Illustrator|InDesign|PowerPoint",
+      "alt": "Dessin au crayon et aux crayons de couleur sur une grande feuille"
+    },
+    "clients": {
+      "titre1": "Avec qui",
+      "mot": "je travaille",
+      "texte": "Des clients passionnés de toutes tailles, de tous secteurs : instituts de recherche, universités, associations, collectivités, bailleurs, agences, commerces et indépendants."
+    }
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre1": "Dire",
+    "mot": "bonjour",
+    "texte": "Un logo, une brochure, une illustration, une présentation ? Racontez-moi votre projet. Ce formulaire prépare votre e-mail : il ne reste qu’à l’envoyer.",
+    "info": "Réponse par e-mail ou par téléphone",
+    "alt": "Une enveloppe kraft vierge et une carte postale blanche sur une nappe en lin, avec trois crayons de couleur",
+    "formulaire": {
+      "titre": "Votre message",
+      "etapes": "Trois champs suffisent. Votre logiciel de messagerie s’ouvre ensuite avec le message prêt.",
+      "nom": "Votre nom",
+      "structure": "Votre structure (facultatif)",
+      "type": "Type de projet",
+      "typeIdentite": "Identité visuelle ou logotype",
+      "typeEdition": "Édition : plaquette, brochure, rapport",
+      "typeIllustration": "Illustration",
+      "typePowerpoint": "Présentation PowerPoint",
+      "typeAutre": "Autre chose",
+      "echeance": "Échéance souhaitée (facultatif)",
+      "message": "Votre projet en quelques lignes",
+      "envoyer": "Préparer mon e-mail",
+      "donnees": "Vos informations ne servent qu’à écrire votre e-mail : rien n’est enregistré ni envoyé par ce site. Politique de confidentialité (à compléter).",
+      "pret": "Votre messagerie s’ouvre avec le message prêt. Si rien ne s’ouvre, copiez le texte ci-dessous et envoyez-le à mquilleret@gmail.com.",
+      "copier": "Copier le message",
+      "copie": "Message copié",
+      "objet": "Demande de devis",
+      "erreurNom": "Indiquez votre nom.",
+      "erreurMessage": "Décrivez votre projet en quelques mots."
+    },
+    "coordonnees": {
+      "titre": "Ou directement",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "ville": "Basée à Montpellier, je travaille partout en France."
+    },
+    "carte": {
+      "titre1": "Des projets de Montpellier",
+      "mot": "à Paris",
+      "texte": "Quelques lieux de projets présentés sur ce site.",
+      "legende": "Carte schématique de la France",
+      "aide": "Touchez un lieu pour voir ses projets",
+      "aideSouris": "Survolez un lieu pour voir ses projets"
+    }
+  },
+  "introuvable": {
+    "titre1": "Cette page s’est",
+    "mot": "effacée",
+    "texte": "Elle n’existe pas ou plus. Les projets, eux, sont toujours là.",
+    "retour": "Revenir à l’accueil",
+    "projets": "Voir les projets",
+    "alt": "Une gomme et des copeaux de crayon sur une feuille blanche"
+  }
+}

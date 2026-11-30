@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact : Marine Quilleret, graphiste et illustratrice</title>
+<meta name="description" content="Dire bonjour ou demander un devis à Marine Quilleret : e-mail, téléphone et un formulaire qui prépare votre message.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://marinequilleret-maquette.vercel.app/contact">
+<style>:root{--fond:#FBF6EE;--texte:#2A2420;--voile-fond:#1E2A4A;--ouverture-fond:#1E2A4A;--menu-fond:#FBF6EE}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/caprasimo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF6EE">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marine Quilleret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact : Marine Quilleret, graphiste et illustratrice">
+<meta property="og:description" content="Dire bonjour ou demander un devis à Marine Quilleret : e-mail, téléphone et un formulaire qui prépare votre message.">
+<meta property="og:url" content="https://marinequilleret-maquette.vercel.app/contact">
+<meta property="og:image" content="https://marinequilleret-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter Marine Quilleret">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Marine Quilleret, graphiste et illustratrice","description":"Graphiste spécialisée en illustration à Montpellier : logotypes, identités visuelles, édition, illustrations, présentations PowerPoint.","areaServed":"France","address":{"@type":"PostalAddress","addressLocality":"Montpellier","postalCode":"34090","addressCountry":"FR"},"telephone":"+33643637813","email":"mquilleret@gmail.com","founder":{"@type":"Person","name":"Marine Quilleret","jobTitle":"Graphiste et illustratrice"},"sameAs":["https://www.linkedin.com/in/marine-quilleret-4b017966/","https://www.instagram.com/marinequilleret","https://www.pinterest.fr/mawinou/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><svg class="crayon voile-crayon"  viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-hello" data-effet="coloriage"><span class="hello-trait">Hello !</span><span class="hello-hachures">Hello !</span><span class="hello-couleur">Hello !</span></p>
+  <p class="ouverture-ligne">Graphiste et illustratrice à Montpellier</p>
+  <svg class="crayon ouverture-crayon" data-ouverture-objet viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Marine Quilleret, retour à l’accueil" data-libelle="Accueil">
+      <span class="logo-nom">Marine <span>Quilleret</span></span><span class="logo-metier">Graphiste et illustratrice</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait">Portrait</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets">Projets</a></li><li style="--i:2"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:3"><a href="/portrait" class="menu-lien" data-libelle="Portrait">Portrait</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33643637813">Appeler 06 43 63 78 13</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture page-ouverture--contact" id="debut">
+  <div class="ouverture-texte">
+    <p class="surtitre" data-anime>Contact</p>
+    <h1 class="titre " data-anime="lignes">Dire <span class="entoure" data-effet="crayonne">bonjour</span></h1>
+    <p class="ouverture-intro" data-anime>Un logo, une brochure, une illustration, une présentation ? Racontez-moi votre projet. Ce formulaire prépare votre e-mail : il ne reste qu’à l’envoyer.</p>
+    <div class="coordonnees" data-anime="cascade">
+      <p><span class="surtitre">E-mail</span><br><a class="bouton coord-bouton" href="mailto:mquilleret@gmail.com" data-action-principale>mquilleret@gmail.com</a></p>
+      <p><span class="surtitre">Téléphone</span><br><a class="coord-grand" href="tel:+33643637813">06 43 63 78 13</a></p>
+      <p class="info-cle" data-info-cle>Basée à Montpellier, je travaille partout en France.</p>
+      <ul class="reseaux"><li><a href="https://www.linkedin.com/in/marine-quilleret-4b017966/" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></li><li><a href="https://www.instagram.com/marinequilleret" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)">Instagram</a></li><li><a href="https://www.pinterest.fr/mawinou/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)">Pinterest</a></li></ul>
+    </div>
+  </div>
+  <div class="contact-table" id="formulaire">
+    <figure class="media contact-fond" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/contact-ouverture-mobile-640.webp 640w, /assets/images/grok/contact-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/contact-ouverture-1280.webp" srcset="/assets/images/grok/contact-ouverture-640.webp 640w, /assets/images/grok/contact-ouverture-1280.webp 1280w, /assets/images/grok/contact-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Une enveloppe kraft vierge et une carte postale blanche sur une nappe en lin, avec trois crayons de couleur" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <form class="formulaire carte-papier" data-courriel data-objet="Demande de devis" novalidate action="mailto:mquilleret@gmail.com" method="get" data-iris-centre data-effet="lettre">
+      <h2 class="formulaire-titre">Votre message</h2>
+      <p class="formulaire-etapes">Trois champs suffisent. Votre logiciel de messagerie s’ouvre ensuite avec le message prêt.</p>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required aria-describedby="e-nom"><p class="champ-erreur" id="e-nom" hidden>Indiquez votre nom.</p></div>
+      <div class="champ"><label for="f-structure">Votre structure (facultatif)</label><input id="f-structure" name="structure" autocomplete="organization"></div>
+      <div class="champ-double">
+        <div class="champ"><label for="f-type">Type de projet</label>
+          <select id="f-type" name="type">
+            <option value="identite">Identité visuelle ou logotype</option>
+            <option value="edition">Édition : plaquette, brochure, rapport</option>
+            <option value="illustration">Illustration</option>
+            <option value="powerpoint">Présentation PowerPoint</option>
+            <option value="autre" selected>Autre chose</option>
+          </select></div>
+        <div class="champ"><label for="f-echeance">Échéance souhaitée (facultatif)</label><input id="f-echeance" name="echeance" autocomplete="off"></div>
+      </div>
+      <div class="champ"><label for="f-message">Votre projet en quelques lignes</label><textarea id="f-message" name="message" rows="4" required aria-describedby="e-message"></textarea><p class="champ-erreur" id="e-message" hidden>Décrivez votre projet en quelques mots.</p></div>
+      <p class="mention-donnees">Vos informations ne servent qu’à écrire votre e-mail : rien n’est enregistré ni envoyé par ce site. Politique de confidentialité (à compléter).</p>
+      <button type="submit" class="bouton" data-survol="magnetique">Préparer mon e-mail</button>
+      <div class="courriel-pret" data-courriel-pret role="status" tabindex="-1" hidden>
+        <p>Votre messagerie s’ouvre avec le message prêt. Si rien ne s’ouvre, copiez le texte ci-dessous et envoyez-le à mquilleret@gmail.com.</p>
+        <pre data-courriel-texte data-typo-ignorer></pre>
+        <button type="button" class="bouton bouton--contour" data-copier data-copie="Message copié">Copier le message</button>
+      </div>
+    </form>
+  </div>
+</section>
+<section class="carte" id="carte">
+  <div class="conteneur carte-grille">
+    <div>
+      <h2 class="titre " data-anime="lignes">Des projets de Montpellier <span class="entoure" data-effet="crayonne">à Paris</span></h2>
+      <p data-anime>Quelques lieux de projets présentés sur ce site.</p>
+      <p class="carte-aide" data-anime><span class="aide-tactile">Touchez un lieu pour voir ses projets</span><span class="aide-souris">Survolez un lieu pour voir ses projets</span></p>
+      <ul class="lieux" data-anime="cascade"><li><button type="button" class="lieu" data-lieu="0" aria-pressed="false"><strong>Montpellier</strong> <span>Guide pour biblio-explorateurs · LitterNature · Rapport d’activité 2024 · Rapports annuels 2022 et 2023 · 2PAO</span></button></li><li><button type="button" class="lieu" data-lieu="1" aria-pressed="false"><strong>La Grande-Motte</strong> <span>Carrousel vénitien</span></button></li><li><button type="button" class="lieu" data-lieu="2" aria-pressed="false"><strong>Saint-Mathieu-de-Tréviers</strong> <span>Samtinalit, librairie-café</span></button></li><li><button type="button" class="lieu" data-lieu="3" aria-pressed="false"><strong>Anduze</strong> <span>Ampholia Fragrances</span></button></li><li><button type="button" class="lieu" data-lieu="4" aria-pressed="false"><strong>Saint-Papoul</strong> <span>Projet éolien de Saint-Papoul</span></button></li><li><button type="button" class="lieu" data-lieu="5" aria-pressed="false"><strong>Toulouse et Cugnaux</strong> <span>GeCo Immobilier · Le Botanique · Cultures Paysannes</span></button></li><li><button type="button" class="lieu" data-lieu="6" aria-pressed="false"><strong>Paris et Chennevières-sur-Marne</strong> <span>Tosta · Petits commerces · Quartier du Fort</span></button></li></ul>
+    </div>
+    <figure class="carte-figure" data-visuel>
+      <svg class="carte-svg" viewBox="0 0 690 640" role="img" aria-labelledby="carte-legende" data-fx="trace">
+        <path class="carte-contour" d="M318.0 15.0 L346.9 42.0 L388.2 72.0 L415.1 84.0 L458.4 108.0 L495.6 132.0 L553.4 138.0 L534.9 180.0 L526.6 222.0 L499.7 234.0 L466.7 294.0 L495.6 306.0 L503.9 324.0 L489.4 372.0 L499.7 414.0 L524.5 450.0 L470.8 492.0 L433.7 483.0 L404.8 474.0 L363.5 471.0 L340.7 492.0 L344.9 531.0 L287.0 516.0 L239.5 510.0 L185.9 498.0 L140.4 477.0 L163.1 402.0 L165.2 342.0 L152.8 306.0 L123.9 258.0 L107.4 240.0 L74.3 216.0 L20.7 198.0 L22.7 162.0 L86.7 150.0 L132.2 159.0 L150.7 156.0 L136.3 96.0 L165.2 114.0 L214.8 117.0 L229.2 93.0 L276.7 72.0 L282.9 21.0 Z" data-fx-trait/>
+        <g class="lieu-point lieu-point--principal" data-point="0" data-superpose><circle cx="375.0" cy="461.4" r="11"/></g><g class="lieu-point" data-point="1" data-superpose><circle cx="383.3" cy="464.4" r="8"/></g><g class="lieu-point" data-point="2" data-superpose><circle cx="374.2" cy="451.8" r="8"/></g><g class="lieu-point" data-point="3" data-superpose><circle cx="379.1" cy="435.0" r="8"/></g><g class="lieu-point" data-point="4" data-superpose><circle cx="299.4" cy="478.2" r="8"/></g><g class="lieu-point" data-point="5" data-superpose><circle cx="274.2" cy="462.0" r="8"/></g><g class="lieu-point" data-point="6" data-superpose><circle cx="311.8" cy="146.4" r="8"/></g>
+      </svg>
+      <figcaption id="carte-legende">Carte schématique de la France</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="logo-nom">Marine <span>Quilleret</span></p>
+      <p>Graphiste et illustratrice · Montpellier</p>
+      <p><a href="tel:+33643637813">06 43 63 78 13</a><br><a href="mailto:mquilleret@gmail.com">mquilleret@gmail.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait">Portrait</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.linkedin.com/in/marine-quilleret-4b017966/" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></li><li><a href="https://www.instagram.com/marinequilleret" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)">Instagram</a></li><li><a href="https://www.pinterest.fr/mawinou/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)">Pinterest</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© Marine Quilleret, graphiste et illustratrice à Montpellier</p>
+    <p>Mentions légales (à compléter) · Politique de confidentialité (à compléter)</p>
+    <p>Maquette de démonstration : le formulaire prépare un e-mail, rien n’est envoyé par ce site.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33643637813">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

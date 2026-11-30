@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-30T13:19:42.167Z",
+  "plan": "/home/claude/marinequilleret-maquette/plan-images.json",
+  "attendus": 7,
+  "recus": 7,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "prestations-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Overhead flat lay on a warm cream linen desk: a neat row of about twenty colored pencils arranged in rainbow order from coral red to deep navy, a blank open sketchbook with perfectly empty white pages, a small stack of plain paper color swatches, one graphite pencil and a white eraser; the left third of the frame is calm empty cream linen. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Still life seen from slightly above on a cream linen tablecloth: a blank kraft paper envelope, a blank white postcard with nothing written on it, three colored pencils (coral, ochre, sage green) and a small sprig of lavender in a tiny glass jar; the left half of the frame stays calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "appel-fond.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "appel-fond-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/prestations-ouverture",
+      "attendu": "prestations-ouverture.jpg",
+      "fichier": "prestations-ouverture.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/prestations-ouverture",
+      "mobile": true,
+      "attendu": "prestations-ouverture-mobile.jpg",
+      "fichier": "prestations-ouverture-mobile.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Overhead flat lay on a warm cream linen desk: a neat row of about twenty colored pencils arranged in rainbow order from coral red to deep navy, a blank open sketchbook with perfectly empty white pages, a small stack of plain paper color swatches, one graphite pencil and a white eraser; the left third of the frame is calm empty cream linen. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "mobile": true,
+      "attendu": "contact-ouverture-mobile.jpg",
+      "fichier": "contact-ouverture-mobile.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Still life seen from slightly above on a cream linen tablecloth: a blank kraft paper envelope, a blank white postcard with nothing written on it, three colored pencils (coral, ochre, sage green) and a small sprig of lavender in a tiny glass jar; the left half of the frame stays calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/appel-fond",
+      "attendu": "appel-fond.jpg",
+      "fichier": "appel-fond.jpg",
+      "priorite": "conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/appel-fond",
+      "mobile": true,
+      "attendu": "appel-fond-mobile.jpg",
+      "fichier": "appel-fond-mobile.jpg",
+      "priorite": "conseillée",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Macro close-up of sharpened colored pencil tips lying side by side in a smooth gradient from coral red through ochre, sage green and cornflower blue, on a deep ink navy matte surface, very shallow depth of field, the pencils occupy only the right third of the frame, the rest is calm deep navy. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, tender, bright and joyful mood, palette of warm cream white, soft coral red, sunny ochre, sage green, cornflower blue and deep ink navy, soft Mediterranean morning sunlight with gentle leaf shadows, tactile smooth drawing paper, matte linen, natural wood, colored pencil lead, set in a calm sunlit studio in a southern French town on a bright late spring morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/404",
+      "attendu": "404.jpg",
+      "fichier": "404.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

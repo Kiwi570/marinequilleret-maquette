@@ -1,0 +1,67 @@
+[
+ {
+  "nom": "Montpellier",
+  "lat": 43.61,
+  "lon": 3.88,
+  "projets": [
+   "guide-biblio-explorateurs",
+   "litternature",
+   "rapport-fac-sciences",
+   "montpellier-management",
+   "2pao"
+  ],
+  "principal": true
+ },
+ {
+  "nom": "La Grande-Motte",
+  "lat": 43.56,
+  "lon": 4.08,
+  "projets": [
+   "carrousel"
+  ]
+ },
+ {
+  "nom": "Saint-Mathieu-de-Tréviers",
+  "lat": 43.77,
+  "lon": 3.86,
+  "projets": [
+   "samtinalit"
+  ]
+ },
+ {
+  "nom": "Anduze",
+  "lat": 44.05,
+  "lon": 3.98,
+  "projets": [
+   "ampholia-fragrances"
+  ]
+ },
+ {
+  "nom": "Saint-Papoul",
+  "lat": 43.33,
+  "lon": 2.05,
+  "projets": [
+   "saint-papoul"
+  ]
+ },
+ {
+  "nom": "Toulouse et Cugnaux",
+  "lat": 43.6,
+  "lon": 1.44,
+  "projets": [
+   "geco-immobilier",
+   "le-botanique",
+   "cultures-paysannes"
+  ]
+ },
+ {
+  "nom": "Paris et Chennevières-sur-Marne",
+  "lat": 48.86,
+  "lon": 2.35,
+  "projets": [
+   "tosta",
+   "petits-commerces",
+   "quartier-du-fort"
+  ]
+ }
+]

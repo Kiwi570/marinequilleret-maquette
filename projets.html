@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projets : Marine Quilleret, graphiste et illustratrice</title>
+<meta name="description" content="33 projets d’identité visuelle, d’édition, d’illustration et de PowerPoint, de 2019 à 2025 : IRD, Université de Montpellier, France Nature Environnement, Tosta…">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://marinequilleret-maquette.vercel.app/projets">
+<style>:root{--fond:#FBF6EE;--texte:#2A2420;--voile-fond:#1E2A4A;--ouverture-fond:#1E2A4A;--menu-fond:#FBF6EE}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/caprasimo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF6EE">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marine Quilleret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Projets : Marine Quilleret, graphiste et illustratrice">
+<meta property="og:description" content="33 projets d’identité visuelle, d’édition, d’illustration et de PowerPoint, de 2019 à 2025 : IRD, Université de Montpellier, France Nature Environnement, Tosta…">
+<meta property="og:url" content="https://marinequilleret-maquette.vercel.app/projets">
+<meta property="og:image" content="https://marinequilleret-maquette.vercel.app/assets/partage/projets-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les projets de Marine Quilleret : Le Royaume Bleu">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Marine Quilleret, graphiste et illustratrice","description":"Graphiste spécialisée en illustration à Montpellier : logotypes, identités visuelles, édition, illustrations, présentations PowerPoint.","areaServed":"France","address":{"@type":"PostalAddress","addressLocality":"Montpellier","postalCode":"34090","addressCountry":"FR"},"telephone":"+33643637813","email":"mquilleret@gmail.com","founder":{"@type":"Person","name":"Marine Quilleret","jobTitle":"Graphiste et illustratrice"},"sameAs":["https://www.linkedin.com/in/marine-quilleret-4b017966/","https://www.instagram.com/marinequilleret","https://www.pinterest.fr/mawinou/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><svg class="crayon voile-crayon"  viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg><span data-voile-libelle>Projets</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-hello" data-effet="coloriage"><span class="hello-trait">Hello !</span><span class="hello-hachures">Hello !</span><span class="hello-couleur">Hello !</span></p>
+  <p class="ouverture-ligne">Graphiste et illustratrice à Montpellier</p>
+  <svg class="crayon ouverture-crayon" data-ouverture-objet viewBox="0 0 120 24" width="120" height="24" aria-hidden="true" focusable="false"><path d="M8 4h86v16H8z" fill="#C2412A"/><path d="M8 4h86v5H8z" fill="#D9573F"/><path d="M94 4l22 8-22 8z" fill="#EBD3B0"/><path d="M108 9.1l8 2.9-8 2.9z" fill="#2A2420"/><rect x="2" y="4" width="8" height="16" rx="2" fill="#E9A23B"/></svg>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Marine Quilleret, retour à l’accueil" data-libelle="Accueil">
+      <span class="logo-nom">Marine <span>Quilleret</span></span><span class="logo-metier">Graphiste et illustratrice</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets" aria-current="page">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait">Portrait</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets" aria-current="page">Projets</a></li><li style="--i:2"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:3"><a href="/portrait" class="menu-lien" data-libelle="Portrait">Portrait</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33643637813">Appeler 06 43 63 78 13</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture page-ouverture--ruban" id="debut">
+  <div class="conteneur ouverture-texte">
+    <p class="surtitre" data-anime>Portfolio</p>
+    <h1 class="titre " data-anime="lignes">Des projets de toutes les <span class="entoure" data-effet="crayonne">couleurs</span></h1>
+    <p class="ouverture-intro" data-anime>Identités visuelles, éditions, illustrations et présentations, de 2019 à 2025, pour des institutions, des associations, des commerces et des indépendants.</p>
+    <p class="ouverture-actions" data-anime><a class="bouton" href="#liste" data-sans-transition data-action-principale>Parcourir les projets</a> <span class="info-cle" data-info-cle>33 projets · à filtrer par métier</span></p>
+  </div>
+  <div class="ruban-travaux" data-iris-centre>
+    <div class="ruban-travaux-piste" id="ruban-travaux" data-boucle-css data-ruban data-effet="ruban-travaux" role="region" aria-label="Ruban de travaux">
+      <span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="30vw" alt="Illustration en couleur du carrousel vénitien" width="1600" height="1122" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/tosta-1-1600.webp" srcset="/assets/images/projets/tosta-1-480.webp 480w, /assets/images/projets/tosta-1-960.webp 960w, /assets/images/projets/tosta-1-1600.webp 1600w" sizes="30vw" alt="Affiche Tosta violette" width="1600" height="1829" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/royaume-bleu-1-1600.webp" srcset="/assets/images/projets/royaume-bleu-1-480.webp 480w, /assets/images/projets/royaume-bleu-1-960.webp 960w, /assets/images/projets/royaume-bleu-1-1600.webp 1600w" sizes="30vw" alt="Illustration bleue : une maison champignon dans la forêt" width="1600" height="920" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="30vw" alt="Illustration du bureau de la généalogiste : photos anciennes, loupe, café" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="30vw" alt="Illustration de l’exposition : manchots et kayakiste sur la banquise" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/petits-commerces-2-1600.webp" srcset="/assets/images/projets/petits-commerces-2-480.webp 480w, /assets/images/projets/petits-commerces-2-960.webp 960w, /assets/images/projets/petits-commerces-2-1600.webp 1600w" sizes="30vw" alt="Devanture illustrée d’une boutique" width="1600" height="1070" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="30vw" alt="Tasses émaillées aux feuillages bleus" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/caroline-terral-1-1600.webp" srcset="/assets/images/projets/caroline-terral-1-480.webp 480w, /assets/images/projets/caroline-terral-1-960.webp 960w, /assets/images/projets/caroline-terral-1-1600.webp 1600w" sizes="30vw" alt="Affiches du spectacle collées dans un couloir de métro" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/litternature-1-1600.webp" srcset="/assets/images/projets/litternature-1-480.webp 480w, /assets/images/projets/litternature-1-960.webp 960w, /assets/images/projets/litternature-1-1600.webp 1600w" sizes="30vw" alt="Logotype LitterNature entouré de plantes et d’insectes" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/quartier-du-fort-1-1600.webp" srcset="/assets/images/projets/quartier-du-fort-1-480.webp 480w, /assets/images/projets/quartier-du-fort-1-960.webp 960w, /assets/images/projets/quartier-du-fort-1-1600.webp 1600w" sizes="30vw" alt="Triptyque Une démarche co-construite" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/osez-votre-sante-1-1600.webp" srcset="/assets/images/projets/osez-votre-sante-1-480.webp 480w, /assets/images/projets/osez-votre-sante-1-960.webp 960w, /assets/images/projets/osez-votre-sante-1-1600.webp 1600w" sizes="30vw" alt="Illustration nocturne : une marguerite qui dort sous la lune" width="1600" height="1033" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/samtinalit-1-1600.webp" srcset="/assets/images/projets/samtinalit-1-480.webp 480w, /assets/images/projets/samtinalit-1-960.webp 960w, /assets/images/projets/samtinalit-1-1600.webp 1600w" sizes="30vw" alt="Logo de Samtinalit : deux chiens autour d’un livre ouvert" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1122" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/tosta-1-1600.webp" srcset="/assets/images/projets/tosta-1-480.webp 480w, /assets/images/projets/tosta-1-960.webp 960w, /assets/images/projets/tosta-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1829" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/royaume-bleu-1-1600.webp" srcset="/assets/images/projets/royaume-bleu-1-480.webp 480w, /assets/images/projets/royaume-bleu-1-960.webp 960w, /assets/images/projets/royaume-bleu-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="920" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/petits-commerces-2-1600.webp" srcset="/assets/images/projets/petits-commerces-2-480.webp 480w, /assets/images/projets/petits-commerces-2-960.webp 960w, /assets/images/projets/petits-commerces-2-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1070" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/caroline-terral-1-1600.webp" srcset="/assets/images/projets/caroline-terral-1-480.webp 480w, /assets/images/projets/caroline-terral-1-960.webp 960w, /assets/images/projets/caroline-terral-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/litternature-1-1600.webp" srcset="/assets/images/projets/litternature-1-480.webp 480w, /assets/images/projets/litternature-1-960.webp 960w, /assets/images/projets/litternature-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/quartier-du-fort-1-1600.webp" srcset="/assets/images/projets/quartier-du-fort-1-480.webp 480w, /assets/images/projets/quartier-du-fort-1-960.webp 960w, /assets/images/projets/quartier-du-fort-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/osez-votre-sante-1-1600.webp" srcset="/assets/images/projets/osez-votre-sante-1-480.webp 480w, /assets/images/projets/osez-votre-sante-1-960.webp 960w, /assets/images/projets/osez-votre-sante-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1033" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="ruban-travail" aria-hidden="true"><figure class="media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/samtinalit-1-1600.webp" srcset="/assets/images/projets/samtinalit-1-480.webp 480w, /assets/images/projets/samtinalit-1-960.webp 960w, /assets/images/projets/samtinalit-1-1600.webp 1600w" sizes="30vw" alt="" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+    </div>
+    <button type="button" class="ruban-pause ruban-pause--flottant" data-pause-pour="ruban-travaux" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
+  </div>
+</section>
+<section class="liste-projets" id="liste">
+  <div class="conteneur">
+    <div class="filtres" role="group" aria-label="Filtrer les projets">
+      <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tous <span>33</span></button>
+      <button type="button" class="filtre" data-filtre="identite" aria-pressed="false">Identité visuelle <span>15</span></button><button type="button" class="filtre" data-filtre="edition" aria-pressed="false">Édition <span>11</span></button><button type="button" class="filtre" data-filtre="illustration" aria-pressed="false">Illustration <span>19</span></button><button type="button" class="filtre" data-filtre="powerpoint" aria-pressed="false">PowerPoint <span>1</span></button>
+      <p class="filtres-compte" role="status"><span data-compte>33</span> projets affichés</p>
+    </div>
+    <ul class="projets-grille" data-anime="cascade">
+      <li class="projet" id="projet-arctique" data-cats="edition illustration" style="--teinte:#3B7B83">
+        <a class="projet-lien" href="/projets?projet=arctique" data-sans-transition data-projet="arctique">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/arctique-1-1600.webp" srcset="/assets/images/projets/arctique-1-480.webp 480w, /assets/images/projets/arctique-1-960.webp 960w, /assets/images/projets/arctique-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration de l’exposition : manchots et kayakiste sur la banquise" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2025 · Édition, Illustration</span>
+            <span class="projet-titre">Un océan en mutation</span>
+            <span class="projet-client">IRD, Institut de recherche pour le développement</span>
+            <span class="projet-role">Réalisation de 17 panneaux : direction artistique, maquette et illustrations</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-carrousel" data-cats="illustration" style="--teinte:#C5934A">
+        <a class="projet-lien" href="/projets?projet=carrousel" data-sans-transition data-projet="carrousel">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/carrousel-1-1600.webp" srcset="/assets/images/projets/carrousel-1-480.webp 480w, /assets/images/projets/carrousel-1-960.webp 960w, /assets/images/projets/carrousel-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration en couleur du carrousel vénitien" width="1600" height="1122" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2025 · Illustration</span>
+            <span class="projet-titre">Carrousel vénitien</span>
+            <span class="projet-client">Carrousel vénitien de La Grande-Motte</span>
+            <span class="projet-role">Création d’une illustration couleur et d’une version coloriage</span>
+            <span class="projet-nombre">3 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-guide-biblio-explorateurs" data-cats="edition" style="--teinte:#D02F40">
+        <a class="projet-lien" href="/projets?projet=guide-biblio-explorateurs" data-sans-transition data-projet="guide-biblio-explorateurs">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/guide-biblio-explorateurs-1-1600.webp" srcset="/assets/images/projets/guide-biblio-explorateurs-1-480.webp 480w, /assets/images/projets/guide-biblio-explorateurs-1-960.webp 960w, /assets/images/projets/guide-biblio-explorateurs-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Le Guide pour biblio-explorateurs et ses marque-pages" width="1600" height="2133" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2024 · Édition</span>
+            <span class="projet-titre">Guide pour biblio-explorateurs</span>
+            <span class="projet-client">Service de culture scientifique, Université de Montpellier</span>
+            <span class="projet-role">Direction artistique et création de la maquette du livre · Illustrations de Gilles Macagno</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-mathilde-garcia" data-cats="identite illustration" style="--teinte:#DCA35A">
+        <a class="projet-lien" href="/projets?projet=mathilde-garcia" data-sans-transition data-projet="mathilde-garcia">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/mathilde-garcia-1-1600.webp" srcset="/assets/images/projets/mathilde-garcia-1-480.webp 480w, /assets/images/projets/mathilde-garcia-1-960.webp 960w, /assets/images/projets/mathilde-garcia-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration du bureau de la généalogiste : photos anciennes, loupe, café" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2024 · Identité visuelle, Illustration</span>
+            <span class="projet-titre">Mathilde Garcia, généalogiste</span>
+            <span class="projet-client">Mathilde Garcia, généalogiste</span>
+            <span class="projet-role">Création du logo, de l’identité visuelle, de plusieurs templates pour animer ses réseaux sociaux et d’une illustration pour la page d’accueil de son site</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-samtinalit" data-cats="identite" style="--teinte:#A1654B">
+        <a class="projet-lien" href="/projets?projet=samtinalit" data-sans-transition data-projet="samtinalit">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/samtinalit-1-1600.webp" srcset="/assets/images/projets/samtinalit-1-480.webp 480w, /assets/images/projets/samtinalit-1-960.webp 960w, /assets/images/projets/samtinalit-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logo de Samtinalit : deux chiens autour d’un livre ouvert" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2024 · Identité visuelle</span>
+            <span class="projet-titre">Samtinalit, librairie-café</span>
+            <span class="projet-client">Samtinalit, librairie-café à Saint-Mathieu-de-Tréviers</span>
+            <span class="projet-role">Création du logotype, de la carte de visite et placement des éléments sur la devanture</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-saint-papoul" data-cats="edition illustration" style="--teinte:#E4BDA9">
+        <a class="projet-lien" href="/projets?projet=saint-papoul" data-sans-transition data-projet="saint-papoul">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/saint-papoul-1-1600.webp" srcset="/assets/images/projets/saint-papoul-1-480.webp 480w, /assets/images/projets/saint-papoul-1-960.webp 960w, /assets/images/projets/saint-papoul-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Recto de la plaquette sur le projet éolien" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2024 · Édition, Illustration</span>
+            <span class="projet-titre">Projet éolien de Saint-Papoul</span>
+            <span class="projet-client">Commune de Saint-Papoul, EDF Renouvelables</span>
+            <span class="projet-role">Direction artistique, création de la maquette, réalisation d’illustrations</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-hilkka-domzig" data-cats="illustration" style="--teinte:#DFC7B6">
+        <a class="projet-lien" href="/projets?projet=hilkka-domzig" data-sans-transition data-projet="hilkka-domzig">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/hilkka-domzig-1-1600.webp" srcset="/assets/images/projets/hilkka-domzig-1-480.webp 480w, /assets/images/projets/hilkka-domzig-1-960.webp 960w, /assets/images/projets/hilkka-domzig-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Carte postale illustrée d’Hilkka Domzig, recto et verso" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Illustration</span>
+            <span class="projet-titre">Hilkka Domzig</span>
+            <span class="projet-client">Hilkka Domzig, coach et consultante en éducation et parentalité</span>
+            <span class="projet-role">Carte postale illustrée faisant office de carte de visite, et pancarte pour son cabinet</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-france-nature-environnement" data-cats="edition illustration" style="--teinte:#F4E163">
+        <a class="projet-lien" href="/projets?projet=france-nature-environnement" data-sans-transition data-projet="france-nature-environnement">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/france-nature-environnement-1-1600.webp" srcset="/assets/images/projets/france-nature-environnement-1-480.webp 480w, /assets/images/projets/france-nature-environnement-1-960.webp 960w, /assets/images/projets/france-nature-environnement-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Brochure agroécologie posée sur fond jaune" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023 · Édition, Illustration</span>
+            <span class="projet-titre">Brochure Natura 2000 et mascottes</span>
+            <span class="projet-client">France Nature Environnement</span>
+            <span class="projet-role">Création et DA de la brochure, création des illustrations ; création d’une série d’illustrations type « mascotte »</span>
+            <span class="projet-nombre">6 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-quartier-du-fort" data-cats="identite edition illustration" style="--teinte:#E6BC30">
+        <a class="projet-lien" href="/projets?projet=quartier-du-fort" data-sans-transition data-projet="quartier-du-fort">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/quartier-du-fort-1-1600.webp" srcset="/assets/images/projets/quartier-du-fort-1-480.webp 480w, /assets/images/projets/quartier-du-fort-1-960.webp 960w, /assets/images/projets/quartier-du-fort-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Triptyque Une démarche co-construite" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023 · Identité visuelle, Édition, Illustration</span>
+            <span class="projet-titre">Quartier du Fort</span>
+            <span class="projet-client">Epamarne, Chennevières-sur-Marne</span>
+            <span class="projet-role">Création de l’identité visuelle, réalisation d’illustrations, conception de l’affiche, de la brochure et du triptyque · Sous la direction de l’agence BeTrue</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-caroline-terral" data-cats="identite illustration" style="--teinte:#8A6451">
+        <a class="projet-lien" href="/projets?projet=caroline-terral" data-sans-transition data-projet="caroline-terral">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/caroline-terral-1-1600.webp" srcset="/assets/images/projets/caroline-terral-1-480.webp 480w, /assets/images/projets/caroline-terral-1-960.webp 960w, /assets/images/projets/caroline-terral-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Affiches du spectacle collées dans un couloir de métro" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023-2024 · Identité visuelle, Illustration</span>
+            <span class="projet-titre">Caroline Terral et Maman CRAQUE !</span>
+            <span class="projet-client">Caroline Terral, coach, formatrice et conférencière</span>
+            <span class="projet-role">Refonte graphique, création d’affiche, de flyer et de carte de vœux, création d’un personnage original en illustration</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-geco-immobilier" data-cats="identite illustration" style="--teinte:#CB7E54">
+        <a class="projet-lien" href="/projets?projet=geco-immobilier" data-sans-transition data-projet="geco-immobilier">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/geco-immobilier-1-480.webp" srcset="/assets/images/projets/geco-immobilier-1-480.webp 480w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Cartes de visite GeCo Immobilier" width="480" height="406" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023 · Identité visuelle, Illustration</span>
+            <span class="projet-titre">GeCo Immobilier</span>
+            <span class="projet-client">GeCo Immobilier, Toulouse</span>
+            <span class="projet-role">Création du logo et de la carte de visite, de l’identité visuelle, des illustrations et du site web</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-osez-votre-sante" data-cats="illustration" style="--teinte:#4085C5">
+        <a class="projet-lien" href="/projets?projet=osez-votre-sante" data-sans-transition data-projet="osez-votre-sante">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/osez-votre-sante-1-1600.webp" srcset="/assets/images/projets/osez-votre-sante-1-480.webp 480w, /assets/images/projets/osez-votre-sante-1-960.webp 960w, /assets/images/projets/osez-votre-sante-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration nocturne : une marguerite qui dort sous la lune" width="1600" height="1033" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023 · Illustration</span>
+            <span class="projet-titre">Osez votre santé</span>
+            <span class="projet-client">Osez votre santé, compléments buvables</span>
+            <span class="projet-role">Illustrations · Direction artistique de l’agence BeTrue</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-ampholia-fragrances" data-cats="identite" style="--teinte:#CB6F54">
+        <a class="projet-lien" href="/projets?projet=ampholia-fragrances" data-sans-transition data-projet="ampholia-fragrances">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/ampholia-fragrances-1-960.webp" srcset="/assets/images/projets/ampholia-fragrances-1-480.webp 480w, /assets/images/projets/ampholia-fragrances-1-960.webp 960w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logotype Ampholia Fragrances sur fond terre cuite" width="960" height="639" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2023 · Identité visuelle</span>
+            <span class="projet-titre">Ampholia Fragrances</span>
+            <span class="projet-client">Ampholia Fragrances, Anduze</span>
+            <span class="projet-role">Création du logotype et de la carte de visite</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-herault-logement" data-cats="illustration" style="--teinte:#A3B30E">
+        <a class="projet-lien" href="/projets?projet=herault-logement" data-sans-transition data-projet="herault-logement">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/herault-logement-1-1600.webp" srcset="/assets/images/projets/herault-logement-1-480.webp 480w, /assets/images/projets/herault-logement-1-960.webp 960w, /assets/images/projets/herault-logement-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration : promenade du chien devant une résidence" width="1600" height="1115" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2022-2023 · Illustration</span>
+            <span class="projet-titre">Hérault Logement en images</span>
+            <span class="projet-client">Hérault Logement</span>
+            <span class="projet-role">Série d’illustrations aux couleurs de la charte, mini BD humoristique et plans illustrés</span>
+            <span class="projet-nombre">6 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-voeux-herault-logement" data-cats="illustration" style="--teinte:#C69C7B">
+        <a class="projet-lien" href="/projets?projet=voeux-herault-logement" data-sans-transition data-projet="voeux-herault-logement">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/voeux-herault-logement-1-1600.webp" srcset="/assets/images/projets/voeux-herault-logement-1-480.webp 480w, /assets/images/projets/voeux-herault-logement-1-960.webp 960w, /assets/images/projets/voeux-herault-logement-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Carte de vœux pop-up dépliée" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2022 · Illustration</span>
+            <span class="projet-titre">Carte de vœux 2022</span>
+            <span class="projet-client">Hérault Logement</span>
+            <span class="projet-role">Illustration · Avec l’agence BeTrue</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-mg-france" data-cats="edition" style="--teinte:#49A16E">
+        <a class="projet-lien" href="/projets?projet=mg-france" data-sans-transition data-projet="mg-france">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/mg-france-1-1600.webp" srcset="/assets/images/projets/mg-france-1-480.webp 480w, /assets/images/projets/mg-france-1-960.webp 960w, /assets/images/projets/mg-france-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Couvertures du Petit guide de la santé planétaire" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2022 · Édition</span>
+            <span class="projet-titre">Petit guide de la santé planétaire</span>
+            <span class="projet-client">MG France</span>
+            <span class="projet-role">Création et DA de la brochure, ajustements des illustrations · Sous la direction de l’agence BeTrue</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-litternature" data-cats="identite edition" style="--teinte:#EAB968">
+        <a class="projet-lien" href="/projets?projet=litternature" data-sans-transition data-projet="litternature">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/litternature-1-1600.webp" srcset="/assets/images/projets/litternature-1-480.webp 480w, /assets/images/projets/litternature-1-960.webp 960w, /assets/images/projets/litternature-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logotype LitterNature entouré de plantes et d’insectes" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2022 · Identité visuelle, Édition</span>
+            <span class="projet-titre">LitterNature</span>
+            <span class="projet-client">Université de Montpellier</span>
+            <span class="projet-role">Création du logotype, de l’identité visuelle de l’exposition ainsi que des panneaux explicatifs</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-cultures-paysannes" data-cats="identite" style="--teinte:#DEC7B2">
+        <a class="projet-lien" href="/projets?projet=cultures-paysannes" data-sans-transition data-projet="cultures-paysannes">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/cultures-paysannes-1-1600.webp" srcset="/assets/images/projets/cultures-paysannes-1-480.webp 480w, /assets/images/projets/cultures-paysannes-1-960.webp 960w, /assets/images/projets/cultures-paysannes-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logotype Cultures Paysannes" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2022 · Identité visuelle</span>
+            <span class="projet-titre">Cultures Paysannes</span>
+            <span class="projet-client">Cultures Paysannes, magasin de producteurs à Cugnaux</span>
+            <span class="projet-role">Création du logotype et d’une mini charte graphique</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-montpellier-management" data-cats="illustration" style="--teinte:#D94138">
+        <a class="projet-lien" href="/projets?projet=montpellier-management" data-sans-transition data-projet="montpellier-management">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/montpellier-management-1-960.webp" srcset="/assets/images/projets/montpellier-management-1-480.webp 480w, /assets/images/projets/montpellier-management-1-960.webp 960w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Rapport annuel illustré de Montpellier Management" width="960" height="637" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Illustration</span>
+            <span class="projet-titre">Rapports annuels 2022 et 2023</span>
+            <span class="projet-client">Montpellier Management</span>
+            <span class="projet-role">Illustrations des rapports annuels 2022 et 2023</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-rapport-fac-sciences" data-cats="edition illustration" style="--teinte:#C0BC60">
+        <a class="projet-lien" href="/projets?projet=rapport-fac-sciences" data-sans-transition data-projet="rapport-fac-sciences">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/rapport-fac-sciences-1-1600.webp" srcset="/assets/images/projets/rapport-fac-sciences-1-480.webp 480w, /assets/images/projets/rapport-fac-sciences-1-960.webp 960w, /assets/images/projets/rapport-fac-sciences-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Couverture illustrée du rapport d’activité 2024" width="1600" height="1053" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Édition, Illustration</span>
+            <span class="projet-titre">Rapport d’activité 2024</span>
+            <span class="projet-client">Faculté des sciences de Montpellier</span>
+            <span class="projet-role">Direction artistique, maquette et illustration</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-tour-des-valeurs" data-cats="identite illustration" style="--teinte:#DFCBA8">
+        <a class="projet-lien" href="/projets?projet=tour-des-valeurs" data-sans-transition data-projet="tour-des-valeurs">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/tour-des-valeurs-1-960.webp" srcset="/assets/images/projets/tour-des-valeurs-1-480.webp 480w, /assets/images/projets/tour-des-valeurs-1-960.webp 960w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Cartes illustrées du jeu Le Tour des valeurs" width="960" height="710" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Identité visuelle, Illustration</span>
+            <span class="projet-titre">Le Tour des valeurs</span>
+            <span class="projet-client">UCANSS</span>
+            <span class="projet-role">Logo, design des cartes et illustrations</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-2pao" data-cats="identite illustration" style="--teinte:#099DCC">
+        <a class="projet-lien" href="/projets?projet=2pao" data-sans-transition data-projet="2pao">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/2pao-1-1600.webp" srcset="/assets/images/projets/2pao-1-480.webp 480w, /assets/images/projets/2pao-1-960.webp 960w, /assets/images/projets/2pao-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Portrait illustré d’une soignante" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2021 · Identité visuelle, Illustration</span>
+            <span class="projet-titre">2PAO</span>
+            <span class="projet-client">RAMIP, réseau de santé en addictologie, Occitanie</span>
+            <span class="projet-role">Logotype, illustrations</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-royaume-bleu" data-cats="edition illustration" style="--teinte:#3990CD">
+        <a class="projet-lien" href="/projets?projet=royaume-bleu" data-sans-transition data-projet="royaume-bleu">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/royaume-bleu-1-1600.webp" srcset="/assets/images/projets/royaume-bleu-1-480.webp 480w, /assets/images/projets/royaume-bleu-1-960.webp 960w, /assets/images/projets/royaume-bleu-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Illustration bleue : une maison champignon dans la forêt" width="1600" height="920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2021 · Édition, Illustration</span>
+            <span class="projet-titre">Le Royaume Bleu</span>
+            <span class="projet-client">Éditions Planétoïdes</span>
+            <span class="projet-role">Création de la maquette et des illustrations</span>
+            <span class="projet-nombre">6 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-le-botanique" data-cats="identite" style="--teinte:#0B5580">
+        <a class="projet-lien" href="/projets?projet=le-botanique" data-sans-transition data-projet="le-botanique">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/le-botanique-1-1600.webp" srcset="/assets/images/projets/le-botanique-1-480.webp 480w, /assets/images/projets/le-botanique-1-960.webp 960w, /assets/images/projets/le-botanique-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Tasses émaillées aux feuillages bleus" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2020 · Identité visuelle</span>
+            <span class="projet-titre">Le Botanique</span>
+            <span class="projet-client">Le Botanique, restaurant végétal à Toulouse</span>
+            <span class="projet-role">Création du logotype, de l’identité visuelle et des différents supports graphiques</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-petits-commerces" data-cats="illustration" style="--teinte:#A06F45">
+        <a class="projet-lien" href="/projets?projet=petits-commerces" data-sans-transition data-projet="petits-commerces">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/petits-commerces-1-1600.webp" srcset="/assets/images/projets/petits-commerces-1-480.webp 480w, /assets/images/projets/petits-commerces-1-960.webp 960w, /assets/images/projets/petits-commerces-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Devanture illustrée d’un café" width="1600" height="1070" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2020 · Illustration</span>
+            <span class="projet-titre">Petits commerces</span>
+            <span class="projet-client">Commerces du quartier du Château-d’Eau, Paris 10e</span>
+            <span class="projet-role">Illustrations</span>
+            <span class="projet-nombre">4 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-tosta" data-cats="identite" style="--teinte:#6E2D82">
+        <a class="projet-lien" href="/projets?projet=tosta" data-sans-transition data-projet="tosta">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/tosta-1-1600.webp" srcset="/assets/images/projets/tosta-1-480.webp 480w, /assets/images/projets/tosta-1-960.webp 960w, /assets/images/projets/tosta-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Affiche Tosta violette" width="1600" height="1829" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2020 · Identité visuelle</span>
+            <span class="projet-titre">Tosta</span>
+            <span class="projet-client">Tosta, sandwichs à Paris</span>
+            <span class="projet-role">Création du logotype, de l’identité visuelle et des différents supports graphiques · En binôme avec Valentine Berthou</span>
+            <span class="projet-nombre">5 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-le-groupement" data-cats="identite" style="--teinte:#222F4F">
+        <a class="projet-lien" href="/projets?projet=le-groupement" data-sans-transition data-projet="le-groupement">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/le-groupement-1-1600.webp" srcset="/assets/images/projets/le-groupement-1-480.webp 480w, /assets/images/projets/le-groupement-1-960.webp 960w, /assets/images/projets/le-groupement-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logotype Le Groupement sur fond bleu nuit" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2020 · Identité visuelle</span>
+            <span class="projet-titre">Le Groupement</span>
+            <span class="projet-client">Le Groupement, association d’assistants médicaux</span>
+            <span class="projet-role">Création du logotype, de la papeterie et d’une mini charte graphique · Avec l’agence BeTrue</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-newrest" data-cats="powerpoint" style="--teinte:#B68665">
+        <a class="projet-lien" href="/projets?projet=newrest" data-sans-transition data-projet="newrest">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/newrest-1-1600.webp" srcset="/assets/images/projets/newrest-1-480.webp 480w, /assets/images/projets/newrest-1-960.webp 960w, /assets/images/projets/newrest-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Pages de la présentation Daily Break" width="1600" height="2027" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2019 · PowerPoint</span>
+            <span class="projet-titre">Newrest, Daily Break</span>
+            <span class="projet-client">Newrest</span>
+            <span class="projet-role">Création du masque PowerPoint d’après la charte établie et refonte graphique de la présentation</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-pilio" data-cats="identite" style="--teinte:#4CB1F9">
+        <a class="projet-lien" href="/projets?projet=pilio" data-sans-transition data-projet="pilio">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/pilio-1-1600.webp" srcset="/assets/images/projets/pilio-1-480.webp 480w, /assets/images/projets/pilio-1-960.webp 960w, /assets/images/projets/pilio-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Logotype Pilio" width="1600" height="1131" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">2019 · Identité visuelle</span>
+            <span class="projet-titre">Pilio</span>
+            <span class="projet-client">Pilio, gestion administrative</span>
+            <span class="projet-role">Création du logotype</span>
+            <span class="projet-nombre">2 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-assos" data-cats="edition" style="--teinte:#A0CCD3">
+        <a class="projet-lien" href="/projets?projet=assos" data-sans-transition data-projet="assos">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/assos-1-1600.webp" srcset="/assets/images/projets/assos-1-480.webp 480w, /assets/images/projets/assos-1-960.webp 960w, /assets/images/projets/assos-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Flyer A.S.S.O.S, recto et verso" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Édition</span>
+            <span class="projet-titre">A.S.S.O.S</span>
+            <span class="projet-client">A.S.S.O.S</span>
+            <span class="projet-role">Mise en page du flyer</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-anna-picazo" data-cats="identite" style="--teinte:#CC8748">
+        <a class="projet-lien" href="/projets?projet=anna-picazo" data-sans-transition data-projet="anna-picazo">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/anna-picazo-1-1600.webp" srcset="/assets/images/projets/anna-picazo-1-480.webp 480w, /assets/images/projets/anna-picazo-1-960.webp 960w, /assets/images/projets/anna-picazo-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Cartes de visite d’Anna Picazo sur fond orange" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Identité visuelle</span>
+            <span class="projet-titre">Anna Picazo</span>
+            <span class="projet-client">Anna Picazo</span>
+            <span class="projet-role">Logotype et identité visuelle</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-france-digitale" data-cats="edition" style="--teinte:#2622AF">
+        <a class="projet-lien" href="/projets?projet=france-digitale" data-sans-transition data-projet="france-digitale">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/france-digitale-1-1600.webp" srcset="/assets/images/projets/france-digitale-1-480.webp 480w, /assets/images/projets/france-digitale-1-960.webp 960w, /assets/images/projets/france-digitale-1-1600.webp 1600w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Pages du dossier de presse sur fond bleu" width="1600" height="1105" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Édition</span>
+            <span class="projet-titre">Dossier de presse</span>
+            <span class="projet-client">France Digitale</span>
+            <span class="projet-role">Design graphique et mise en page du dossier de presse</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li><li class="projet" id="projet-riviere-des-galets" data-cats="illustration" style="--teinte:#B98467">
+        <a class="projet-lien" href="/projets?projet=riviere-des-galets" data-sans-transition data-projet="riviere-des-galets">
+          <figure class="media projet-media media--oeuvre" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/projets/riviere-des-galets-1-960.webp" srcset="/assets/images/projets/riviere-des-galets-1-480.webp 480w, /assets/images/projets/riviere-des-galets-1-960.webp 960w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 380px" alt="Tote bag illustré porté à l’épaule" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="projet-texte">
+            <span class="projet-meta">Date non précisée · Illustration</span>
+            <span class="projet-titre">Tote bag d’inauguration</span>
+            <span class="projet-client">Centrale solaire La Rivière des Galets</span>
+            <span class="projet-role">Illustration pour un tote bag d’inauguration</span>
+            <span class="projet-nombre">1 images</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="appel" id="appel" data-masque-barre>
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-fond-mobile-640.webp 640w, /assets/images/grok/appel-fond-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/appel-fond-1280.webp" srcset="/assets/images/grok/appel-fond-640.webp 640w, /assets/images/grok/appel-fond-1280.webp 1280w, /assets/images/grok/appel-fond-1920.webp 1920w, /assets/images/grok/appel-fond-2560.webp 2560w" sizes="100vw" alt="Pointes de crayons de couleur en dégradé sur un fond bleu nuit" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-contenu">
+    <p class="surtitre" data-anime>Un projet en tête ?</p>
+    <h2 class="titre titre--clair">Dire <span class="entoure" data-effet="crayonne">bonjour</span> ou demander un devis</h2>
+    <p class="appel-texte" data-anime>Disponible, à l’écoute et rigoureuse, je serai ravie d’échanger avec vous si vous avez des questions et l’envie de vous lancer dans une collaboration.</p>
+    <p class="appel-actions" data-anime><a href="/contact" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Écrire à Marine</a> <span>ou appeler le <a href="tel:+33643637813">06 43 63 78 13</a></span></p>
+  </div>
+</section>
+<div class="visionneuse" data-visionneuse data-recouvrement role="dialog" aria-modal="true" aria-labelledby="v-titre" hidden>
+  <div class="v-scene">
+    <figure class="v-image" data-v-cadre></figure>
+    <button type="button" class="v-fleche v-prec" data-v-prec aria-label="Image précédente">←</button>
+    <button type="button" class="v-fleche v-suiv" data-v-suiv aria-label="Image suivante">→</button>
+    <p class="v-aide">Faites glisser ou utilisez les flèches · <span data-v-pos></span></p>
+  </div>
+  <div class="v-fiche">
+    <button type="button" class="v-fermer" data-v-fermer>Fermer</button>
+    <p class="surtitre" data-v-meta></p>
+    <h2 id="v-titre" data-v-titre></h2>
+    <dl class="v-infos">
+      <div><dt>Client</dt><dd data-v-client></dd></div>
+      <div><dt>Année</dt><dd data-v-annee></dd></div>
+      <div><dt>Mon rôle</dt><dd data-v-role></dd></div>
+      <div data-v-credit-bloc><dt>Avec</dt><dd data-v-credit></dd></div>
+    </dl>
+    <p data-v-desc></p>
+    <ul class="v-vignettes" data-v-vignettes></ul>
+    <p><a class="bouton" href="/contact" data-v-contact data-libelle="Contact">Un projet semblable ? Écrivez-moi</a></p>
+    <p class="v-autres"><button type="button" class="lien" data-v-projet="-1">Projet précédent</button> <button type="button" class="lien" data-v-projet="1">Projet suivant</button></p>
+  </div>
+</div>
+<script type="application/json" id="donnees-projets">[{"slug":"arctique","titre":"Un océan en mutation","client":"IRD, Institut de recherche pour le développement","annee":"2025","role":"Réalisation de 17 panneaux : direction artistique, maquette et illustrations","credit":"","desc":"Une exposition sur l'Arctique : le climat qui change, la richesse des écosystèmes, la vie des populations, les modèles qui prévoient l'avenir de la région.","couleur":"#3B7B83","cats":["edition","illustration"],"images":[{"nom":"projets/arctique-1","alt":"Illustration de l’exposition : manchots et kayakiste sur la banquise","l":[480,960,1600]},{"nom":"projets/arctique-2","alt":"Illustration de la banquise et des eaux arctiques","l":[480,960,1600]},{"nom":"projets/arctique-3","alt":"Trois panneaux de l’exposition Un océan en mutation","l":[480,960,1600]},{"nom":"projets/arctique-4","alt":"Panneaux de l’exposition sur l’océan Arctique","l":[480,960,1600]},{"nom":"projets/arctique-5","alt":"Panneau illustré : ours polaire et réseau trophique","l":[480,960,1600]}]},{"slug":"carrousel","titre":"Carrousel vénitien","client":"Carrousel vénitien de La Grande-Motte","annee":"2025","role":"Création d’une illustration couleur et d’une version coloriage","credit":"","desc":"Une illustration fidèle du manège, déclinée en coloriage distribué aux enfants à la sortie des écoles.","couleur":"#C5934A","cats":["illustration"],"images":[{"nom":"projets/carrousel-1","alt":"Illustration en couleur du carrousel vénitien","l":[480,960,1600]},{"nom":"projets/carrousel-2","alt":"Le carrousel dessiné au trait, en couleurs douces","l":[480,960,1600]},{"nom":"projets/carrousel-3","alt":"La version coloriage du carrousel","l":[480,960,1600]}]},{"slug":"guide-biblio-explorateurs","titre":"Guide pour biblio-explorateurs","client":"Service de culture scientifique, Université de Montpellier","annee":"2024","role":"Direction artistique et création de la maquette du livre","credit":"Illustrations de Gilles Macagno","desc":"Un livre pour le jeune public et les familles, qui explore la biodiversité cachée dans la littérature jeunesse, après plus de trois ans de travail sur le projet LitterNature.","couleur":"#D02F40","cats":["edition"],"images":[{"nom":"projets/guide-biblio-explorateurs-1","alt":"Le Guide pour biblio-explorateurs et ses marque-pages","l":[480,960,1600]},{"nom":"projets/guide-biblio-explorateurs-2","alt":"Double page du guide posée sur un parquet","l":[480,960,1600]},{"nom":"projets/guide-biblio-explorateurs-3","alt":"Couverture et double page du guide","l":[480,960,1600]},{"nom":"projets/guide-biblio-explorateurs-4","alt":"Double page du guide sur les insectes","l":[480,960,1600]},{"nom":"projets/guide-biblio-explorateurs-5","alt":"Double page du guide sur les plantes","l":[480,960]}]},{"slug":"mathilde-garcia","titre":"Mathilde Garcia, généalogiste","client":"Mathilde Garcia, généalogiste","annee":"2024","role":"Création du logo, de l’identité visuelle, de plusieurs templates pour animer ses réseaux sociaux et d’une illustration pour la page d’accueil de son site","credit":"","desc":"Une identité autour de l’enquête et du côté ludique de la découverte du passé.","couleur":"#DCA35A","cats":["identite","illustration"],"images":[{"nom":"projets/mathilde-garcia-1","alt":"Illustration du bureau de la généalogiste : photos anciennes, loupe, café","l":[480,960,1600]},{"nom":"projets/mathilde-garcia-2","alt":"Logo de Mathilde Garcia sur fond moutarde","l":[480,960,1600]},{"nom":"projets/mathilde-garcia-3","alt":"Modèles de publications pour les réseaux sociaux","l":[480,960,1600]},{"nom":"projets/mathilde-garcia-4","alt":"Planche de l’identité visuelle","l":[480,960,1600]},{"nom":"projets/mathilde-garcia-5","alt":"Modèles de publications, version orange","l":[480,960,1600]}]},{"slug":"samtinalit","titre":"Samtinalit, librairie-café","client":"Samtinalit, librairie-café à Saint-Mathieu-de-Tréviers","annee":"2024","role":"Création du logotype, de la carte de visite et placement des éléments sur la devanture","credit":"","desc":"Un lieu chaleureux et vivant, résumé par un logo où les deux petits chiens de la libraire entourent un livre.","couleur":"#A1654B","cats":["identite"],"images":[{"nom":"projets/samtinalit-1","alt":"Logo de Samtinalit : deux chiens autour d’un livre ouvert","l":[480,960,1600]},{"nom":"projets/samtinalit-2","alt":"Marque-page de la librairie-café","l":[480,960,1600]},{"nom":"projets/samtinalit-3","alt":"Carte de visite de Samtinalit","l":[480,960,1600]},{"nom":"projets/samtinalit-4","alt":"Enseigne ronde sur la façade","l":[480]}]},{"slug":"saint-papoul","titre":"Projet éolien de Saint-Papoul","client":"Commune de Saint-Papoul, EDF Renouvelables","annee":"2024","role":"Direction artistique, création de la maquette, réalisation d’illustrations","credit":"","desc":"Une plaquette recto verso pour la concertation sur le projet éolien : informer, répondre aux questions, recueillir les contributions des habitants.","couleur":"#E4BDA9","cats":["edition","illustration"],"images":[{"nom":"projets/saint-papoul-1","alt":"Recto de la plaquette sur le projet éolien","l":[480,960,1600]},{"nom":"projets/saint-papoul-2","alt":"Verso de la plaquette","l":[480,960,1600]},{"nom":"projets/saint-papoul-3","alt":"Paysage illustré avec les éoliennes","l":[480,960,1600]},{"nom":"projets/saint-papoul-4","alt":"Illustration de l’abbaye de Saint-Papoul","l":[480,960]}]},{"slug":"hilkka-domzig","titre":"Hilkka Domzig","client":"Hilkka Domzig, coach et consultante en éducation et parentalité","annee":"Date non précisée","role":"Carte postale illustrée faisant office de carte de visite, et pancarte pour son cabinet","credit":"","desc":"Une carte postale illustrée qui sert de carte de visite.","couleur":"#DFC7B6","cats":["illustration"],"images":[{"nom":"projets/hilkka-domzig-1","alt":"Carte postale illustrée d’Hilkka Domzig, recto et verso","l":[480,960,1600]}]},{"slug":"france-nature-environnement","titre":"Brochure Natura 2000 et mascottes","client":"France Nature Environnement","annee":"2023","role":"Création et DA de la brochure, création des illustrations ; création d’une série d’illustrations type « mascotte »","credit":"","desc":"Des agriculteurs des sites Natura 2000 du Languedoc-Roussillon racontent leurs pratiques agroécologiques ; et le hérisson, animal totem de FNE, toujours engagé.","couleur":"#F4E163","cats":["edition","illustration"],"images":[{"nom":"projets/france-nature-environnement-1","alt":"Brochure agroécologie posée sur fond jaune","l":[480,960,1600]},{"nom":"projets/france-nature-environnement-2","alt":"Brochure La biodiversité, une alliée pour l’agriculture","l":[480,960]},{"nom":"projets/france-nature-environnement-3","alt":"Double page de la brochure","l":[480,960]},{"nom":"projets/france-nature-environnement-4","alt":"Mascotte hérisson de FNE","l":[480,960]},{"nom":"projets/france-nature-environnement-5","alt":"Mascotte hérisson qui dessine","l":[480,960]},{"nom":"projets/france-nature-environnement-6","alt":"Illustration d’un oiseau en vol","l":[480,960]}]},{"slug":"quartier-du-fort","titre":"Quartier du Fort","client":"Epamarne, Chennevières-sur-Marne","annee":"2023","role":"Création de l’identité visuelle, réalisation d’illustrations, conception de l’affiche, de la brochure et du triptyque","credit":"Sous la direction de l’agence BeTrue","desc":"La communication de la concertation préalable sur le nouveau quartier autour du fort.","couleur":"#E6BC30","cats":["identite","edition","illustration"],"images":[{"nom":"projets/quartier-du-fort-1","alt":"Triptyque Une démarche co-construite","l":[480,960,1600]},{"nom":"projets/quartier-du-fort-2","alt":"Triptyque ouvert sur fond turquoise","l":[480,960,1600]},{"nom":"projets/quartier-du-fort-3","alt":"Brochure ouverte sur fond vert","l":[480,960,1600]},{"nom":"projets/quartier-du-fort-4","alt":"Illustration d’une rue du quartier","l":[480,960,1600]},{"nom":"projets/quartier-du-fort-5","alt":"Illustration d’une place animée","l":[480,960]}]},{"slug":"caroline-terral","titre":"Caroline Terral et Maman CRAQUE !","client":"Caroline Terral, coach, formatrice et conférencière","annee":"2023-2024","role":"Refonte graphique, création d’affiche, de flyer et de carte de vœux, création d’un personnage original en illustration","credit":"","desc":"Deux logotypes pour distinguer l’image institutionnelle de Caroline de son personnage de scène, Maman CRAQUE !","couleur":"#8A6451","cats":["identite","illustration"],"images":[{"nom":"projets/caroline-terral-1","alt":"Affiches du spectacle collées dans un couloir de métro","l":[480,960,1600]},{"nom":"projets/caroline-terral-2","alt":"Carte de vœux illustrée","l":[480,960,1600]},{"nom":"projets/caroline-terral-3","alt":"Flyer plié sur fond bleu nuit","l":[480,960,1600]},{"nom":"projets/caroline-terral-4","alt":"Affiche et flyer du spectacle","l":[480,960,1600]},{"nom":"projets/caroline-terral-5","alt":"Logotype Maman CRAQUE !","l":[480,960]}]},{"slug":"geco-immobilier","titre":"GeCo Immobilier","client":"GeCo Immobilier, Toulouse","annee":"2023","role":"Création du logo et de la carte de visite, de l’identité visuelle, des illustrations et du site web","credit":"","desc":"Une identité inspirée du gecko, symbole de souplesse, pour une agence aux services sur mesure.","couleur":"#CB7E54","cats":["identite","illustration"],"images":[{"nom":"projets/geco-immobilier-1","alt":"Cartes de visite GeCo Immobilier","l":[480]},{"nom":"projets/geco-immobilier-2","alt":"Illustration d’une maison au toit en écailles","l":[480,960,1600]},{"nom":"projets/geco-immobilier-3","alt":"Page d’accueil du site GeCo Immobilier","l":[480,960,1600]},{"nom":"projets/geco-immobilier-4","alt":"Illustration de personnages","l":[480,960,1600]}]},{"slug":"osez-votre-sante","titre":"Osez votre santé","client":"Osez votre santé, compléments buvables","annee":"2023","role":"Illustrations","credit":"Direction artistique de l’agence BeTrue","desc":"Des illustrations pour une gamme de compléments alimentaires buvables.","couleur":"#4085C5","cats":["illustration"],"images":[{"nom":"projets/osez-votre-sante-1","alt":"Illustration nocturne : une marguerite qui dort sous la lune","l":[480,960,1600]},{"nom":"projets/osez-votre-sante-2","alt":"Illustration Ode à la femme : une pivoine","l":[480,960,1600]},{"nom":"projets/osez-votre-sante-3","alt":"Flacon Énergie et son étiquette illustrée","l":[480,960]},{"nom":"projets/osez-votre-sante-4","alt":"Flacon Zen et son étiquette illustrée","l":[480,960]}]},{"slug":"ampholia-fragrances","titre":"Ampholia Fragrances","client":"Ampholia Fragrances, Anduze","annee":"2023","role":"Création du logotype et de la carte de visite","credit":"","desc":"Des boules de senteur en terre cuite nées de l’atelier de potiers familial : le logo reprend la signature des poteries.","couleur":"#CB6F54","cats":["identite"],"images":[{"nom":"projets/ampholia-fragrances-1","alt":"Logotype Ampholia Fragrances sur fond terre cuite","l":[480,960]},{"nom":"projets/ampholia-fragrances-2","alt":"Logotype et signature « un souffle de terre parfumée »","l":[480,960]}]},{"slug":"herault-logement","titre":"Hérault Logement en images","client":"Hérault Logement","annee":"2022-2023","role":"Série d’illustrations aux couleurs de la charte, mini BD humoristique et plans illustrés","credit":"","desc":"Les thèmes du bailleur social du Département en illustrations, une mini BD sur la prévention des chutes pour les seniors, des plans illustrés pour le Salon des maires de l’Hérault 2022.","couleur":"#A3B30E","cats":["illustration"],"images":[{"nom":"projets/herault-logement-1","alt":"Illustration : promenade du chien devant une résidence","l":[480,960,1600]},{"nom":"projets/herault-logement-2","alt":"Case de la mini BD sur la prévention des chutes","l":[480,960,1600]},{"nom":"projets/herault-logement-3","alt":"Case de la mini BD : à l’ordinateur avec le chien","l":[480,960,1600]},{"nom":"projets/herault-logement-4","alt":"Illustration RSE : un arbre habité","l":[480]},{"nom":"projets/herault-logement-5","alt":"Illustration Proximité","l":[480]},{"nom":"projets/herault-logement-6","alt":"Plan illustré d’un logement type","l":[480,960,1600]}]},{"slug":"voeux-herault-logement","titre":"Carte de vœux 2022","client":"Hérault Logement","annee":"2022","role":"Illustration","credit":"Avec l’agence BeTrue","desc":"Une illustration pour la carte de vœux 2022 du bailleur.","couleur":"#C69C7B","cats":["illustration"],"images":[{"nom":"projets/voeux-herault-logement-1","alt":"Carte de vœux pop-up dépliée","l":[480,960,1600]},{"nom":"projets/voeux-herault-logement-2","alt":"Détail de la carte de vœux","l":[480,960,1600]}]},{"slug":"mg-france","titre":"Petit guide de la santé planétaire","client":"MG France","annee":"2022","role":"Création et DA de la brochure, ajustements des illustrations","credit":"Sous la direction de l’agence BeTrue","desc":"Un guide compact pour les médecins généralistes face à l’urgence climatique.","couleur":"#49A16E","cats":["edition"],"images":[{"nom":"projets/mg-france-1","alt":"Couvertures du Petit guide de la santé planétaire","l":[480,960,1600]},{"nom":"projets/mg-france-2","alt":"Sommaire de la brochure","l":[480,960,1600]},{"nom":"projets/mg-france-3","alt":"Double page Se déplacer autrement","l":[480,960,1600]},{"nom":"projets/mg-france-4","alt":"Double page Changement climatique","l":[480,960,1600]}]},{"slug":"litternature","titre":"LitterNature","client":"Université de Montpellier","annee":"2022","role":"Création du logotype, de l’identité visuelle de l’exposition ainsi que des panneaux explicatifs","credit":"","desc":"Une exposition participative pour les enfants, qui rend accessibles l’évolution et la classification du vivant en mêlant fantaisie et connaissances.","couleur":"#EAB968","cats":["identite","edition"],"images":[{"nom":"projets/litternature-1","alt":"Logotype LitterNature entouré de plantes et d’insectes","l":[480,960,1600]},{"nom":"projets/litternature-2","alt":"Quatre panneaux de l’exposition","l":[480,960,1600]},{"nom":"projets/litternature-3","alt":"Panneaux de l’exposition en extérieur","l":[480,960,1600]},{"nom":"projets/litternature-4","alt":"Panneaux explicatifs illustrés","l":[480,960,1600]},{"nom":"projets/litternature-5","alt":"L’exposition installée dans une médiathèque","l":[480,960,1600]}]},{"slug":"cultures-paysannes","titre":"Cultures Paysannes","client":"Cultures Paysannes, magasin de producteurs à Cugnaux","annee":"2022","role":"Création du logotype et d’une mini charte graphique","credit":"","desc":"Une identité chaleureuse pour un lieu de consommation responsable.","couleur":"#DEC7B2","cats":["identite"],"images":[{"nom":"projets/cultures-paysannes-1","alt":"Logotype Cultures Paysannes","l":[480,960,1600]},{"nom":"projets/cultures-paysannes-2","alt":"Étiquettes suspendues aux couleurs de la charte","l":[480,960,1600]}]},{"slug":"montpellier-management","titre":"Rapports annuels 2022 et 2023","client":"Montpellier Management","annee":"Date non précisée","role":"Illustrations des rapports annuels 2022 et 2023","credit":"","desc":"Des illustrations pour les rapports annuels de l’école.","couleur":"#D94138","cats":["illustration"],"images":[{"nom":"projets/montpellier-management-1","alt":"Rapport annuel illustré de Montpellier Management","l":[480,960]}]},{"slug":"rapport-fac-sciences","titre":"Rapport d’activité 2024","client":"Faculté des sciences de Montpellier","annee":"Date non précisée","role":"Direction artistique, maquette et illustration","credit":"","desc":"Le rapport d’activité 2024 de la faculté.","couleur":"#C0BC60","cats":["edition","illustration"],"images":[{"nom":"projets/rapport-fac-sciences-1","alt":"Couverture illustrée du rapport d’activité 2024","l":[480,960,1600]}]},{"slug":"tour-des-valeurs","titre":"Le Tour des valeurs","client":"UCANSS","annee":"Date non précisée","role":"Logo, design des cartes et illustrations","credit":"","desc":"Un jeu de cartes illustré.","couleur":"#DFCBA8","cats":["identite","illustration"],"images":[{"nom":"projets/tour-des-valeurs-1","alt":"Cartes illustrées du jeu Le Tour des valeurs","l":[480,960]}]},{"slug":"2pao","titre":"2PAO","client":"RAMIP, réseau de santé en addictologie, Occitanie","annee":"2021","role":"Logotype, illustrations","credit":"","desc":"Une série de personnages satiriques pour présenter les métiers de l’association lors de sa restructuration.","couleur":"#099DCC","cats":["identite","illustration"],"images":[{"nom":"projets/2pao-1","alt":"Portrait illustré d’une soignante","l":[480,960,1600]},{"nom":"projets/2pao-2","alt":"Portrait illustré d’un soignant qui s’explique","l":[480,960,1600]},{"nom":"projets/2pao-3","alt":"Portrait illustré, tasse à la main","l":[480,960,1600]},{"nom":"projets/2pao-4","alt":"Croquis des personnages en noir et blanc","l":[480,960,1600]}]},{"slug":"royaume-bleu","titre":"Le Royaume Bleu","client":"Éditions Planétoïdes","annee":"2021","role":"Création de la maquette et des illustrations","credit":"","desc":"Un livre jeunesse écrit et illustré pendant le premier confinement avec une amie d’enfance : un enfant au cœur d’une aventure.","couleur":"#3990CD","cats":["edition","illustration"],"images":[{"nom":"projets/royaume-bleu-1","alt":"Illustration bleue : une maison champignon dans la forêt","l":[480,960,1600]},{"nom":"projets/royaume-bleu-2","alt":"Illustration bleue : un enfant sous un arbre en fleurs","l":[480,960,1600]},{"nom":"projets/royaume-bleu-3","alt":"Illustration bleue : un bateau sur la mer","l":[480,960,1600]},{"nom":"projets/royaume-bleu-4","alt":"Illustration à l’aquarelle : une fête sous les lampions","l":[480,960,1600]},{"nom":"projets/royaume-bleu-5","alt":"Couverture du Royaume Bleu","l":[480,960,1600]},{"nom":"projets/royaume-bleu-6","alt":"Croquis du livre au crayon","l":[480,960,1600]}]},{"slug":"le-botanique","titre":"Le Botanique","client":"Le Botanique, restaurant végétal à Toulouse","annee":"2020","role":"Création du logotype, de l’identité visuelle et des différents supports graphiques","credit":"","desc":"Une identité complète pour un restaurant aux vins naturels et à la cuisine végétale, locale et biologique.","couleur":"#0B5580","cats":["identite"],"images":[{"nom":"projets/le-botanique-1","alt":"Tasses émaillées aux feuillages bleus","l":[480,960,1600]},{"nom":"projets/le-botanique-2","alt":"Menu du Botanique","l":[480,960,1600]},{"nom":"projets/le-botanique-3","alt":"Sous-verres illustrés","l":[480,960,1600]},{"nom":"projets/le-botanique-4","alt":"Planche de recherches de l’identité","l":[480,960,1600]}]},{"slug":"petits-commerces","titre":"Petits commerces","client":"Commerces du quartier du Château-d’Eau, Paris 10e","annee":"2020","role":"Illustrations","credit":"","desc":"Pendant le confinement, les devantures des petits commerces du quartier du Château-d’Eau, dessinées en hommage.","couleur":"#A06F45","cats":["illustration"],"images":[{"nom":"projets/petits-commerces-1","alt":"Devanture illustrée d’un café","l":[480,960,1600]},{"nom":"projets/petits-commerces-2","alt":"Devanture illustrée d’une boutique","l":[480,960,1600]},{"nom":"projets/petits-commerces-3","alt":"Devanture illustrée d’une fromagerie","l":[480,960,1600]},{"nom":"projets/petits-commerces-4","alt":"Rue du Château-d’Eau dessinée","l":[480,960,1600]}]},{"slug":"tosta","titre":"Tosta","client":"Tosta, sandwichs à Paris","annee":"2020","role":"Création du logotype, de l’identité visuelle et des différents supports graphiques","credit":"En binôme avec Valentine Berthou","desc":"Un univers coloré et décontracté, inspiré de la street food, avec des éléments à utiliser en tampons ou en stickers.","couleur":"#6E2D82","cats":["identite"],"images":[{"nom":"projets/tosta-1","alt":"Affiche Tosta violette","l":[480,960,1600]},{"nom":"projets/tosta-2","alt":"Affiche Tosta verte","l":[480,960,1600]},{"nom":"projets/tosta-3","alt":"Chevalet Tosta devant la boutique","l":[480,960,1600]},{"nom":"projets/tosta-4","alt":"Carte de fidélité Tosta","l":[480,960,1600]},{"nom":"projets/tosta-5","alt":"Flyers Tosta","l":[480,960,1600]}]},{"slug":"le-groupement","titre":"Le Groupement","client":"Le Groupement, association d’assistants médicaux","annee":"2020","role":"Création du logotype, de la papeterie et d’une mini charte graphique","credit":"Avec l’agence BeTrue","desc":"Une identité pour une association qui aide les assistants médicaux à trouver un poste auprès des médecins.","couleur":"#222F4F","cats":["identite"],"images":[{"nom":"projets/le-groupement-1","alt":"Logotype Le Groupement sur fond bleu nuit","l":[480,960,1600]},{"nom":"projets/le-groupement-2","alt":"Déclinaisons du logotype","l":[480,960,1600]}]},{"slug":"newrest","titre":"Newrest, Daily Break","client":"Newrest","annee":"2019","role":"Création du masque PowerPoint d’après la charte établie et refonte graphique de la présentation","credit":"","desc":"Un modèle PowerPoint conforme à la charte du groupe et la présentation repensée de Daily Break, un concept de café et de restauration rapide.","couleur":"#B68665","cats":["powerpoint"],"images":[{"nom":"projets/newrest-1","alt":"Pages de la présentation Daily Break","l":[480,960,1600]},{"nom":"projets/newrest-2","alt":"Présentation affichée sur un ordinateur portable","l":[480,960,1600]}]},{"slug":"pilio","titre":"Pilio","client":"Pilio, gestion administrative","annee":"2019","role":"Création du logotype","credit":"","desc":"Le logo d’une plateforme qui aide les entreprises dans leur gestion administrative.","couleur":"#4CB1F9","cats":["identite"],"images":[{"nom":"projets/pilio-1","alt":"Logotype Pilio","l":[480,960,1600]},{"nom":"projets/pilio-2","alt":"Logotype Pilio sur une boîte blanche","l":[480,960]}]},{"slug":"assos","titre":"A.S.S.O.S","client":"A.S.S.O.S","annee":"Date non précisée","role":"Mise en page du flyer","credit":"","desc":"La mise en page d’un flyer recto verso.","couleur":"#A0CCD3","cats":["edition"],"images":[{"nom":"projets/assos-1","alt":"Flyer A.S.S.O.S, recto et verso","l":[480,960,1600]}]},{"slug":"anna-picazo","titre":"Anna Picazo","client":"Anna Picazo","annee":"Date non précisée","role":"Logotype et identité visuelle","credit":"","desc":"Un logotype et une identité visuelle.","couleur":"#CC8748","cats":["identite"],"images":[{"nom":"projets/anna-picazo-1","alt":"Cartes de visite d’Anna Picazo sur fond orange","l":[480,960,1600]}]},{"slug":"france-digitale","titre":"Dossier de presse","client":"France Digitale","annee":"Date non précisée","role":"Design graphique et mise en page du dossier de presse","credit":"","desc":"Le dossier de presse de l’association.","couleur":"#2622AF","cats":["edition"],"images":[{"nom":"projets/france-digitale-1","alt":"Pages du dossier de presse sur fond bleu","l":[480,960,1600]}]},{"slug":"riviere-des-galets","titre":"Tote bag d’inauguration","client":"Centrale solaire La Rivière des Galets","annee":"Date non précisée","role":"Illustration pour un tote bag d’inauguration","credit":"","desc":"Une illustration imprimée sur le tote bag remis à l’inauguration.","couleur":"#B98467","cats":["illustration"],"images":[{"nom":"projets/riviere-des-galets-1","alt":"Tote bag illustré porté à l’épaule","l":[480,960]}]}]</script>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="logo-nom">Marine <span>Quilleret</span></p>
+      <p>Graphiste et illustratrice · Montpellier</p>
+      <p><a href="tel:+33643637813">06 43 63 78 13</a><br><a href="mailto:mquilleret@gmail.com">mquilleret@gmail.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets" aria-current="page">Projets</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/portrait" data-libelle="Portrait">Portrait</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.linkedin.com/in/marine-quilleret-4b017966/" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)">LinkedIn</a></li><li><a href="https://www.instagram.com/marinequilleret" target="_blank" rel="noopener" aria-label="Instagram (nouvel onglet)">Instagram</a></li><li><a href="https://www.pinterest.fr/mawinou/" target="_blank" rel="noopener" aria-label="Pinterest (nouvel onglet)">Pinterest</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>© Marine Quilleret, graphiste et illustratrice à Montpellier</p>
+    <p>Mentions légales (à compléter) · Politique de confidentialité (à compléter)</p>
+    <p>Maquette de démonstration : le formulaire prépare un e-mail, rien n’est envoyé par ce site.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33643637813">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>
